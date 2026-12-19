@@ -1,0 +1,132 @@
+{
+ "updatedAt": "2026-12-19T22:51:41Z",
+ "generatedInSeconds": 1.5,
+ "refreshEveryHours": 6,
+ "companiesTracked": 16,
+ "companiesFailed": [],
+ "totalOpenRoles": 5032,
+ "displayedRoles": 360,
+ "byAts": [
+  {
+   "ats": "ashby",
+   "companies": 6,
+   "openRoles": 1558
+  },
+  {
+   "ats": "greenhouse",
+   "companies": 5,
+   "openRoles": 2517
+  },
+  {
+   "ats": "lever",
+   "companies": 3,
+   "openRoles": 599
+  },
+  {
+   "ats": "smartrecruiters",
+   "companies": 2,
+   "openRoles": 358
+  }
+ ],
+ "boards": [
+  {
+   "company": "Anthropic",
+   "ats": "greenhouse",
+   "slug": "anthropic",
+   "openRoles": 727
+  },
+  {
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "slug": "stripe",
+   "openRoles": 741
+  },
+  {
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "slug": "databricks",
+   "openRoles": 745
+  },
+  {
+   "company": "Figma",
+   "ats": "greenhouse",
+   "slug": "figma",
+   "openRoles": 152
+  },
+  {
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "slug": "scaleai",
+   "openRoles": 152
+  },
+  {
+   "company": "OpenAI",
+   "ats": "ashby",
+   "slug": "openai",
+   "openRoles": 906
+  },
+  {
+   "company": "Notion",
+   "ats": "ashby",
+   "slug": "notion",
+   "openRoles": 173
+  },
+  {
+   "company": "Ramp",
+   "ats": "ashby",
+   "slug": "ramp",
+   "openRoles": 183
+  },
+  {
+   "company": "Plaid",
+   "ats": "ashby",
+   "slug": "plaid",
+   "openRoles": 129
+  },
+  {
+   "company": "Cohere",
+   "ats": "ashby",
+   "slug": "cohere",
+   "openRoles": 135
+  },
+  {
+   "company": "Linear",
+   "ats": "ashby",
+   "slug": "linear",
+   "openRoles": 32
+  },
+  {
+   "company": "Palantir",
+   "ats": "lever",
+   "slug": "palantir",
+   "openRoles": 315
+  },
+  {
+   "company": "Zoox",
+   "ats": "lever",
+   "slug": "zoox",
+   "openRoles": 272
+  },
+  {
+   "company": "Wealthfront",
+   "ats": "lever",
+   "slug": "wealthfront",
+   "openRoles": 12
+  },
+  {
+   "company": "Canva",
+   "ats": "smartrecruiters",
+   "slug": "Canva",
+   "openRoles": 39
+  },
+  {
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "slug": "wise",
+   "openRoles": 319
+  }
+ ],
+ "actor": "https://apify.com/cobaltfern/ats-job-feed",
+ "mcp": "https://mcp.apify.com/?tools=cobaltfern/ats-job-feed",
+ "starterRepo": "https://github.com/cobaltferntools/ats-job-feed-starter"
+}

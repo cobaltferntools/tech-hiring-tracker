@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech &amp; AI Hiring Tracker: Live Open Roles at Anthropic, OpenAI, Stripe, Databricks &amp; more | Cobaltfern Tools</title>
+<meta name="description" content="Live tracker of open roles at well-known tech and AI companies, pulled from their public Greenhouse, Lever, Ashby and SmartRecruiters career boards. Refreshed every 6 hours. Free JSON and CSV.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f14'/%3E%3Cpath d='M14 44V30h8v14zm14 0V18h8v26zm14 0V26h8v18z' fill='%233fb98a'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://cobaltferntools.github.io/tech-hiring-tracker/">
+<style>
+:root{--bg:#0b0f14;--panel:#121821;--panel2:#18202b;--line:#243040;--text:#e6edf3;--muted:#8b98a8;--accent:#3fb98a;--accent2:#5aa9ff;--gh:#3fb950;--lv:#5aa9ff;--ab:#c084fc;--sr:#f5a524}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 16px 48px}
+header h1{font-size:26px;margin:0 0 6px}
+header p.sub{margin:0;color:var(--muted)}
+.brand{font-size:13px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+.cta{margin:18px 0;padding:16px 18px;border:1px solid #2b4a3d;border-radius:12px;background:linear-gradient(135deg,#10241c,#121821);display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta .txt{flex:1 1 420px}
+.cta strong{color:#fff}
+.cta .btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-block;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-weight:600;cursor:pointer;font-size:14px}
+.btn:hover{text-decoration:none;border-color:#3a4a5e}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#062015}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.stat .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.stat .v{font-size:20px;font-weight:700;margin-top:2px}
+.companies{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;color:var(--text);cursor:pointer}
+.chip:hover{border-color:#3a4a5e}
+.chip.on{border-color:var(--accent);color:#fff}
+.chip b{font-variant-numeric:tabular-nums}
+.chip span{color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+label.chk{display:inline-flex;gap:6px;align-items:center;color:var(--text);font-size:14px;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+input[type=search],select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px}
+input[type=search]{min-width:240px;flex:1 1 240px}
+.count{color:var(--muted);font-size:13px;margin-left:auto}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--panel2);color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+td.t{min-width:260px}
+td.nowrap{white-space:nowrap}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.pill.greenhouse{background:rgba(63,185,80,.16);color:#7ee787}
+.pill.lever{background:rgba(90,169,255,.16);color:#9cc8ff}
+.pill.ashby{background:rgba(192,132,252,.16);color:#d8b4fe}
+.pill.smartrecruiters{background:rgba(245,165,36,.16);color:#ffc766}
+.tag{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;font-size:11px;border:1px solid var(--line);color:var(--muted)}
+.tag.remote{color:#7fe0cf;border-color:#2b5a52}
+.muted{color:var(--muted)}
+footer{margin-top:26px;color:var(--muted);font-size:13px}
+footer p{margin:6px 0}
+.empty{padding:24px;text-align:center;color:var(--muted)}
+@media (max-width:640px){header h1{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">Cobaltfern Tools · Free live data</div>
+  <h1>Tech &amp; AI Hiring Tracker</h1>
+  <p class="sub">Live open roles at well-known tech &amp; AI companies, read straight from their public Greenhouse, Lever, Ashby and SmartRecruiters career boards. Refreshed every 6 hours. <span id="updated" class="muted"></span></p>
+</header>
+
+<section class="cta" aria-label="Track your own company list">
+  <div class="txt"><strong>Track your own list of Greenhouse, Lever, Ashby &amp; SmartRecruiters companies on a schedule</strong> — run <a href="https://apify.com/cobaltfern/ats-job-feed" rel="noopener">cobaltfern/ats-job-feed</a> on Apify (pay per job, no API keys needed) or connect via <a href="https://mcp.apify.com/?tools=cobaltfern/ats-job-feed" rel="noopener">MCP</a>.</div>
+  <div class="btns">
+    <a class="btn primary" href="https://apify.com/cobaltfern/ats-job-feed" rel="noopener">Run on Apify</a>
+    <a class="btn" href="https://mcp.apify.com/?tools=cobaltfern/ats-job-feed" rel="noopener">MCP endpoint</a>
+    <a class="btn" href="https://github.com/cobaltferntools/ats-job-feed-starter" rel="noopener">Starter repo</a>
+  </div>
+</section>
+
+<div class="stats" id="stats"></div>
+<div class="companies" id="companies" aria-label="Open roles by company"></div>
+
+<div class="controls">
+  <input type="search" id="q" placeholder="Search title, company, department or location…" aria-label="Search roles">
+  <select id="company" aria-label="Filter by company"><option value="">All companies</option></select>
+  <select id="ats" aria-label="Filter by ATS">
+    <option value="">All ATS platforms</option>
+    <option value="greenhouse">Greenhouse</option>
+    <option value="lever">Lever</option>
+    <option value="ashby">Ashby</option>
+    <option value="smartrecruiters">SmartRecruiters</option>
+  </select>
+  <label class="chk"><input type="checkbox" id="remote"> Remote only</label>
+  <label class="chk"><input type="checkbox" id="eng"> Engineering / AI only</label>
+  <select id="sort" aria-label="Sort">
+    <option value="newest">Sort: Newest</option>
+    <option value="company">Sort: Company</option>
+    <option value="title">Sort: Title</option>
+  </select>
+  <a class="btn" id="dlcsv" href="data.csv" download="tech-hiring-tracker.csv">Download CSV</a>
+  <a class="btn" id="dljson" href="data.json" download="tech-hiring-tracker.json">Download JSON</a>
+  <span class="count" id="count"></span>
+</div>
+
+<div class="tblwrap">
+<table>
+  <thead><tr><th>Posted (UTC)</th><th>Company</th><th>Role</th><th>Department</th><th>Location</th><th>ATS</th></tr></thead>
+  <tbody id="rows"><tr><td colspan="6" class="empty">Loading live roles…</td></tr></tbody>
+</table>
+</div>
+
+<footer>
+  <p>Data: public, logged-out career-board JSON endpoints of Greenhouse, Lever, Ashby and SmartRecruiters. The table shows the newest roles (at least 12 per company, up to 360 total); company counts above cover every open role. Raw data: <a href="data.json">data.json</a> · <a href="data.csv">data.csv</a> · <a href="meta.json">meta.json</a> · Source on <a href="https://github.com/cobaltferntools/tech-hiring-tracker" rel="noopener">GitHub</a>.</p>
+  <p>Job listings belong to the respective companies and link to their official postings. Not affiliated with or endorsed by any listed company or applicant tracking system.</p>
+  <p>Built by <strong>Cobaltfern Tools</strong> with AI assistance.</p>
+</footer>
+</div>
+<script>
+(function(){
+  var state={jobs:[],summary:null,updatedAt:null};
+  var $=function(id){return document.getElementById(id);};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmt(n){return (n==null)?'–':Number(n).toLocaleString('en-US');}
+  function day(iso){return iso?iso.slice(0,10):'–';}
+  function atsName(a){return {greenhouse:'Greenhouse',lever:'Lever',ashby:'Ashby',smartrecruiters:'SmartRecruiters'}[a]||a;}
+
+  function renderStats(){
+    var s=state.summary||{};
+    var items=[['Open roles',s.totalOpenRoles],['Companies',s.companiesTracked],['Engineering / AI roles',s.engineeringOrAiRoles],['Remote roles',s.remoteRoles],['Posted last 7 days',s.postedLast7Days]];
+    $('stats').innerHTML=items.map(function(it){return '<div class="stat"><div class="k">'+it[0]+'</div><div class="v">'+fmt(it[1])+'</div></div>';}).join('')+
+      (s.byAts||[]).map(function(a){return '<div class="stat"><div class="k">'+esc(atsName(a.ats))+'</div><div class="v">'+fmt(a.openRoles)+' <span class="muted" style="font-size:12px;font-weight:400">roles · '+a.companies+' cos</span></div></div>';}).join('');
+    var sel=$('company');
+    var chips=(s.byCompany||[]).slice().sort(function(a,b){return a.company.localeCompare(b.company);});
+    $('companies').innerHTML=chips.map(function(c){return '<button class="chip" data-c="'+esc(c.company)+'" title="'+esc(atsName(c.ats))+'"><b>'+esc(c.company)+'</b> <span>'+fmt(c.openRoles)+'</span></button>';}).join('');
+    chips.forEach(function(c){var o=document.createElement('option');o.value=c.company;o.textContent=c.company+' ('+c.openRoles+')';sel.appendChild(o);});
+    Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){b.addEventListener('click',function(){sel.value=(sel.value===b.dataset.c)?'':b.dataset.c;render();});});
+    if(state.updatedAt){var d=new Date(state.updatedAt);$('updated').textContent='Last updated '+state.updatedAt.replace('T',' ').replace('Z',' UTC')+'.';}
+  }
+
+  function filtered(){
+    var q=$('q').value.trim().toLowerCase(), c=$('company').value, a=$('ats').value, r=$('remote').checked, e=$('eng').checked;
+    var terms=q?q.split(/\s+/):[];
+    var out=state.jobs.filter(function(j){
+      if(c&&j.company!==c)return false;
+      if(a&&j.ats!==a)return false;
+      if(r&&!j.remote)return false;
+      if(e&&!j.engineeringOrAi)return false;
+      if(terms.length){var hay=[j.title,j.company,j.department,j.location,j.ats].join(' ').toLowerCase();for(var i=0;i<terms.length;i++){if(hay.indexOf(terms[i])<0)return false;}}
+      return true;
+    });
+    var s=$('sort').value;
+    out.sort(function(x,y){
+      if(s==='company'){return x.company.localeCompare(y.company)||String(y.postedAt||'').localeCompare(String(x.postedAt||''));}
+      if(s==='title'){return String(x.title).localeCompare(String(y.title));}
+      return String(y.postedAt||'').localeCompare(String(x.postedAt||''));
+    });
+    return out;
+  }
+
+  function render(){
+    var rows=filtered();
+    Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){b.classList.toggle('on',b.dataset.c===$('company').value);});
+    $('count').textContent=rows.length+' of '+state.jobs.length+' listed roles shown';
+    if(!rows.length){$('rows').innerHTML='<tr><td colspan="6" class="empty">No roles match these filters.</td></tr>';return;}
+    $('rows').innerHTML=rows.map(function(j){
+      return '<tr>'+
+        '<td class="nowrap muted" title="'+esc(j.postedAt||'')+'">'+esc(day(j.postedAt))+'</td>'+
+        '<td class="nowrap">'+esc(j.company)+'</td>'+
+        '<td class="t"><a href="'+esc(j.url)+'" target="_blank" rel="noopener nofollow">'+esc(j.title)+'</a>'+(j.engineeringOrAi?'<span class="tag">eng/AI</span>':'')+'</td>'+
+        '<td>'+esc(j.department||'–')+'</td>'+
+        '<td>'+esc(j.location||'–')+(j.remote?'<span class="tag remote">remote</span>':'')+'</td>'+
+        '<td><span class="pill '+esc(j.ats)+'">'+esc(atsName(j.ats))+'</span></td>'+
+      '</tr>';
+    }).join('');
+  }
+
+  ['q','company','ats','remote','eng','sort'].forEach(function(id){var el=$(id);el.addEventListener(id==='q'?'input':'change',render);});
+
+  fetch('data.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){
+    state.jobs=d.jobs||[];state.summary=d.summary||{};state.updatedAt=d.updatedAt;
+    renderStats();render();
+    window.__trackerReady=true;
+  }).catch(function(err){
+    $('rows').innerHTML='<tr><td colspan="6" class="empty">Could not load live data ('+esc(err.message)+'). Try <a href="data.json">data.json</a>.</td></tr>';
+  });
+})();
+</script>
+</body>
+</html>
