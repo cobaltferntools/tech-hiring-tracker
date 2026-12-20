@@ -48,6 +48,13 @@ The table lists the newest roles (at least 12 per company, up to 360 total) so e
 - **Flat timestamped CSV:** `docs/data.csv` has `snapshot_utc`, `id` and `role_family` on every row.
 - **Methodology & Changelog:** the page has a visible Methodology & Changelog section (v1.0, v1.1, v1.2).
 
+## v1.3 additions (2026-12-20)
+
+- **Per-board pull timestamps:** every entry in `boardStatus` (in `data.json` and `meta.json`) has `fetchedAtUtc`, the exact UTC time that board's fetch finished. The page shows it in the company tooltips and under each company in the "By company" table.
+- **Failure policy:** if **all** boards fail, or **more than 50%** of boards are not `ok` (`error` or `suspect_drop`), the script exits with code 1 before writing anything, so `docs/data.json`, `docs/data.csv`, `docs/meta.json` and `docs/history.json` keep the previous snapshot; the workflow fails without committing. If only a few boards fail (up to half), the run is published and those boards keep `openRoles: null` ("No data"), are left out of that run's history and are excluded from deltas, as in v1.2. `data.json` also reports `boardsNotOk`.
+- **Shareable filter URLs:** search text, company, role family, ATS, Remote only, Engineering / AI only, "New since last visit" and sort are synced to the URL query string (`history.replaceState`) and restored on load, e.g. `?company=OpenAI&family=Engineering&q=research`. A **Copy filtered link** button copies the current URL.
+- **Worked example:** the Methodology section shows how a company × role-family count and its 7-day delta are computed, and why failed boards show "No data" instead of 0.
+
 ## Data sources
 
 Only public, logged-out endpoints are used. No API keys, no accounts, no personal data (recruiter or contact fields are never read).
