@@ -28,6 +28,16 @@ A free, live tracker of open roles at well-known tech and AI companies, read fro
 
 The table lists the newest roles (at least 12 per company, up to 360 total) so every tracked company is represented. The summary counts cover every open role on every tracked board.
 
+## Hiring changes by company and role family
+
+- Every open role is classified into one **role family**: Engineering, AI / ML / Research, Product & Design, Sales / GTM, Operations / Finance / Legal, or Other, using deterministic keyword rules on the job title first, then the department.
+- docs/history.json stores per-company and per-role-family open-role counts for every ~6h run, keeping up to 30 days. A re-run within 3 hours replaces the latest snapshot.
+- data.json exposes deltas (also mirrored as top-level companyDeltas and roleFamilyBreakdown):
+  - companyDeltas: for each company, current open roles, deltaSincePrevRun, delta7d, plus the same per role family.
+  - roleFamilyBreakdown: open roles, share, deltaSincePrevRun and delta7d per role family across all companies.
+- delta7d compares with the snapshot closest to 7 days earlier (6.5 to 8 days old). Until such a snapshot exists it is null with status "Baseline (tracking)"; it is never estimated. Totals across companies are only compared when the same set of company boards was fetched in both snapshots.
+- The page shows both tables, a company × role family matrix, and a role-family filter for the roles list.
+
 ## Data sources
 
 Only public, logged-out endpoints are used. No API keys, no accounts, no personal data (recruiter or contact fields are never read).
@@ -44,9 +54,10 @@ Each role is normalized to: `company`, `ats`, `title`, `department`, `location`,
 ## Files
 
 ```
-scripts/update_jobs.py          Python 3.8+ standard library only; writes docs/data.json, docs/data.csv, docs/meta.json
+scripts/update_jobs.py          Python 3.8+ standard library only; writes docs/data.json, docs/data.csv, docs/meta.json, docs/history.json
 docs/index.html                 Static single-page tracker (vanilla HTML/CSS/JS) that reads docs/data.json
-docs/data.json, docs/data.csv   Latest snapshot
+docs/data.json, docs/data.csv   Latest snapshot (includes company and role-family deltas)
+docs/history.json               Snapshot history of per-company and per-role-family counts (up to 30 days)
 docs/meta.json                  Update time, board list, per-ATS totals
 .github/workflows/update.yml    Refreshes the data every 6 hours (and on demand) and commits docs/
 ```
