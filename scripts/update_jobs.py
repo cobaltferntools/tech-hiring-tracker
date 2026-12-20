@@ -9,12 +9,20 @@ Also classifies every open role into a role family and records per-company and
 per-role-family counts in docs/history.json (up to 30 days) to compute run-over-run
 and week-over-week hiring deltas.
 
+v1.2: every board gets a status (ok / error / suspect_drop). A board that fails to
+fetch, or that was previously populated and suddenly returns 0 roles, is reported with
+openRoles = null ("No data"), is left out of docs/history.json for that run, and is
+excluded from delta calculations so an outage never looks like layoffs. Every job row
+carries a stable deterministic id: <companySlug>:<ats>:<nativeId or sha1(url)[:12]>.
+Jobs are de-duplicated per board by canonical ATS job ID and by URL.
+
 Usage: python3 scripts/update_jobs.py
 """
 import csv
 import datetime as dt
 import json
 import os
+import hashlib
 import re
 import sys
 import time
@@ -121,6 +129,7 @@ def fetch_greenhouse(slug):
         loc = clean((j.get("location") or {}).get("name"))
         depts = [x.get("name") for x in (j.get("departments") or []) if isinstance(x, dict) and x.get("name")]
         out.append({
+            "nativeId": j.get("id"),
             "title": clean(j.get("title")),
             "department": clean(depts[0]) if depts else None,
             "location": loc,
@@ -142,6 +151,7 @@ def fetch_lever(slug):
         loc = clean(c.get("location"))
         wt = str(j.get("workplaceType") or "").lower()
         out.append({
+            "nativeId": j.get("id"),
             "title": clean(j.get("text")),
             "department": clean(c.get("department") or c.get("team")),
             "location": loc,
@@ -164,6 +174,7 @@ def fetch_ashby(slug):
         loc = clean(j.get("location"))
         wt = str(j.get("workplaceType") or "").lower()
         out.append({
+            "nativeId": j.get("id"),
             "title": clean(j.get("title")),
             "department": clean(j.get("department") or j.get("team")),
             "location": loc,
@@ -191,6 +202,7 @@ def fetch_smartrecruiters(slug):
                 x for x in [l.get("city"), l.get("region"), (l.get("country") or "").upper()] if x))
             ident = (j.get("company") or {}).get("identifier") or slug
             out.append({
+                "nativeId": j.get("id") or j.get("uuid"),
                 "title": clean(j.get("name")),
                 "department": clean((j.get("department") or {}).get("label") or (j.get("function") or {}).get("label")),
                 "location": loc,
@@ -212,10 +224,22 @@ FETCHERS = {
 }
 
 
+def job_id(slug, ats, j):
+    """Stable deterministic id: <companySlug>:<ats>:<nativeId or sha1(url)[:12]>."""
+    nid = j.get("nativeId")
+    nid = str(nid).strip() if nid is not None else ""
+    if not nid:
+        nid = hashlib.sha1(str(j.get("url") or "").strip().encode("utf-8")).hexdigest()[:12]
+    return "%s:%s:%s" % (str(slug).lower(), ats, nid)
+
+
 def fetch_company(c):
     name, ats, slug = c
     t0 = time.time()
-    st, jobs = FETCHERS[ats](slug)
+    try:
+        st, jobs = FETCHERS[ats](slug)
+    except Exception as e:  # never let one board crash the run
+        st, jobs = "exception: %s" % str(e)[:100], []
     rows = []
     for j in jobs:
         if not j.get("title") or not j.get("url"):
@@ -223,6 +247,8 @@ def fetch_company(c):
         j.update({"company": name, "ats": ats})
         j["engineeringOrAi"] = bool(ENG_AI_RE.search(" ".join(filter(None, [j["title"], j.get("department")]))))
         j["roleFamily"] = role_family(j["title"], j.get("department"))
+        j["id"] = job_id(slug, ats, j)
+        j["slug"] = str(slug).lower()
         rows.append(j)
     return {"company": name, "ats": ats, "slug": slug, "status": st, "jobs": rows,
             "seconds": round(time.time() - t0, 2)}
@@ -329,7 +355,8 @@ def load_history(path):
 
 def build_history_and_deltas(updated_at, now, companies, all_jobs):
     """Append this run's per-company / per-role-family counts to docs/history.json and compute deltas.
-    Companies whose board failed this run are absent from this snapshot, so their deltas are null."""
+    Companies whose board failed this run (status error / suspect_drop) are not passed in and are
+    absent from this snapshot, so their deltas are null and outages never look like layoffs."""
     path = os.path.join(DOCS, "history.json")
     snaps = [s for s in load_history(path) if isinstance(s, dict) and s.get("updatedAt")]
     counts = {}
@@ -395,7 +422,7 @@ def build_history_and_deltas(updated_at, now, companies, all_jobs):
                     if week and name in (week.get("companyFamilies") or {}) and f in week["companyFamilies"][name] else None,
             } for f in ROLE_FAMILIES},
         })
-    company_deltas.sort(key=lambda c: -c["openRoles"])
+    company_deltas.sort(key=lambda c: -(c["openRoles"] if c["openRoles"] is not None else -1))
 
     fam_rows = []
     for f in ROLE_FAMILIES:
@@ -457,37 +484,80 @@ def main():
     with ThreadPoolExecutor(6) as ex:
         results = list(ex.map(fetch_company, COMPANIES))
 
-    all_jobs, companies, failed = [], [], []
+    # Previous per-company counts (latest snapshot that contains the company) for the suspect-drop guard.
+    prev_snaps = [x for x in load_history(os.path.join(DOCS, "history.json")) if isinstance(x, dict)]
+
+    def prev_count(name):
+        for x in reversed(prev_snaps):
+            v = (x.get("companies") or {}).get(name)
+            if v is not None:
+                return v
+        return None
+
+    all_jobs, companies, failed, board_status = [], [], [], []
     for r in results:
-        ok = r["status"] == 200 and len(r["jobs"]) > 0
-        print("%-12s %-16s %-16s status=%s jobs=%d (%.1fs)" % (
-            r["company"], r["ats"], r["slug"], r["status"], len(r["jobs"]), r["seconds"]))
-        if not ok:
-            failed.append({"company": r["company"], "ats": r["ats"], "slug": r["slug"], "status": str(r["status"])})
+        fetched_ok = r["status"] == 200
+        n = len(r["jobs"])
+        pc = prev_count(r["company"])
+        if not fetched_ok:
+            status, reason = "error", "fetch failed (%s)" % r["status"]
+        elif n == 0 and pc is not None and pc > 0:
+            status, reason = "suspect_drop", "board returned 0 roles but had %d in an earlier snapshot" % pc
+        elif n == 0 and pc is None:
+            status, reason = "error", "board returned 0 roles and has no earlier snapshot"
+        else:
+            status, reason = "ok", None
+        print("%-12s %-16s %-16s status=%s jobs=%d board=%s (%.1fs)" % (
+            r["company"], r["ats"], r["slug"], r["status"], n, status, r["seconds"]))
+        bs = {"company": r["company"], "ats": r["ats"], "slug": r["slug"], "status": status,
+              "httpStatus": str(r["status"]), "openRoles": n if status == "ok" else None}
+        if reason:
+            bs["reason"] = reason
+        board_status.append(bs)
+        if status != "ok":
+            failed.append({"company": r["company"], "ats": r["ats"], "slug": r["slug"], "status": status,
+                           "httpStatus": str(r["status"]), "reason": reason})
+            companies.append({
+                "company": r["company"], "ats": r["ats"], "slug": r["slug"],
+                "openRoles": None, "remoteRoles": None, "engineeringOrAiRoles": None, "newestPostedAt": None,
+                "status": status, "previousOpenRoles": pc,
+            })
             continue
         all_jobs.extend(r["jobs"])
         companies.append({
             "company": r["company"], "ats": r["ats"], "slug": r["slug"],
-            "openRoles": len(r["jobs"]),
+            "openRoles": n,
             "remoteRoles": sum(1 for j in r["jobs"] if j["remote"]),
             "engineeringOrAiRoles": sum(1 for j in r["jobs"] if j["engineeringOrAi"]),
             "newestPostedAt": max((j["postedAt"] for j in r["jobs"] if j["postedAt"]), default=None),
+            "status": "ok",
         })
 
-    if len(companies) < 8 or len(all_jobs) < 100:
-        print("ERROR: too few live boards (%d) or jobs (%d); keeping previous data." % (len(companies), len(all_jobs)),
+    ok_companies = [c for c in companies if c["status"] == "ok"]
+    if len(ok_companies) < 8 or len(all_jobs) < 100:
+        print("ERROR: too few live boards (%d) or jobs (%d); keeping previous data." % (len(ok_companies), len(all_jobs)),
               file=sys.stderr)
         return 1
 
-    # de-duplicate on (company, url)
-    seen, dedup = set(), []
+    # De-duplicate per board by canonical ATS job ID and by URL (first occurrence wins).
+    seen_ids, seen_urls, dedup = set(), set(), []
+    dup_removed = 0
     for j in all_jobs:
-        k = (j["company"], j["url"])
-        if k in seen:
+        ki = (j["company"], j["id"])
+        ku = (j["company"], str(j["url"]).strip().rstrip("/").lower())
+        if ki in seen_ids or ku in seen_urls:
+            dup_removed += 1
             continue
-        seen.add(k)
+        seen_ids.add(ki)
+        seen_urls.add(ku)
         dedup.append(j)
     all_jobs = dedup
+    # recount per ok company after de-duplication
+    for c in ok_companies:
+        cj = [j for j in all_jobs if j["company"] == c["company"]]
+        c["openRoles"] = len(cj)
+        c["remoteRoles"] = sum(1 for j in cj if j["remote"])
+        c["engineeringOrAiRoles"] = sum(1 for j in cj if j["engineeringOrAi"])
 
     newest_first = sorted(all_jobs, key=lambda j: (j["postedAt"] or "", j["company"], j["title"]), reverse=True)
 
@@ -508,10 +578,10 @@ def main():
     picked = sorted(picked[:MAX_ROWS], key=lambda j: (j["postedAt"] or "", j["company"]), reverse=True)
 
     fields = ["company", "ats", "title", "department", "roleFamily", "location", "remote", "engineeringOrAi", "postedAt", "url"]
-    rows = [{f: j.get(f) for f in fields} for j in picked]
+    rows = [dict({"id": j["id"]}, **{f: j.get(f) for f in fields}) for j in picked]
 
     by_ats = {}
-    for c in companies:
+    for c in ok_companies:
         a = by_ats.setdefault(c["ats"], {"ats": c["ats"], "companies": 0, "openRoles": 0})
         a["companies"] += 1
         a["openRoles"] += c["openRoles"]
@@ -519,21 +589,42 @@ def main():
     week_ago = (now - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
     summary = {
         "totalOpenRoles": len(all_jobs),
-        "companiesTracked": len(companies),
+        "companiesTracked": len(COMPANIES),
+        "companiesOk": len(ok_companies),
+        "companiesNoData": len(companies) - len(ok_companies),
         "remoteRoles": sum(1 for j in all_jobs if j["remote"]),
         "engineeringOrAiRoles": sum(1 for j in all_jobs if j["engineeringOrAi"]),
         "postedLast7Days": sum(1 for j in all_jobs if j["postedAt"] and j["postedAt"] >= week_ago),
         "displayedRoles": len(rows),
         "byAts": sorted(by_ats.values(), key=lambda a: a["ats"]),
-        "byCompany": sorted(companies, key=lambda c: -c["openRoles"]),
+        "byCompany": sorted(companies, key=lambda c: -(c["openRoles"] if c["openRoles"] is not None else -1)),
+        "boardStatus": board_status,
+        "duplicatesRemoved": dup_removed,
     }
-    newest = [{f: j.get(f) for f in fields} for j in newest_first[:15]]
-    deltas = build_history_and_deltas(updated_at, now, companies, all_jobs)
+    newest = [dict({"id": j["id"]}, **{f: j.get(f) for f in fields}) for j in newest_first[:15]]
+    # Only boards with status ok are written to history and used for deltas.
+    deltas = build_history_and_deltas(updated_at, now, ok_companies, all_jobs)
+    ok_names = {c["company"] for c in ok_companies}
+    for c in companies:
+        if c["company"] in ok_names:
+            continue
+        deltas["companyDeltas"].append({
+            "company": c["company"], "ats": c["ats"], "openRoles": None, "status": c["status"],
+            "deltaSincePrevRun": None, "delta7d": None, "delta7dStatus": "No data",
+            "roleFamilies": {f: {"openRoles": None, "deltaSincePrevRun": None, "delta7d": None} for f in ROLE_FAMILIES},
+        })
+    status_by_company = {b["company"]: b["status"] for b in board_status}
+    for cd in deltas["companyDeltas"]:
+        cd.setdefault("status", status_by_company.get(cd["company"], "ok"))
+    deltas["boardsNotOk"] = [b for b in board_status if b["status"] != "ok"]
     summary["roleFamilyBreakdown"] = deltas["roleFamilyBreakdown"]
 
     os.makedirs(DOCS, exist_ok=True)
     data = {
         "updatedAt": updated_at,
+        "snapshotUtc": updated_at,
+        "schemaVersion": "1.2",
+        "boardStatus": board_status,
         "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
         "summary": summary,
         "deltas": deltas,
@@ -546,12 +637,14 @@ def main():
         "updatedAt": updated_at,
         "generatedInSeconds": round(time.time() - t0, 1),
         "refreshEveryHours": 6,
-        "companiesTracked": len(companies),
+        "companiesTracked": len(COMPANIES),
+        "companiesOk": len(ok_companies),
         "companiesFailed": failed,
+        "boardStatus": board_status,
         "totalOpenRoles": len(all_jobs),
         "displayedRoles": len(rows),
         "byAts": summary["byAts"],
-        "boards": [{"company": c["company"], "ats": c["ats"], "slug": c["slug"], "openRoles": c["openRoles"]}
+        "boards": [{"company": c["company"], "ats": c["ats"], "slug": c["slug"], "openRoles": c["openRoles"], "status": c["status"]}
                    for c in companies],
         "actor": "https://apify.com/cobaltfern/ats-job-feed",
         "mcp": "https://mcp.apify.com/?tools=cobaltfern/ats-job-feed",
@@ -569,14 +662,19 @@ def main():
     dump(os.path.join(DOCS, "meta.json"), meta)
     tmp = os.path.join(DOCS, "data.csv.tmp")
     with open(tmp, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
+        csv_fields = ["snapshot_utc", "id"] + fields + ["role_family"]
+        w = csv.DictWriter(f, fieldnames=csv_fields)
         w.writeheader()
         for r in rows:
-            w.writerow({k: ("" if v is None else v) for k, v in r.items()})
+            rr = dict(r, snapshot_utc=updated_at, role_family=r.get("roleFamily"))
+            w.writerow({k: ("" if rr.get(k) is None else rr.get(k)) for k in csv_fields})
     os.replace(tmp, os.path.join(DOCS, "data.csv"))
 
-    print("TOTAL companies=%d jobs=%d displayed=%d failed=%d in %.1fs" % (
-        len(companies), len(all_jobs), len(rows), len(failed), time.time() - t0))
+    print("TOTAL companies=%d ok=%d jobs=%d displayed=%d notOk=%d duplicatesRemoved=%d in %.1fs" % (
+        len(COMPANIES), len(ok_companies), len(all_jobs), len(rows), len(failed), dup_removed, time.time() - t0))
+    for b in board_status:
+        if b["status"] != "ok":
+            print("  board %s: %s (%s)" % (b["company"], b["status"], b.get("reason")))
     for a in summary["byAts"]:
         print("  %-16s companies=%d openRoles=%d" % (a["ats"], a["companies"], a["openRoles"]))
     return 0
