@@ -77,6 +77,10 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 .method li{margin:3px 0}
 .method .cl{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:10px 0}
 .method .cl b{color:#fff}
+.worked{margin:10px 0 6px;padding:12px 14px;border:1px dashed #3a4a5e;border-radius:10px;background:var(--panel2);font-size:14px}
+.worked h3{margin-top:0}
+.copymsg{font-size:13px;color:var(--accent)}
+.pulled{font-size:11px;color:var(--muted);display:block}
 </style>
 </head>
 <body>
@@ -86,6 +90,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   <h1>Tech &amp; AI Hiring Tracker</h1>
   <p class="sub">Live open roles at well-known tech &amp; AI companies, read straight from their public Greenhouse, Lever, Ashby and SmartRecruiters career boards. Refreshed every 6 hours. <span id="updated" class="muted"></span></p>
   <p class="fresh" id="freshness">Last successful refresh: …</p>
+  <p class="fresh" id="boardpulls"></p>
 </header>
 <div class="stale" id="stalebanner" role="alert"></div>
 
@@ -151,6 +156,8 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   </select>
   <a class="btn" id="dlcsv" href="data.csv" download="tech-hiring-tracker.csv">Download CSV</a>
   <a class="btn" id="dljson" href="data.json" download="tech-hiring-tracker.json">Download JSON</a>
+  <button type="button" class="btn" id="copylink" title="Copy a link that opens this page with the current filters and sorting">Copy filtered link</button>
+  <span class="copymsg" id="copymsg" role="status" aria-live="polite"></span>
   <span class="count" id="count"></span>
 </div>
 <p class="newnote" id="newnote"></p>
@@ -164,6 +171,11 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 
 <section class="method" id="methodology" aria-label="Methodology and changelog">
 <h2>Methodology &amp; Changelog</h2>
+<div class="worked" id="worked-example">
+<h3>Worked example</h3>
+<p style="margin:4px 0">Role-family count and 7-day delta: if OpenAI has 203 Engineering roles now and the snapshot closest to 7 days earlier had 195, the matrix shows <code>203 (+8)</code> for OpenAI × Engineering.</p>
+<p style="margin:4px 0">If a company's board fails or suddenly drops to 0, its cells show <em>No data</em> instead of 0, and it is left out of history and deltas, so an outage is never counted as roles disappearing.</p>
+</div>
 <h3>How the data is built</h3>
 <ul>
   <li><strong>Sources:</strong> public, logged-out career-board JSON endpoints of Greenhouse, Lever, Ashby and SmartRecruiters for 16 companies. No accounts, no API keys, no personal data. Refreshed every 6 hours by GitHub Actions.</li>
@@ -173,11 +185,22 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   <li><strong>Role families:</strong> deterministic keyword rules on the job title first, then the department: Engineering, AI / ML / Research, Product &amp; Design, Sales / GTM, Operations / Finance / Legal, Other.</li>
   <li><strong>Board status:</strong> each board is <code>ok</code>, <code>error</code> (fetch failed) or <code>suspect_drop</code> (a previously populated board suddenly returned 0 roles). Boards that are not <code>ok</code> show <em>No data</em> instead of 0, are not written to that run's snapshot history, and are excluded from change calculations, so an outage never looks like layoffs.</li>
   <li><strong>Changes:</strong> "vs previous run" compares with the prior ~6h snapshot; "7-day change" compares with the snapshot closest to 7 days earlier and shows <em>Baseline (tracking)</em> until 7 days of history exist. Totals across companies are compared only when the same set of boards was OK in both snapshots.</li>
+  <li><strong>Per-board pull times:</strong> each entry in <code>boardStatus</code> records <code>fetchedAtUtc</code>, the exact UTC time that company's board fetch finished. Hover a company in the “By company” table (or a company chip) to see it.</li>
+  <li><strong>Failure policy:</strong> if <em>all</em> boards fail, or <em>more than 50%</em> of boards are not <code>ok</code> (error or suspect drop) mid-refresh, the update exits with an error before writing anything, so <code>data.json</code>, <code>data.csv</code>, <code>meta.json</code> and <code>history.json</code> keep the previous snapshot instead of empty or zeroed data. If only a few boards fail (up to half), the run is published and those boards show <code>openRoles: null</code> (“No data”), are left out of that run’s history and are excluded from deltas, as in v1.2.</li>
+  <li><strong>Shareable filters:</strong> search text, company, role family, ATS, Remote only, Engineering / AI only, “New since last visit” and sorting are kept in the page URL. Use <em>Copy filtered link</em> to share exactly the view you see.</li>
   <li><strong>New since last visit:</strong> your browser stores the job IDs listed on this page and your last visit time in localStorage (only on your device). On your first visit a baseline is saved; on later visits you can filter to postings that were not listed before.</li>
   <li><strong>Freshness:</strong> the header shows the last successful refresh and its age. An amber warning appears if the data is older than 8 hours or any board is not <code>ok</code>.</li>
   <li><strong>Downloads:</strong> <a href="data.csv">data.csv</a> (listed roles, with <code>snapshot_utc</code>, <code>id</code> and <code>role_family</code> on every row), <a href="data.json">data.json</a>, <a href="history.json">history.json</a>, <a href="meta.json">meta.json</a>.</li>
 </ul>
 <h3>Changelog</h3>
+<div class="cl"><b>2026-12-20 · v1.3</b>
+  <ul>
+    <li>Per-board pull timestamps (<code>fetchedAtUtc</code>) in <code>boardStatus</code>, shown in company tooltips.</li>
+    <li>Failure policy documented and tightened: if all boards, or more than 50% of boards, fail, the previous snapshot is kept unchanged.</li>
+    <li>Shareable filter URLs for company, role family, search, ATS, checkboxes, “New since last visit” and sort; new “Copy filtered link” button.</li>
+    <li>Worked example of role-family counts, 7-day deltas and “No data” above.</li>
+  </ul>
+</div>
 <div class="cl"><b>2026-12-19 · v1.2</b>
   <ul>
     <li>Per-board status (<code>ok</code> / <code>error</code> / <code>suspect_drop</code>). Failed boards show “No data” instead of 0 and are excluded from history and deltas.</li>
@@ -209,6 +232,53 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 <script>
 (function(){
   var state={jobs:[],summary:null,updatedAt:null};
+  var boardPull={};
+  var hydrated=false;
+  var pendingNew=false;
+  function utcShort(s){return s?String(s).replace('T',' ').replace('Z',' UTC'):'';}
+  // ---------- shareable filter URLs (v1.3) ----------
+  function syncUrl(){
+    if(!hydrated||!window.history||!history.replaceState)return;
+    var u=new URLSearchParams();
+    var q=$('q').value.trim(); if(q)u.set('q',q);
+    if($('company').value)u.set('company',$('company').value);
+    if($('family').value)u.set('family',$('family').value);
+    if($('ats').value)u.set('ats',$('ats').value);
+    if($('remote').checked)u.set('remote','1');
+    if($('eng').checked)u.set('eng','1');
+    if($('newonly').checked)u.set('new','1');
+    if($('sort').value!=='newest')u.set('sort',$('sort').value);
+    var qs=u.toString();
+    try{history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash);}catch(e){}
+  }
+  function hydrateUrl(){
+    var u=new URLSearchParams(location.search);
+    $('q').value=u.get('q')||'';
+    var a=u.get('ats')||''; if(['greenhouse','lever','ashby','smartrecruiters'].indexOf(a)>=0)$('ats').value=a;
+    $('remote').checked=u.get('remote')==='1';
+    $('eng').checked=u.get('eng')==='1';
+    var so=u.get('sort')||''; if(['newest','company','title'].indexOf(so)>=0)$('sort').value=so;
+    pendingNew=u.get('new')==='1';
+  }
+  function hydrateSelects(){
+    var u=new URLSearchParams(location.search);
+    ['company','family'].forEach(function(id){
+      var v=u.get(id); if(!v)return;
+      var sel=$(id), opts=Array.prototype.map.call(sel.options,function(o){return o.value;});
+      var hit=opts.filter(function(o){return o===v;})[0]||opts.filter(function(o){return o&&o.toLowerCase()===v.toLowerCase();})[0];
+      if(hit)sel.value=hit;
+    });
+    if(pendingNew&&!$('newonly').disabled){$('newonly').checked=true;}
+    pendingNew=false;
+    hydrated=true;
+  }
+  function copyLink(){
+    syncUrl();
+    var url=location.href,msg=$('copymsg');
+    function done(ok){msg.textContent=ok?'Link copied':'Copy failed; copy the address bar URL';setTimeout(function(){msg.textContent='';},3000);}
+    function fallback(){try{var ta=document.createElement('textarea');ta.value=url;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=document.execCommand('copy');document.body.removeChild(ta);done(ok);}catch(e){done(false);}}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(function(){done(true);},fallback);else fallback();
+  }
   var $=function(id){return document.getElementById(id);};
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function fmt(n){return (n==null)?'–':Number(n).toLocaleString('en-US');}
@@ -243,7 +313,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
       (s.byAts||[]).map(function(a){return '<div class="stat"><div class="k">'+esc(atsName(a.ats))+'</div><div class="v">'+fmt(a.openRoles)+' <span class="muted" style="font-size:12px;font-weight:400">roles · '+a.companies+' cos</span></div></div>';}).join('');
     var sel=$('company');
     var chips=(s.byCompany||[]).slice().sort(function(a,b){return a.company.localeCompare(b.company);});
-    $('companies').innerHTML=chips.map(function(c){return '<button class="chip" data-c="'+esc(c.company)+'" title="'+esc(atsName(c.ats))+(c.status&&c.status!=='ok'?' · board '+esc(c.status):'')+'"><b>'+esc(c.company)+'</b> <span>'+(c.openRoles==null?'No data':fmt(c.openRoles))+'</span></button>';}).join('');
+    $('companies').innerHTML=chips.map(function(c){return '<button class="chip" data-c="'+esc(c.company)+'" title="'+esc(atsName(c.ats))+(c.status&&c.status!=='ok'?' · board '+esc(c.status):'')+(boardPull[c.company]?' · pulled '+esc(utcShort(boardPull[c.company])):'')+'"><b>'+esc(c.company)+'</b> <span>'+(c.openRoles==null?'No data':fmt(c.openRoles))+'</span></button>';}).join('');
     chips.forEach(function(c){var o=document.createElement('option');o.value=c.company;o.textContent=c.company+' ('+(c.openRoles==null?'No data':c.openRoles)+')';sel.appendChild(o);});
     Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){b.addEventListener('click',function(){sel.value=(sel.value===b.dataset.c)?'':b.dataset.c;render();});});
     if(state.updatedAt){var d=new Date(state.updatedAt);$('updated').textContent='Last updated '+state.updatedAt.replace('T',' ').replace('Z',' UTC')+'.';}
@@ -267,7 +337,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     $('deltanote').innerHTML=$('deltanote').innerHTML+esc(note);
     var cds=dl.companyDeltas||[];
     $('cdrows').innerHTML=cds.length?cds.map(function(c){
-      return '<tr><td class="nowrap"><a href="#" data-co="'+esc(c.company)+'">'+esc(c.company)+'</a></td><td class="num">'+cnt(c.openRoles)+(c.status&&c.status!=='ok'?' <span class="muted" style="font-size:11px">('+esc(c.status==='suspect_drop'?'suspect drop':c.status)+')</span>':'')+'</td><td class="num">'+dcell(c.deltaSincePrevRun)+'</td><td class="num">'+dcell(c.delta7d,c.delta7dStatus)+'</td></tr>';
+      return '<tr><td class="nowrap" title="'+esc(boardPull[c.company]?'Board pulled '+utcShort(boardPull[c.company]):'')+'"><a href="#" data-co="'+esc(c.company)+'">'+esc(c.company)+'</a>'+(boardPull[c.company]?'<span class="pulled">pulled '+esc(utcShort(boardPull[c.company]).slice(11))+'</span>':'')+'</td><td class="num">'+cnt(c.openRoles)+(c.status&&c.status!=='ok'?' <span class="muted" style="font-size:11px">('+esc(c.status==='suspect_drop'?'suspect drop':c.status)+')</span>':'')+'</td><td class="num">'+dcell(c.deltaSincePrevRun)+'</td><td class="num">'+dcell(c.delta7d,c.delta7dStatus)+'</td></tr>';
     }).join('')+(dl.totalOpenRoles!=null?'<tr><td><b>All companies</b></td><td class="num"><b>'+fmt(dl.totalOpenRoles)+'</b></td><td class="num">'+dcell(dl.totalDeltaSincePrevRun)+'</td><td class="num">'+dcell(dl.totalDelta7d,dl.delta7dStatus)+'</td></tr>':''):'<tr><td colspan="4" class="empty">No delta data.</td></tr>';
     Array.prototype.forEach.call(document.querySelectorAll('#cdrows a[data-co]'),function(a){a.addEventListener('click',function(e){e.preventDefault();$('company').value=a.dataset.co;render();$('rows').scrollIntoView({behavior:'smooth'});});});
     var rfs=(state.summary&&state.summary.roleFamilyBreakdown)||dl.roleFamilyBreakdown||[];
@@ -348,6 +418,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 
   function render(){
     var rows=filtered();
+    syncUrl();
     Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){b.classList.toggle('on',b.dataset.c===$('company').value);});
     $('count').textContent=rows.length+' of '+state.jobs.length+' listed roles shown';
     if(!rows.length){$('rows').innerHTML='<tr><td colspan="7" class="empty">No roles match these filters.</td></tr>';return;}
@@ -366,12 +437,19 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 
   ['q','company','family','ats','remote','eng','newonly','sort'].forEach(function(id){var el=$(id);el.addEventListener(id==='q'?'input':'change',render);});
 
+  hydrateUrl();
+  $('copylink').addEventListener('click',copyLink);
   fetch('data.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){
     state.jobs=d.jobs||[];state.summary=d.summary||{};state.updatedAt=d.updatedAt;
     dl=d.deltas||{};
+    ((d.boardStatus)||(d.summary&&d.summary.boardStatus)||[]).forEach(function(b){if(b&&b.company&&b.fetchedAtUtc)boardPull[b.company]=b.fetchedAtUtc;});
+    var pulls=Object.keys(boardPull).map(function(k){return boardPull[k];}).sort();
+    if(pulls.length)$('boardpulls').textContent='Board pull times: '+pulls.length+' boards pulled '+utcShort(pulls[0])+(pulls[pulls.length-1]!==pulls[0]?' – '+utcShort(pulls[pulls.length-1]):'')+' (hover a company for its exact time).';
     freshness(d,false);
     setupNewSince();
-    renderStats();renderDeltas();render();
+    renderStats();renderDeltas();
+    hydrateSelects();
+    render();
     window.__trackerReady=true;
   }).catch(function(err){
     freshness(null,true);
