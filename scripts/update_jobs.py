@@ -3,7 +3,11 @@
 
 Python 3.8+ standard library only. Fetches open roles from public, logged-out
 career-board JSON endpoints (Greenhouse, Lever, Ashby, SmartRecruiters) and
-writes docs/data.json, docs/data.csv and docs/meta.json.
+writes docs/data.json, docs/data.csv, docs/meta.json and docs/history.json.
+
+Also classifies every open role into a role family and records per-company and
+per-role-family counts in docs/history.json (up to 30 days) to compute run-over-run
+and week-over-week hiring deltas.
 
 Usage: python3 scripts/update_jobs.py
 """
@@ -218,9 +222,232 @@ def fetch_company(c):
             continue
         j.update({"company": name, "ats": ats})
         j["engineeringOrAi"] = bool(ENG_AI_RE.search(" ".join(filter(None, [j["title"], j.get("department")]))))
+        j["roleFamily"] = role_family(j["title"], j.get("department"))
         rows.append(j)
     return {"company": name, "ats": ats, "slug": slug, "status": st, "jobs": rows,
             "seconds": round(time.time() - t0, 2)}
+
+
+
+# ---------------------------------------------------------------- role families
+ROLE_FAMILIES = ["Engineering", "AI / ML / Research", "Product & Design", "Sales / GTM",
+                 "Operations / Finance / Legal", "Other"]
+
+AI_CORE_RE = re.compile(
+    r"\b(machine learning|ml|llms?|research scientist|researcher|research engineer|research|data scien\w*|"
+    r"applied scien\w*|deep learning|nlp|computer vision|reinforcement learning|alignment|interpretability|"
+    r"pre-?training|post-?training|member of technical staff)\b", re.I)
+AI_WORD_RE = re.compile(r"\b(ai|a\.i\.|artificial intelligence|evals?)\b", re.I)
+AI_DEPT_RE = re.compile(r"\b(ai|machine learning|ml|research|applied ai|data science)\b", re.I)
+ENG_RE = re.compile(
+    r"\b(engineer|engineers|engineering|developer|software|swe|sre|devops|infrastructure|architect|"
+    r"security|backend|back-end|frontend|front-end|full[- ]?stack|mobile|ios|android|firmware|embedded|"
+    r"hardware|robotics|technical staff|qa|it)\b", re.I)
+PRODUCT_DESIGN_RE = re.compile(
+    r"\b(product manag\w*|product lead|product owner|product operations|product analyst|head of product|"
+    r"director of product|designers?|design manager|design lead|ux|ui|user research\w*|creative director)\b", re.I)
+GTM_RE = re.compile(
+    r"\b(sales|account executive|account manager|account director|accounts? (receivable|payable)|account management|"
+    r"business development|bdr|sdr|go[- ]to[- ]market|gtm|marketing|growth|partnerships?|partner manager|"
+    r"customer success|customer experience|customer support|customer service|support|solutions? (engineer|consultant|architect)|"
+    r"forward deployed|deployment strategist|demand generation|communications|content|copywriter|community|"
+    r"enablement|alliances|renewals|deal (strategist|desk|team)|engagement manager|campaign|technical account)\b", re.I)
+OPS_RE = re.compile(
+    r"\b(operations|operating|ops|finance|financial|accounting|accountant|payroll|tax|treasury|legal|"
+    r"counsel|attorney|paralegal|contracts?|compliance|people|recruit\w*|talent|human resources|hr|workplace|"
+    r"facilities|administrative|executive assistant|office|procurement|sourcing|supply chain|logistics|"
+    r"manufactur\w*|fleet|analyst|strategy|strategist|strategic|chief of staff|program manager|project manager|"
+    r"risk|audit|fraud|underwrit\w*|trust|safety|policy|public affairs|external affairs|government|"
+    r"privacy|corporate development|revenue operations)\b", re.I)
+
+
+PEOPLE_RE = re.compile(r"\b(recruit\w*|administrative|executive assistant|people partner|talent)\b", re.I)
+GTM_ENG_RE = re.compile(r"\b(solutions? (architect|engineer)s?|forward deployed|sales engineer|field engineer)\b", re.I)
+
+
+def role_family(title, department):
+    """Deterministic role-family classification: title keywords first (in priority order), then department."""
+    t = title or ""
+    d = department or ""
+    both = t + " " + d
+    eng = bool(ENG_RE.search(t))
+    if PEOPLE_RE.search(t):
+        return "Operations / Finance / Legal"
+    if GTM_ENG_RE.search(t):
+        return "Sales / GTM"
+    if AI_CORE_RE.search(t) or (AI_WORD_RE.search(t) and eng):
+        return "AI / ML / Research"
+    if PRODUCT_DESIGN_RE.search(t) and not eng:
+        return "Product & Design"
+    if GTM_RE.search(t) and not eng:
+        return "Sales / GTM"
+    if eng or ENG_RE.search(d):
+        if AI_DEPT_RE.search(d) and not GTM_RE.search(t):
+            return "AI / ML / Research"
+        return "Engineering"
+    if GTM_RE.search(t) or (AI_WORD_RE.search(t) and re.search(r"\b(architect|sales|account)\b", t, re.I)):
+        return "Sales / GTM"
+    if OPS_RE.search(t):
+        return "Operations / Finance / Legal"
+    if re.search(r"\b(applied ai|ai outcomes|ai architecture)\b", t, re.I):
+        return "AI / ML / Research"
+    if AI_DEPT_RE.search(d):
+        return "AI / ML / Research"
+    if PRODUCT_DESIGN_RE.search(d) or re.search(r"\bdesign\b", d, re.I):
+        return "Product & Design"
+    if GTM_RE.search(d) or re.search(r"\b(gtm|go to market|revenue)\b", d, re.I):
+        return "Sales / GTM"
+    if OPS_RE.search(d):
+        return "Operations / Finance / Legal"
+    return "Other"
+
+
+HISTORY_DAYS = 30
+SAME_RUN_HOURS = 3.0
+WEEK_MIN_HOURS = 6.5 * 24
+WEEK_MAX_HOURS = 8.0 * 24
+
+
+def _parse(ts):
+    try:
+        d = dt.datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+    except Exception:
+        return None
+
+
+def load_history(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            h = json.load(f)
+        if isinstance(h, dict) and isinstance(h.get("snapshots"), list):
+            return h["snapshots"]
+    except Exception:
+        pass
+    return []
+
+
+def build_history_and_deltas(updated_at, now, companies, all_jobs):
+    """Append this run's per-company / per-role-family counts to docs/history.json and compute deltas.
+    Companies whose board failed this run are absent from this snapshot, so their deltas are null."""
+    path = os.path.join(DOCS, "history.json")
+    snaps = [s for s in load_history(path) if isinstance(s, dict) and s.get("updatedAt")]
+    counts = {}
+    for c in companies:
+        counts[c["company"]] = {f: 0 for f in ROLE_FAMILIES}
+    for j in all_jobs:
+        counts[j["company"]][j["roleFamily"]] += 1
+    snap = {
+        "updatedAt": updated_at,
+        "total": len(all_jobs),
+        "companies": {c: sum(v.values()) for c, v in counts.items()},
+        "families": {f: sum(v[f] for v in counts.values()) for f in ROLE_FAMILIES},
+        "companyFamilies": counts,
+    }
+    if snaps:
+        last = _parse(snaps[-1]["updatedAt"])
+        if last and abs((now - last).total_seconds()) / 3600 < SAME_RUN_HOURS:
+            snaps = snaps[:-1]
+    snaps.append(snap)
+    cutoff = now - dt.timedelta(days=HISTORY_DAYS)
+    snaps = [s for s in snaps if (_parse(s["updatedAt"]) or now) >= cutoff]
+
+    prev = snaps[-2] if len(snaps) >= 2 else None
+    target = now - dt.timedelta(days=7)
+    week = None
+    best = None
+    for s in snaps[:-1]:
+        t = _parse(s["updatedAt"])
+        if not t:
+            continue
+        age_h = (now - t).total_seconds() / 3600
+        if WEEK_MIN_HOURS <= age_h <= WEEK_MAX_HOURS:
+            gap = abs((t - target).total_seconds())
+            if best is None or gap < best:
+                best, week = gap, s
+    first_at = snaps[0]["updatedAt"]
+    span_days = round((now - (_parse(first_at) or now)).total_seconds() / 86400, 2)
+
+    def diff(cur_map, snap_, key):
+        if snap_ is None:
+            return None
+        old = (snap_.get(key) or {}).get(cur_map)
+        return None  # placeholder replaced below
+
+    company_deltas = []
+    for c in companies:
+        name = c["company"]
+        cur = c["openRoles"]
+        prev_v = (prev.get("companies") or {}).get(name) if prev else None
+        week_v = (week.get("companies") or {}).get(name) if week else None
+        company_deltas.append({
+            "company": name,
+            "ats": c["ats"],
+            "openRoles": cur,
+            "deltaSincePrevRun": (cur - prev_v) if prev_v is not None else None,
+            "delta7d": (cur - week_v) if week_v is not None else None,
+            "delta7dStatus": "ok" if week_v is not None else "Baseline (tracking)",
+            "roleFamilies": {f: {
+                "openRoles": counts[name][f],
+                "deltaSincePrevRun": (counts[name][f] - prev["companyFamilies"][name][f])
+                    if prev and name in (prev.get("companyFamilies") or {}) and f in prev["companyFamilies"][name] else None,
+                "delta7d": (counts[name][f] - week["companyFamilies"][name][f])
+                    if week and name in (week.get("companyFamilies") or {}) and f in week["companyFamilies"][name] else None,
+            } for f in ROLE_FAMILIES},
+        })
+    company_deltas.sort(key=lambda c: -c["openRoles"])
+
+    fam_rows = []
+    for f in ROLE_FAMILIES:
+        cur = snap["families"][f]
+        prev_v = (prev.get("families") or {}).get(f) if prev else None
+        week_v = (week.get("families") or {}).get(f) if week else None
+        # Family totals are only comparable when the same set of companies was fetched in both snapshots.
+        same_prev = prev is not None and set(prev.get("companies") or {}) == set(snap["companies"])
+        same_week = week is not None and set(week.get("companies") or {}) == set(snap["companies"])
+        fam_rows.append({
+            "roleFamily": f,
+            "openRoles": cur,
+            "sharePct": round(cur / len(all_jobs) * 100, 1) if all_jobs else None,
+            "deltaSincePrevRun": (cur - prev_v) if (same_prev and prev_v is not None) else None,
+            "delta7d": (cur - week_v) if (same_week and week_v is not None) else None,
+            "delta7dStatus": "ok" if (same_week and week_v is not None) else "Baseline (tracking)",
+        })
+
+    total_prev = prev.get("total") if prev and set(prev.get("companies") or {}) == set(snap["companies"]) else None
+    total_week = week.get("total") if week and set(week.get("companies") or {}) == set(snap["companies"]) else None
+    deltas = {
+        "snapshotCount": len(snaps),
+        "historyStartAt": first_at,
+        "historySpanDays": span_days,
+        "previousRunAt": prev["updatedAt"] if prev else None,
+        "weekAgoSnapshotAt": week["updatedAt"] if week else None,
+        "delta7dStatus": "ok" if week else "Baseline (tracking)",
+        "totalOpenRoles": len(all_jobs),
+        "totalDeltaSincePrevRun": (len(all_jobs) - total_prev) if total_prev is not None else None,
+        "totalDelta7d": (len(all_jobs) - total_week) if total_week is not None else None,
+        "roleFamilies": ROLE_FAMILIES,
+        "companyDeltas": company_deltas,
+        "roleFamilyBreakdown": fam_rows,
+        "notes": {
+            "roleFamily": "Deterministic keyword rules on job title first, then department. Families: " + ", ".join(ROLE_FAMILIES) + ".",
+            "deltaSincePrevRun": "Change in open roles since the previous ~6h snapshot. null until a previous snapshot exists.",
+            "delta7d": "Change versus the snapshot closest to 7 days earlier (between 6.5 and 8 days old). null with status 'Baseline (tracking)' until such a snapshot exists; never estimated.",
+            "history": "docs/history.json keeps up to 30 days of per-company and per-role-family open-role counts.",
+        },
+    }
+    hist = {
+        "description": "Snapshot history of open-role counts per company and per role family (up to 30 days, ~6h cadence). Used for run-over-run and 7-day deltas.",
+        "roleFamilies": ROLE_FAMILIES,
+        "snapshotCount": len(snaps),
+        "snapshots": snaps,
+    }
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(hist, f, ensure_ascii=False, separators=(",", ":"))
+        f.write("\n")
+    os.replace(tmp, path)
+    return deltas
 
 
 def main():
@@ -280,7 +507,7 @@ def main():
             picked_keys.add(k)
     picked = sorted(picked[:MAX_ROWS], key=lambda j: (j["postedAt"] or "", j["company"]), reverse=True)
 
-    fields = ["company", "ats", "title", "department", "location", "remote", "engineeringOrAi", "postedAt", "url"]
+    fields = ["company", "ats", "title", "department", "roleFamily", "location", "remote", "engineeringOrAi", "postedAt", "url"]
     rows = [{f: j.get(f) for f in fields} for j in picked]
 
     by_ats = {}
@@ -301,12 +528,17 @@ def main():
         "byCompany": sorted(companies, key=lambda c: -c["openRoles"]),
     }
     newest = [{f: j.get(f) for f in fields} for j in newest_first[:15]]
+    deltas = build_history_and_deltas(updated_at, now, companies, all_jobs)
+    summary["roleFamilyBreakdown"] = deltas["roleFamilyBreakdown"]
 
     os.makedirs(DOCS, exist_ok=True)
     data = {
         "updatedAt": updated_at,
         "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
         "summary": summary,
+        "deltas": deltas,
+        "companyDeltas": deltas["companyDeltas"],
+        "roleFamilyBreakdown": deltas["roleFamilyBreakdown"],
         "newestRoles": newest,
         "jobs": rows,
     }
