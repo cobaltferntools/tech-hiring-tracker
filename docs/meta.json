@@ -1,9 +1,140 @@
 {
- "updatedAt": "2026-12-20T01:19:40Z",
- "generatedInSeconds": 1.6,
+ "updatedAt": "2026-12-20T04:13:10Z",
+ "generatedInSeconds": 2.0,
  "refreshEveryHours": 6,
  "companiesTracked": 16,
+ "companiesOk": 16,
  "companiesFailed": [],
+ "boardStatus": [
+  {
+   "company": "Anthropic",
+   "ats": "greenhouse",
+   "slug": "anthropic",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 727
+  },
+  {
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "slug": "stripe",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 741
+  },
+  {
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "slug": "databricks",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 745
+  },
+  {
+   "company": "Figma",
+   "ats": "greenhouse",
+   "slug": "figma",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 152
+  },
+  {
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "slug": "scaleai",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 152
+  },
+  {
+   "company": "OpenAI",
+   "ats": "ashby",
+   "slug": "openai",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 906
+  },
+  {
+   "company": "Notion",
+   "ats": "ashby",
+   "slug": "notion",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 172
+  },
+  {
+   "company": "Ramp",
+   "ats": "ashby",
+   "slug": "ramp",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 183
+  },
+  {
+   "company": "Plaid",
+   "ats": "ashby",
+   "slug": "plaid",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 129
+  },
+  {
+   "company": "Cohere",
+   "ats": "ashby",
+   "slug": "cohere",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 135
+  },
+  {
+   "company": "Linear",
+   "ats": "ashby",
+   "slug": "linear",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 32
+  },
+  {
+   "company": "Palantir",
+   "ats": "lever",
+   "slug": "palantir",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 315
+  },
+  {
+   "company": "Zoox",
+   "ats": "lever",
+   "slug": "zoox",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 272
+  },
+  {
+   "company": "Wealthfront",
+   "ats": "lever",
+   "slug": "wealthfront",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 12
+  },
+  {
+   "company": "Canva",
+   "ats": "smartrecruiters",
+   "slug": "Canva",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 39
+  },
+  {
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "slug": "wise",
+   "status": "ok",
+   "httpStatus": "200",
+   "openRoles": 319
+  }
+ ],
  "totalOpenRoles": 5031,
  "displayedRoles": 360,
  "byAts": [
@@ -33,97 +164,113 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "openRoles": 727
+   "openRoles": 727,
+   "status": "ok"
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "slug": "stripe",
-   "openRoles": 741
+   "openRoles": 741,
+   "status": "ok"
   },
   {
    "company": "Databricks",
    "ats": "greenhouse",
    "slug": "databricks",
-   "openRoles": 745
+   "openRoles": 745,
+   "status": "ok"
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
    "slug": "figma",
-   "openRoles": 152
+   "openRoles": 152,
+   "status": "ok"
   },
   {
    "company": "Scale AI",
    "ats": "greenhouse",
    "slug": "scaleai",
-   "openRoles": 152
+   "openRoles": 152,
+   "status": "ok"
   },
   {
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "openRoles": 906
+   "openRoles": 906,
+   "status": "ok"
   },
   {
    "company": "Notion",
    "ats": "ashby",
    "slug": "notion",
-   "openRoles": 172
+   "openRoles": 172,
+   "status": "ok"
   },
   {
    "company": "Ramp",
    "ats": "ashby",
    "slug": "ramp",
-   "openRoles": 183
+   "openRoles": 183,
+   "status": "ok"
   },
   {
    "company": "Plaid",
    "ats": "ashby",
    "slug": "plaid",
-   "openRoles": 129
+   "openRoles": 129,
+   "status": "ok"
   },
   {
    "company": "Cohere",
    "ats": "ashby",
    "slug": "cohere",
-   "openRoles": 135
+   "openRoles": 135,
+   "status": "ok"
   },
   {
    "company": "Linear",
    "ats": "ashby",
    "slug": "linear",
-   "openRoles": 32
+   "openRoles": 32,
+   "status": "ok"
   },
   {
    "company": "Palantir",
    "ats": "lever",
    "slug": "palantir",
-   "openRoles": 315
+   "openRoles": 315,
+   "status": "ok"
   },
   {
    "company": "Zoox",
    "ats": "lever",
    "slug": "zoox",
-   "openRoles": 272
+   "openRoles": 272,
+   "status": "ok"
   },
   {
    "company": "Wealthfront",
    "ats": "lever",
    "slug": "wealthfront",
-   "openRoles": 12
+   "openRoles": 12,
+   "status": "ok"
   },
   {
    "company": "Canva",
    "ats": "smartrecruiters",
    "slug": "Canva",
-   "openRoles": 39
+   "openRoles": 39,
+   "status": "ok"
   },
   {
    "company": "Wise",
    "ats": "smartrecruiters",
    "slug": "wise",
-   "openRoles": 319
+   "openRoles": 319,
+   "status": "ok"
   }
  ],
  "actor": "https://apify.com/cobaltfern/ats-job-feed",
