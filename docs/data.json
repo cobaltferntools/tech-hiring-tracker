@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T00:24:21Z",
+ "updatedAt": "2026-12-20T01:19:40Z",
  "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
  "summary": {
   "totalOpenRoles": 5031,
@@ -175,14 +175,1474 @@
     "engineeringOrAiRoles": 4,
     "newestPostedAt": "2026-11-02T22:21:59Z"
    }
+  ],
+  "roleFamilyBreakdown": [
+   {
+    "roleFamily": "Engineering",
+    "openRoles": 1314,
+    "sharePct": 26.1,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "AI / ML / Research",
+    "openRoles": 654,
+    "sharePct": 13.0,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Product & Design",
+    "openRoles": 236,
+    "sharePct": 4.7,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Sales / GTM",
+    "openRoles": 1776,
+    "sharePct": 35.3,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Operations / Finance / Legal",
+    "openRoles": 876,
+    "sharePct": 17.4,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Other",
+    "openRoles": 175,
+    "sharePct": 3.5,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   }
   ]
  },
+ "deltas": {
+  "snapshotCount": 1,
+  "historyStartAt": "2026-12-20T01:19:40Z",
+  "historySpanDays": 0.0,
+  "previousRunAt": null,
+  "weekAgoSnapshotAt": null,
+  "delta7dStatus": "Baseline (tracking)",
+  "totalOpenRoles": 5031,
+  "totalDeltaSincePrevRun": null,
+  "totalDelta7d": null,
+  "roleFamilies": [
+   "Engineering",
+   "AI / ML / Research",
+   "Product & Design",
+   "Sales / GTM",
+   "Operations / Finance / Legal",
+   "Other"
+  ],
+  "companyDeltas": [
+   {
+    "company": "OpenAI",
+    "ats": "ashby",
+    "openRoles": 906,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 203,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 314,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 19,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 237,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 117,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 16,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Databricks",
+    "ats": "greenhouse",
+    "openRoles": 745,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 192,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 22,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 31,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 430,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 42,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 28,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Stripe",
+    "ats": "greenhouse",
+    "openRoles": 741,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 153,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 20,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 59,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 335,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 132,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 42,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Anthropic",
+    "ats": "greenhouse",
+    "openRoles": 727,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 208,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 153,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 14,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 182,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 129,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 41,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Wise",
+    "ats": "smartrecruiters",
+    "openRoles": 319,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 72,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 4,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 22,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 44,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 162,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 15,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Palantir",
+    "ats": "lever",
+    "openRoles": 315,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 131,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 7,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 13,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 101,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 60,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 3,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Zoox",
+    "ats": "lever",
+    "openRoles": 272,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 142,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 34,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 10,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 6,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 73,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 7,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Ramp",
+    "ats": "ashby",
+    "openRoles": 183,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 31,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 7,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 13,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 98,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 34,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Notion",
+    "ats": "ashby",
+    "openRoles": 172,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 45,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 7,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 3,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 94,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 22,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 1,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Figma",
+    "ats": "greenhouse",
+    "openRoles": 152,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 20,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 20,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 14,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 67,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 22,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 9,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Scale AI",
+    "ats": "greenhouse",
+    "openRoles": 152,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 36,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 27,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 13,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 39,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 29,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 8,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Cohere",
+    "ats": "ashby",
+    "openRoles": 135,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 20,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 23,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 3,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 60,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 29,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Plaid",
+    "ats": "ashby",
+    "openRoles": 129,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 39,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 15,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 12,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 38,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 20,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 5,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Canva",
+    "ats": "smartrecruiters",
+    "openRoles": 39,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 10,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 1,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 26,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 2,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Linear",
+    "ats": "ashby",
+    "openRoles": 32,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 8,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 1,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 6,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 17,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   },
+   {
+    "company": "Wealthfront",
+    "ats": "lever",
+    "openRoles": 12,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)",
+    "roleFamilies": {
+     "Engineering": {
+      "openRoles": 4,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "AI / ML / Research": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Product & Design": {
+      "openRoles": 3,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Sales / GTM": {
+      "openRoles": 2,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Operations / Finance / Legal": {
+      "openRoles": 3,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     },
+     "Other": {
+      "openRoles": 0,
+      "deltaSincePrevRun": null,
+      "delta7d": null
+     }
+    }
+   }
+  ],
+  "roleFamilyBreakdown": [
+   {
+    "roleFamily": "Engineering",
+    "openRoles": 1314,
+    "sharePct": 26.1,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "AI / ML / Research",
+    "openRoles": 654,
+    "sharePct": 13.0,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Product & Design",
+    "openRoles": 236,
+    "sharePct": 4.7,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Sales / GTM",
+    "openRoles": 1776,
+    "sharePct": 35.3,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Operations / Finance / Legal",
+    "openRoles": 876,
+    "sharePct": 17.4,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   },
+   {
+    "roleFamily": "Other",
+    "openRoles": 175,
+    "sharePct": 3.5,
+    "deltaSincePrevRun": null,
+    "delta7d": null,
+    "delta7dStatus": "Baseline (tracking)"
+   }
+  ],
+  "notes": {
+   "roleFamily": "Deterministic keyword rules on job title first, then department. Families: Engineering, AI / ML / Research, Product & Design, Sales / GTM, Operations / Finance / Legal, Other.",
+   "deltaSincePrevRun": "Change in open roles since the previous ~6h snapshot. null until a previous snapshot exists.",
+   "delta7d": "Change versus the snapshot closest to 7 days earlier (between 6.5 and 8 days old). null with status 'Baseline (tracking)' until such a snapshot exists; never estimated.",
+   "history": "docs/history.json keeps up to 30 days of per-company and per-role-family open-role counts."
+  }
+ },
+ "companyDeltas": [
+  {
+   "company": "OpenAI",
+   "ats": "ashby",
+   "openRoles": 906,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 203,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 314,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 19,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 237,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 117,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 16,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "openRoles": 745,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 192,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 22,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 31,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 430,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 42,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 28,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "openRoles": 741,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 153,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 20,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 59,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 335,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 132,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 42,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Anthropic",
+   "ats": "greenhouse",
+   "openRoles": 727,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 208,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 153,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 14,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 182,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 129,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 41,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "openRoles": 319,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 72,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 4,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 22,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 44,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 162,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 15,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Palantir",
+   "ats": "lever",
+   "openRoles": 315,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 131,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 7,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 13,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 101,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 60,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 3,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Zoox",
+   "ats": "lever",
+   "openRoles": 272,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 142,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 34,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 10,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 6,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 73,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 7,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Ramp",
+   "ats": "ashby",
+   "openRoles": 183,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 31,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 7,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 13,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 98,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 34,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Notion",
+   "ats": "ashby",
+   "openRoles": 172,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 45,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 7,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 3,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 94,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 22,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 1,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Figma",
+   "ats": "greenhouse",
+   "openRoles": 152,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 20,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 20,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 14,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 67,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 22,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 9,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "openRoles": 152,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 36,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 27,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 13,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 39,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 29,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 8,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Cohere",
+   "ats": "ashby",
+   "openRoles": 135,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 20,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 23,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 3,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 60,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 29,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Plaid",
+   "ats": "ashby",
+   "openRoles": 129,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 39,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 15,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 12,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 38,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 20,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 5,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Canva",
+   "ats": "smartrecruiters",
+   "openRoles": 39,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 10,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 1,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 26,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 2,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Linear",
+   "ats": "ashby",
+   "openRoles": 32,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 8,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 1,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 6,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 17,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  },
+  {
+   "company": "Wealthfront",
+   "ats": "lever",
+   "openRoles": 12,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)",
+   "roleFamilies": {
+    "Engineering": {
+     "openRoles": 4,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "AI / ML / Research": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Product & Design": {
+     "openRoles": 3,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Sales / GTM": {
+     "openRoles": 2,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Operations / Finance / Legal": {
+     "openRoles": 3,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    },
+    "Other": {
+     "openRoles": 0,
+     "deltaSincePrevRun": null,
+     "delta7d": null
+    }
+   }
+  }
+ ],
+ "roleFamilyBreakdown": [
+  {
+   "roleFamily": "Engineering",
+   "openRoles": 1314,
+   "sharePct": 26.1,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)"
+  },
+  {
+   "roleFamily": "AI / ML / Research",
+   "openRoles": 654,
+   "sharePct": 13.0,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)"
+  },
+  {
+   "roleFamily": "Product & Design",
+   "openRoles": 236,
+   "sharePct": 4.7,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)"
+  },
+  {
+   "roleFamily": "Sales / GTM",
+   "openRoles": 1776,
+   "sharePct": 35.3,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)"
+  },
+  {
+   "roleFamily": "Operations / Finance / Legal",
+   "openRoles": 876,
+   "sharePct": 17.4,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)"
+  },
+  {
+   "roleFamily": "Other",
+   "openRoles": 175,
+   "sharePct": 3.5,
+   "deltaSincePrevRun": null,
+   "delta7d": null,
+   "delta7dStatus": "Baseline (tracking)"
+  }
+ ],
  "newestRoles": [
   {
    "company": "Anthropic",
    "ats": "greenhouse",
    "title": "Finance Systems Integration Engineer",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -194,6 +1654,7 @@
    "ats": "ashby",
    "title": "Field and Events Marketing Manager, Canada",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "Remote (Canada)",
    "remote": true,
    "engineeringOrAi": false,
@@ -205,6 +1666,7 @@
    "ats": "ashby",
    "title": "Field and Events Marketing Manager, UK",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -216,6 +1678,7 @@
    "ats": "ashby",
    "title": "Organic Growth Lead, International",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -227,6 +1690,7 @@
    "ats": "ashby",
    "title": "Paid Growth Lead, International",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -238,6 +1702,7 @@
    "ats": "ashby",
    "title": "Senior Account Executive, US Federal Defense and Intelligence",
    "department": "Revenue",
+   "roleFamily": "Sales / GTM",
    "location": "Washington, DC",
    "remote": true,
    "engineeringOrAi": false,
@@ -249,6 +1714,7 @@
    "ats": "greenhouse",
    "title": "Research Operations, Security Labs",
    "department": null,
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -260,6 +1726,7 @@
    "ats": "greenhouse",
    "title": "Staff+ Hypervisor Engineer, Security Labs",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -271,6 +1738,7 @@
    "ats": "ashby",
    "title": "Executive Recruiter, AMER",
    "department": "People",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -282,6 +1750,7 @@
    "ats": "greenhouse",
    "title": "Financial Controls & Governance, Corporate Controllership",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -293,6 +1762,7 @@
    "ats": "lever",
    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
    "department": "Delta",
+   "roleFamily": "Sales / GTM",
    "location": "Warsaw, Poland",
    "remote": false,
    "engineeringOrAi": true,
@@ -304,6 +1774,7 @@
    "ats": "greenhouse",
    "title": "Order Management Lead",
    "department": null,
+   "roleFamily": "Other",
    "location": "San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -315,6 +1786,7 @@
    "ats": "ashby",
    "title": "Sustaining Test Engineer",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -326,6 +1798,7 @@
    "ats": "ashby",
    "title": "Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": true,
@@ -337,6 +1810,7 @@
    "ats": "lever",
    "title": "Manager, Ground Operations Training",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -350,6 +1824,7 @@
    "ats": "greenhouse",
    "title": "Finance Systems Integration Engineer",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -361,6 +1836,7 @@
    "ats": "ashby",
    "title": "Field and Events Marketing Manager, Canada",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "Remote (Canada)",
    "remote": true,
    "engineeringOrAi": false,
@@ -372,6 +1848,7 @@
    "ats": "ashby",
    "title": "Field and Events Marketing Manager, UK",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -383,6 +1860,7 @@
    "ats": "ashby",
    "title": "Organic Growth Lead, International",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -394,6 +1872,7 @@
    "ats": "ashby",
    "title": "Paid Growth Lead, International",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -405,6 +1884,7 @@
    "ats": "ashby",
    "title": "Senior Account Executive, US Federal Defense and Intelligence",
    "department": "Revenue",
+   "roleFamily": "Sales / GTM",
    "location": "Washington, DC",
    "remote": true,
    "engineeringOrAi": false,
@@ -416,6 +1896,7 @@
    "ats": "greenhouse",
    "title": "Research Operations, Security Labs",
    "department": null,
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -427,6 +1908,7 @@
    "ats": "greenhouse",
    "title": "Staff+ Hypervisor Engineer, Security Labs",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -438,6 +1920,7 @@
    "ats": "ashby",
    "title": "Executive Recruiter, AMER",
    "department": "People",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -449,6 +1932,7 @@
    "ats": "greenhouse",
    "title": "Financial Controls & Governance, Corporate Controllership",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -460,6 +1944,7 @@
    "ats": "lever",
    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
    "department": "Delta",
+   "roleFamily": "Sales / GTM",
    "location": "Warsaw, Poland",
    "remote": false,
    "engineeringOrAi": true,
@@ -471,6 +1956,7 @@
    "ats": "greenhouse",
    "title": "Order Management Lead",
    "department": null,
+   "roleFamily": "Other",
    "location": "San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -482,6 +1968,7 @@
    "ats": "ashby",
    "title": "Sustaining Test Engineer",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -493,6 +1980,7 @@
    "ats": "ashby",
    "title": "Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": true,
@@ -504,6 +1992,7 @@
    "ats": "lever",
    "title": "Manager, Ground Operations Training",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -515,6 +2004,7 @@
    "ats": "greenhouse",
    "title": "Sr. Forward Deployed Engineer",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Toronto, Canada",
    "remote": false,
    "engineeringOrAi": true,
@@ -526,6 +2016,7 @@
    "ats": "ashby",
    "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
    "department": "User Operations",
+   "roleFamily": "AI / ML / Research",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": true,
@@ -537,6 +2028,7 @@
    "ats": "ashby",
    "title": "AI Support Engineer, Ads - Singapore",
    "department": "User Operations",
+   "roleFamily": "AI / ML / Research",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": true,
@@ -548,6 +2040,7 @@
    "ats": "ashby",
    "title": "AI Support Engineer, Ads - Dublin (Weekend Shift)",
    "department": "User Operations",
+   "roleFamily": "AI / ML / Research",
    "location": "Dublin, Ireland",
    "remote": false,
    "engineeringOrAi": true,
@@ -559,6 +2052,7 @@
    "ats": "ashby",
    "title": "AI Support Engineer, Ads - Dublin",
    "department": "User Operations",
+   "roleFamily": "AI / ML / Research",
    "location": "Dublin, Ireland",
    "remote": false,
    "engineeringOrAi": true,
@@ -570,6 +2064,7 @@
    "ats": "ashby",
    "title": "Engineering Manager - Account Verification",
    "department": "All Departments",
+   "roleFamily": "Engineering",
    "location": "New York City Office",
    "remote": true,
    "engineeringOrAi": true,
@@ -581,6 +2076,7 @@
    "ats": "ashby",
    "title": "Engineering Manager, Agentic Platform",
    "department": "Engineering & Infra",
+   "roleFamily": "Engineering",
    "location": "Toronto",
    "remote": true,
    "engineeringOrAi": true,
@@ -592,6 +2088,7 @@
    "ats": "ashby",
    "title": "Senior Specialist, Developer Marketing",
    "department": "Marketing",
+   "roleFamily": "Engineering",
    "location": "New York",
    "remote": true,
    "engineeringOrAi": true,
@@ -603,6 +2100,7 @@
    "ats": "ashby",
    "title": "Strategy & Operations Programs, Support",
    "department": "User Operations",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": false,
@@ -614,6 +2112,7 @@
    "ats": "ashby",
    "title": "Head of Vendor Operations and Workforce Management",
    "department": "User Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -625,6 +2124,7 @@
    "ats": "lever",
    "title": "Senior Real Estate Transaction Manager",
    "department": "Finance, Places and Build",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -636,6 +2136,7 @@
    "ats": "ashby",
    "title": "Head of Product Engagement, User Ops",
    "department": "User Operations",
+   "roleFamily": "Product & Design",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -647,6 +2148,7 @@
    "ats": "ashby",
    "title": "Technical Systems Program Manager, Support",
    "department": "User Operations",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -658,6 +2160,7 @@
    "ats": "greenhouse",
    "title": "Site Lead, Data Center Security Operations",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Lubbock, Texas",
    "remote": false,
    "engineeringOrAi": false,
@@ -669,6 +2172,7 @@
    "ats": "ashby",
    "title": "Machine Learning Engineer, Growth",
    "department": "Applied AI",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -680,6 +2184,7 @@
    "ats": "greenhouse",
    "title": "Recruiter, Public Sector",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Washington, DC",
    "remote": false,
    "engineeringOrAi": false,
@@ -691,6 +2196,7 @@
    "ats": "greenhouse",
    "title": "Engineering Manager, Access Programs",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": true,
@@ -702,6 +2208,7 @@
    "ats": "ashby",
    "title": "Account Director, Central and Eastern Europe / Ukraine",
    "department": "OpenAI for Gov",
+   "roleFamily": "Sales / GTM",
    "location": "Poland - Remote",
    "remote": true,
    "engineeringOrAi": false,
@@ -713,6 +2220,7 @@
    "ats": "ashby",
    "title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
    "department": "User Operations",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": true,
@@ -724,6 +2232,7 @@
    "ats": "ashby",
    "title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
    "department": "Go To Market",
+   "roleFamily": "AI / ML / Research",
    "location": "US - Remote",
    "remote": true,
    "engineeringOrAi": true,
@@ -735,6 +2244,7 @@
    "ats": "ashby",
    "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
    "department": "Go To Market",
+   "roleFamily": "AI / ML / Research",
    "location": "New York City",
    "remote": true,
    "engineeringOrAi": true,
@@ -746,6 +2256,7 @@
    "ats": "lever",
    "title": "Chassis Structures Engineer",
    "department": "Vehicle Development",
+   "roleFamily": "Engineering",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -757,6 +2268,7 @@
    "ats": "ashby",
    "title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
    "department": "Go To Market",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": true,
@@ -768,6 +2280,7 @@
    "ats": "greenhouse",
    "title": "Staff+ Security Engineer, Public Sector",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Washington, DC",
    "remote": false,
    "engineeringOrAi": true,
@@ -779,6 +2292,7 @@
    "ats": "ashby",
    "title": "Financial Reporting Manager",
    "department": "Business Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Canada",
    "remote": true,
    "engineeringOrAi": false,
@@ -790,6 +2304,7 @@
    "ats": "ashby",
    "title": "Content Designer",
    "department": "Product Design",
+   "roleFamily": "Product & Design",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -801,6 +2316,7 @@
    "ats": "greenhouse",
    "title": "Director, Enterprise Sales",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Milan, Italy",
    "remote": false,
    "engineeringOrAi": false,
@@ -812,6 +2328,7 @@
    "ats": "ashby",
    "title": "DACH Policy & Partnerships Lead",
    "department": "Global Affairs",
+   "roleFamily": "Sales / GTM",
    "location": "Berlin, Germany",
    "remote": true,
    "engineeringOrAi": false,
@@ -823,6 +2340,7 @@
    "ats": "greenhouse",
    "title": "Head of Specialist Solutions Architecture, Revenue Suite (Billing)",
    "department": null,
+   "roleFamily": "Other",
    "location": "USA",
    "remote": false,
    "engineeringOrAi": false,
@@ -834,6 +2352,7 @@
    "ats": "greenhouse",
    "title": "Specialist Solutions Architect, Payments (OCS)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "USA",
    "remote": false,
    "engineeringOrAi": true,
@@ -845,6 +2364,7 @@
    "ats": "greenhouse",
    "title": "Product Lead, Terminal Hardware",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, California",
    "remote": false,
    "engineeringOrAi": true,
@@ -856,6 +2376,7 @@
    "ats": "greenhouse",
    "title": "Customer Success Manager, Issuing",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Chicago, IL; Atlanta, GA",
    "remote": false,
    "engineeringOrAi": false,
@@ -867,6 +2388,7 @@
    "ats": "greenhouse",
    "title": "Applied AI Architect, Cyber Partnerships",
    "department": null,
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": true,
@@ -878,6 +2400,7 @@
    "ats": "greenhouse",
    "title": "Contracts Manager",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -889,6 +2412,7 @@
    "ats": "ashby",
    "title": "Billing Support Specialist - CX",
    "department": "Customer Experience",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": false,
@@ -900,6 +2424,7 @@
    "ats": "greenhouse",
    "title": "Staff Software Engineer, Transactional Databases",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Seattle",
    "remote": false,
    "engineeringOrAi": true,
@@ -911,6 +2436,7 @@
    "ats": "greenhouse",
    "title": "Associate Applied AI, Rotational Program",
    "department": null,
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -922,6 +2448,7 @@
    "ats": "ashby",
    "title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
    "department": "Security",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -933,6 +2460,7 @@
    "ats": "ashby",
    "title": "Account Director, Partnerships - International Public Sector",
    "department": "OpenAI for Gov",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": true,
    "engineeringOrAi": false,
@@ -944,6 +2472,7 @@
    "ats": "ashby",
    "title": "Account Director, LATAM",
    "department": "OpenAI for Gov",
+   "roleFamily": "Sales / GTM",
    "location": "São Paulo",
    "remote": true,
    "engineeringOrAi": false,
@@ -955,6 +2484,7 @@
    "ats": "ashby",
    "title": "AI Support Engineer, Ads - San Francisco",
    "department": "User Operations",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": true,
@@ -966,6 +2496,7 @@
    "ats": "greenhouse",
    "title": "Head of EMEA Expansion and Payment Methods Partnerships",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -977,6 +2508,7 @@
    "ats": "greenhouse",
    "title": "Solutions Architect - Financial Services (Insurance)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C.",
    "remote": false,
    "engineeringOrAi": true,
@@ -988,6 +2520,7 @@
    "ats": "ashby",
    "title": "Applied AI Engineer, Plugins",
    "department": "Go To Market",
+   "roleFamily": "AI / ML / Research",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": true,
@@ -999,6 +2532,7 @@
    "ats": "smartrecruiters",
    "title": "Customer Support Senior Team Lead",
    "department": "Customer Service",
+   "roleFamily": "Sales / GTM",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -1010,6 +2544,7 @@
    "ats": "greenhouse",
    "title": "Head of AMER Deal Strategy",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "US",
    "remote": false,
    "engineeringOrAi": false,
@@ -1021,6 +2556,7 @@
    "ats": "smartrecruiters",
    "title": "NorthAm People Partner Lead",
    "department": "Human Resources",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Austin, TX, United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -1032,6 +2568,7 @@
    "ats": "ashby",
    "title": "Construction Manager, Compute",
    "department": "Scaling",
+   "roleFamily": "Other",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -1043,6 +2580,7 @@
    "ats": "ashby",
    "title": "Lead Creative Producer, Product Launches",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "New York, NY (HQ)",
    "remote": true,
    "engineeringOrAi": false,
@@ -1054,6 +2592,7 @@
    "ats": "smartrecruiters",
    "title": "Customer Support Specialist - Japanese Speaker",
    "department": "Customer Service",
+   "roleFamily": "Sales / GTM",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -1065,6 +2604,7 @@
    "ats": "smartrecruiters",
    "title": "KYC Operations Team Lead",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -1076,6 +2616,7 @@
    "ats": "ashby",
    "title": "Strategic Sourcing Manager – EDA, Third-Party IP, and Emulation",
    "department": "Scaling",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -1087,6 +2628,7 @@
    "ats": "ashby",
    "title": "Strategic Sourcing Manager – ASICs",
    "department": "Scaling",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -1098,6 +2640,7 @@
    "ats": "smartrecruiters",
    "title": "KYC Operations Associate Analyst",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -1109,6 +2652,7 @@
    "ats": "greenhouse",
    "title": "Infrastructure Supply Chain Accounting",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": true,
@@ -1120,6 +2664,7 @@
    "ats": "greenhouse",
    "title": "Infrastructure Capex Accounting",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": true,
@@ -1131,6 +2676,7 @@
    "ats": "ashby",
    "title": "Senior Accountant",
    "department": "Business Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -1142,6 +2688,7 @@
    "ats": "smartrecruiters",
    "title": "Product Compliance and Risk Manager - Account Integrity",
    "department": "Production",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -1153,6 +2700,7 @@
    "ats": "smartrecruiters",
    "title": "Product Compliance and Risk Manager - Send Scam Prevention",
    "department": "Production",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -1164,6 +2712,7 @@
    "ats": "smartrecruiters",
    "title": "Engineering Lead - Fincrime (AUP)",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "Tallinn, Estonia",
    "remote": false,
    "engineeringOrAi": true,
@@ -1175,6 +2724,7 @@
    "ats": "greenhouse",
    "title": "Technical Program Manager, Business Systems",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA • New York, NY • United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -1186,6 +2736,7 @@
    "ats": "smartrecruiters",
    "title": "Staff ML Scientist / Engineer",
    "department": "Analyst",
+   "roleFamily": "AI / ML / Research",
    "location": "Tallinn, Estonia",
    "remote": false,
    "engineeringOrAi": true,
@@ -1197,6 +2748,7 @@
    "ats": "ashby",
    "title": "Solutions Engineer, Ads Solutions",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "Dublin, Ireland",
    "remote": true,
    "engineeringOrAi": true,
@@ -1208,6 +2760,7 @@
    "ats": "ashby",
    "title": "Analog Design Engineer, AI for Chip Design",
    "department": "Scaling",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -1219,6 +2772,7 @@
    "ats": "ashby",
    "title": "Technical Program Manager, AI Infrastructure & Software Optimization",
    "department": "Scaling",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -1230,6 +2784,7 @@
    "ats": "ashby",
    "title": "Technical Program Manager, AI for Chip Design",
    "department": "Scaling",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -1241,6 +2796,7 @@
    "ats": "smartrecruiters",
    "title": "Strategic Account Executive - France (French Speaking)",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "Paris, France",
    "remote": false,
    "engineeringOrAi": false,
@@ -1252,6 +2808,7 @@
    "ats": "smartrecruiters",
    "title": "Strategic Account Executive, Southern Europe (Italian and/or Spanish speaking)",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "Paris, IDF, France",
    "remote": false,
    "engineeringOrAi": false,
@@ -1263,6 +2820,7 @@
    "ats": "smartrecruiters",
    "title": "Strategic Account Executive, Southern Europe (Italian and/or Spanish speaking)",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "London, England, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -1274,6 +2832,7 @@
    "ats": "smartrecruiters",
    "title": "Product Compliance Lead - Remediation",
    "department": "Production",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -1285,6 +2844,7 @@
    "ats": "smartrecruiters",
    "title": "Strategic Account Executive, Benelux (Dutch speaking)",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "London, England, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -1296,6 +2856,7 @@
    "ats": "smartrecruiters",
    "title": "Strategic Account Executive, Benelux (Dutch speaking)",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "Paris, IDF, France",
    "remote": false,
    "engineeringOrAi": false,
@@ -1307,6 +2868,7 @@
    "ats": "ashby",
    "title": "Executive Recruiter, APAC & Japan",
    "department": "People",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": false,
@@ -1318,6 +2880,7 @@
    "ats": "greenhouse",
    "title": "Sales Operations Manager (London, United Kingdom)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "London, England",
    "remote": false,
    "engineeringOrAi": false,
@@ -1329,6 +2892,7 @@
    "ats": "ashby",
    "title": "Value Engineer, APAC",
    "department": "Go To Market",
+   "roleFamily": "Engineering",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": true,
@@ -1340,6 +2904,7 @@
    "ats": "smartrecruiters",
    "title": "Global Compliance Assurance Planning & Enablement Senior Manager",
    "department": "Analyst",
+   "roleFamily": "Sales / GTM",
    "location": "Hyderabad, India",
    "remote": false,
    "engineeringOrAi": false,
@@ -1351,6 +2916,7 @@
    "ats": "smartrecruiters",
    "title": "Regulatory Compliance Officer - Malaysia",
    "department": "Analyst",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Kuala Lumpur, Malaysia",
    "remote": false,
    "engineeringOrAi": false,
@@ -1362,6 +2928,7 @@
    "ats": "smartrecruiters",
    "title": "APAC Regional Technical Compliance Lead",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "Singapore, Singapore",
    "remote": false,
    "engineeringOrAi": true,
@@ -1373,6 +2940,7 @@
    "ats": "ashby",
    "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
    "department": "Engineering & Infra",
+   "roleFamily": "Engineering",
    "location": "Canada",
    "remote": true,
    "engineeringOrAi": true,
@@ -1384,6 +2952,7 @@
    "ats": "ashby",
    "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
    "department": "Engineering & Infra",
+   "roleFamily": "Engineering",
    "location": "Toronto",
    "remote": true,
    "engineeringOrAi": true,
@@ -1395,6 +2964,7 @@
    "ats": "ashby",
    "title": "Software Engineer, Product Infrastructure — Cloud Platform",
    "department": "Engineering & Infra",
+   "roleFamily": "Engineering",
    "location": "Canada",
    "remote": true,
    "engineeringOrAi": true,
@@ -1406,6 +2976,7 @@
    "ats": "smartrecruiters",
    "title": "Automation Senior Analyst",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Singapore, Singapore",
    "remote": false,
    "engineeringOrAi": false,
@@ -1417,6 +2988,7 @@
    "ats": "ashby",
    "title": "Senior Counsel, AI Product",
    "department": "Legal",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Washington, DC",
    "remote": true,
    "engineeringOrAi": true,
@@ -1428,6 +3000,7 @@
    "ats": "ashby",
    "title": "Workday Integrations Engineer",
    "department": "People",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": true,
@@ -1439,6 +3012,7 @@
    "ats": "ashby",
    "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
    "department": "Engineering & Infra",
+   "roleFamily": "Sales / GTM",
    "location": "Ottawa",
    "remote": true,
    "engineeringOrAi": true,
@@ -1450,6 +3024,7 @@
    "ats": "ashby",
    "title": "Business Recruiter",
    "department": "People",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Seoul, South Korea",
    "remote": true,
    "engineeringOrAi": false,
@@ -1461,6 +3036,7 @@
    "ats": "greenhouse",
    "title": "Incentive Operations Manager",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -1472,6 +3048,7 @@
    "ats": "ashby",
    "title": "Sales Manager, Enterprise l Korea",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "Seoul, South Korea",
    "remote": true,
    "engineeringOrAi": false,
@@ -1483,6 +3060,7 @@
    "ats": "ashby",
    "title": "Sales Manager, Digital Natives l Korea",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "Seoul, South Korea",
    "remote": true,
    "engineeringOrAi": false,
@@ -1494,6 +3072,7 @@
    "ats": "lever",
    "title": "Director, Supplier Quality and Industrialization",
    "department": "Supply Chain Quality and Reliability",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -1505,6 +3084,7 @@
    "ats": "ashby",
    "title": "Customer Security Assurance Analyst",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "Seoul, South Korea",
    "remote": true,
    "engineeringOrAi": true,
@@ -1516,6 +3096,7 @@
    "ats": "ashby",
    "title": "Principal Full Stack Software Engineer, ChatSRE",
    "department": "Applied AI",
+   "roleFamily": "AI / ML / Research",
    "location": "Mountain View",
    "remote": true,
    "engineeringOrAi": true,
@@ -1527,6 +3108,7 @@
    "ats": "ashby",
    "title": "Principal Applied AI Engineer, ChatSRE",
    "department": "Applied AI",
+   "roleFamily": "AI / ML / Research",
    "location": "Mountain View",
    "remote": true,
    "engineeringOrAi": true,
@@ -1538,6 +3120,7 @@
    "ats": "ashby",
    "title": "Principal Software Engineer, ChatSRE",
    "department": "Applied AI",
+   "roleFamily": "AI / ML / Research",
    "location": "Mountain View",
    "remote": true,
    "engineeringOrAi": true,
@@ -1549,6 +3132,7 @@
    "ats": "greenhouse",
    "title": "OT Security Engineer, Physical Security and Building Systems",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Remote-Friendly (Travel Required), United States",
    "remote": true,
    "engineeringOrAi": true,
@@ -1560,6 +3144,7 @@
    "ats": "ashby",
    "title": "Engineering Manager, FDE Agentic Platform",
    "department": "Engineering & Infra",
+   "roleFamily": "Engineering",
    "location": "Canada",
    "remote": true,
    "engineeringOrAi": true,
@@ -1571,6 +3156,7 @@
    "ats": "greenhouse",
    "title": "Program Manager, Security GRC",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -1582,6 +3168,7 @@
    "ats": "ashby",
    "title": "Deployment Lead, Cyber",
    "department": "Forward Deployed Engineering",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -1593,6 +3180,7 @@
    "ats": "ashby",
    "title": "Deployment Lead, Physical Engineering",
    "department": "Forward Deployed Engineering",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -1604,6 +3192,7 @@
    "ats": "ashby",
    "title": "Applied AI Architect, Enterprise",
    "department": "Sales",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": true,
@@ -1615,6 +3204,7 @@
    "ats": "lever",
    "title": "Senior Technical Program Manager, Manufacturing Operations",
    "department": "Manufacturing Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -1626,6 +3216,7 @@
    "ats": "greenhouse",
    "title": "Solutions Architect, Canada",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Toronto, Canada",
    "remote": false,
    "engineeringOrAi": true,
@@ -1637,6 +3228,7 @@
    "ats": "ashby",
    "title": "Country Launcher",
    "department": "Business Development",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -1648,6 +3240,7 @@
    "ats": "ashby",
    "title": "Senior Data Scientist - ML Forecasting",
    "department": "All Departments",
+   "roleFamily": "AI / ML / Research",
    "location": "New York City Office",
    "remote": true,
    "engineeringOrAi": true,
@@ -1659,6 +3252,7 @@
    "ats": "ashby",
    "title": "Global Safety Investigations Specialist",
    "department": "User Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Dublin, Ireland",
    "remote": true,
    "engineeringOrAi": false,
@@ -1670,6 +3264,7 @@
    "ats": "ashby",
    "title": "Global Safety Investigations Specialist",
    "department": "User Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -1681,6 +3276,7 @@
    "ats": "greenhouse",
    "title": "AI Transformation Lead, Marketing",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
    "remote": true,
    "engineeringOrAi": true,
@@ -1692,6 +3288,7 @@
    "ats": "ashby",
    "title": "Manufacturing & Quality Engineer, Manufacturing Engineer Processes",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": true,
@@ -1703,6 +3300,7 @@
    "ats": "ashby",
    "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "New York City",
    "remote": true,
    "engineeringOrAi": true,
@@ -1714,6 +3312,7 @@
    "ats": "ashby",
    "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": true,
@@ -1725,6 +3324,7 @@
    "ats": "greenhouse",
    "title": "Chip Packaging Engineer",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": true,
@@ -1736,6 +3336,7 @@
    "ats": "greenhouse",
    "title": "Product Designer, Revenue",
    "department": null,
+   "roleFamily": "Product & Design",
    "location": "United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -1747,6 +3348,7 @@
    "ats": "greenhouse",
    "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Dubai, United Arab Emirates",
    "remote": false,
    "engineeringOrAi": true,
@@ -1758,6 +3360,7 @@
    "ats": "ashby",
    "title": "Software Engineer, Distributed Systems Reliability",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "Seattle",
    "remote": false,
    "engineeringOrAi": true,
@@ -1769,6 +3372,7 @@
    "ats": "ashby",
    "title": "Forward Deployment Strategy & Operations",
    "department": "Go To Market",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -1780,6 +3384,7 @@
    "ats": "ashby",
    "title": "Bank Controller",
    "department": "Finance",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York, NY (HQ)",
    "remote": true,
    "engineeringOrAi": false,
@@ -1791,6 +3396,7 @@
    "ats": "greenhouse",
    "title": "Security Engineer - Threat Intel",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": true,
@@ -1802,6 +3408,7 @@
    "ats": "lever",
    "title": "Senior/Staff Embedded Software Engineer",
    "department": "Advanced Hardware Engineering",
+   "roleFamily": "Engineering",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -1813,6 +3420,7 @@
    "ats": "greenhouse",
    "title": "European Enterprise Lead",
    "department": null,
+   "roleFamily": "Other",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -1824,6 +3432,7 @@
    "ats": "greenhouse",
    "title": "Finance & Strategy Analyst Rotational Program",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": false,
@@ -1835,6 +3444,7 @@
    "ats": "greenhouse",
    "title": "Finance & Strategy Intern",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, New York",
    "remote": false,
    "engineeringOrAi": false,
@@ -1846,6 +3456,7 @@
    "ats": "ashby",
    "title": "Partner Programs Lead",
    "department": "Partnerships",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -1857,6 +3468,7 @@
    "ats": "lever",
    "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Diego, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -1868,6 +3480,7 @@
    "ats": "ashby",
    "title": "Partner Sales and Development Manager",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "US - Remote",
    "remote": true,
    "engineeringOrAi": false,
@@ -1879,6 +3492,7 @@
    "ats": "lever",
    "title": "Senior Team Lead, Readiness & Response (2nd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Diego, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -1890,6 +3504,7 @@
    "ats": "greenhouse",
    "title": "Sr. Solutions Engineer",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Colorado; Mountain View, California; New York City, New York; Seattle, Washington; United States",
    "remote": false,
    "engineeringOrAi": true,
@@ -1901,6 +3516,7 @@
    "ats": "greenhouse",
    "title": "Program Manager, Deal Operations",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Dublin",
    "remote": false,
    "engineeringOrAi": false,
@@ -1912,6 +3528,7 @@
    "ats": "ashby",
    "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "Dublin, Ireland",
    "remote": false,
    "engineeringOrAi": false,
@@ -1923,6 +3540,7 @@
    "ats": "smartrecruiters",
    "title": "Product Compliance Senior Manager - Global Safeguarding",
    "department": "Production",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -1934,6 +3552,7 @@
    "ats": "smartrecruiters",
    "title": "Senior Analytics Manager - AML Prevent",
    "department": "Analyst",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -1945,6 +3564,7 @@
    "ats": "greenhouse",
    "title": "International Communications Manager (London, United Kingdom)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "London, England",
    "remote": false,
    "engineeringOrAi": false,
@@ -1956,6 +3576,7 @@
    "ats": "greenhouse",
    "title": "Growth Marketing Manager",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, CA • New York, NY • United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -1967,6 +3588,7 @@
    "ats": "lever",
    "title": "Software Engineer - Connectivity Platform and Product",
    "department": "Dev",
+   "roleFamily": "Engineering",
    "location": "New York, NY",
    "remote": false,
    "engineeringOrAi": true,
@@ -1978,6 +3600,7 @@
    "ats": "greenhouse",
    "title": "Head of International Public Sector",
    "department": null,
+   "roleFamily": "Other",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": false,
@@ -1989,6 +3612,7 @@
    "ats": "ashby",
    "title": "Analyst Relations Manager",
    "department": "Business Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Toronto",
    "remote": true,
    "engineeringOrAi": false,
@@ -2000,6 +3624,7 @@
    "ats": "greenhouse",
    "title": "Enterprise Account Executive, State and Local (PA/NJ)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "New Jersey; Remote - Pennsylvania",
    "remote": true,
    "engineeringOrAi": false,
@@ -2011,6 +3636,7 @@
    "ats": "greenhouse",
    "title": "Staff Program Manager, Security Business Enablement",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "US - National",
    "remote": false,
    "engineeringOrAi": false,
@@ -2022,6 +3648,7 @@
    "ats": "greenhouse",
    "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
    "department": null,
+   "roleFamily": "AI / ML / Research",
    "location": "Dublin, IE",
    "remote": false,
    "engineeringOrAi": true,
@@ -2033,6 +3660,7 @@
    "ats": "greenhouse",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Berlin, Germany; Munich, Germany",
    "remote": false,
    "engineeringOrAi": true,
@@ -2044,6 +3672,7 @@
    "ats": "greenhouse",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Amsterdam, Netherlands",
    "remote": false,
    "engineeringOrAi": true,
@@ -2055,6 +3684,7 @@
    "ats": "greenhouse",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Paris, France",
    "remote": false,
    "engineeringOrAi": true,
@@ -2066,6 +3696,7 @@
    "ats": "greenhouse",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": true,
@@ -2077,6 +3708,7 @@
    "ats": "greenhouse",
    "title": "Implementation Specialist, GTM Accelerate (French Speaking)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Dublin",
    "remote": false,
    "engineeringOrAi": false,
@@ -2088,6 +3720,7 @@
    "ats": "smartrecruiters",
    "title": "Lead Product Analyst",
    "department": "Analyst",
+   "roleFamily": "Product & Design",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -2099,6 +3732,7 @@
    "ats": "smartrecruiters",
    "title": "Copywriter - Wise Platform",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": true,
@@ -2110,6 +3744,7 @@
    "ats": "greenhouse",
    "title": "Account Executive Product (Billing), StartUps - APAC",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Singapore",
    "remote": false,
    "engineeringOrAi": false,
@@ -2121,6 +3756,7 @@
    "ats": "smartrecruiters",
    "title": "Assistant Manager - Finance Risk and Controls",
    "department": "Finance",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Hyderabad, India",
    "remote": false,
    "engineeringOrAi": false,
@@ -2132,6 +3768,7 @@
    "ats": "greenhouse",
    "title": "Sales Strategy & Operations Business Partner (APAC)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Singapore",
    "remote": false,
    "engineeringOrAi": false,
@@ -2143,6 +3780,7 @@
    "ats": "smartrecruiters",
    "title": "Business Operations Associate Manager",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Singapore, Singapore",
    "remote": false,
    "engineeringOrAi": false,
@@ -2154,6 +3792,7 @@
    "ats": "smartrecruiters",
    "title": "FinCrime Investigator - AML Investigations",
    "department": "Other",
+   "roleFamily": "Other",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -2165,6 +3804,7 @@
    "ats": "lever",
    "title": "Senior Technical Program Manager, Manufacturing Integration",
    "department": "Manufacturing Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2176,6 +3816,7 @@
    "ats": "ashby",
    "title": "Video Lead",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": false,
@@ -2187,6 +3828,7 @@
    "ats": "greenhouse",
    "title": "Sr. Forward Deployed Engineer",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Stockholm, Sweden",
    "remote": false,
    "engineeringOrAi": true,
@@ -2198,6 +3840,7 @@
    "ats": "ashby",
    "title": "Manufacturing & Quality Engineer, PCBA",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -2209,6 +3852,7 @@
    "ats": "lever",
    "title": "Team Lead, Vehicle Operations (3rd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Phoenix, AZ",
    "remote": false,
    "engineeringOrAi": false,
@@ -2220,6 +3864,7 @@
    "ats": "lever",
    "title": "Team Lead, Ground Operations (2nd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Phoenix, AZ",
    "remote": false,
    "engineeringOrAi": false,
@@ -2231,6 +3876,7 @@
    "ats": "greenhouse",
    "title": "SOX and Internal Audit, Corporate Accounting",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2242,6 +3888,7 @@
    "ats": "greenhouse",
    "title": "Engineering Manager, Dashboard Agentic Experiences",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "N/A",
    "remote": false,
    "engineeringOrAi": true,
@@ -2253,6 +3900,7 @@
    "ats": "greenhouse",
    "title": "Geopolitics Analyst, Policy",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Washington, DC",
    "remote": false,
    "engineeringOrAi": false,
@@ -2264,6 +3912,7 @@
    "ats": "greenhouse",
    "title": "Staff Business System Analyst, FP&A",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Mountain View, California; San Francisco, California",
    "remote": false,
    "engineeringOrAi": false,
@@ -2275,6 +3924,7 @@
    "ats": "greenhouse",
    "title": "Corporate Counsel, Global Entity Management",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -2286,6 +3936,7 @@
    "ats": "ashby",
    "title": "Senior Business Systems Analyst, Post-Sales",
    "department": "Engineering",
+   "roleFamily": "Sales / GTM",
    "location": "New York, NY (HQ)",
    "remote": true,
    "engineeringOrAi": true,
@@ -2297,6 +3948,7 @@
    "ats": "smartrecruiters",
    "title": "Senior Software Engineer II - Risk Control & Governance",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": true,
@@ -2308,6 +3960,7 @@
    "ats": "lever",
    "title": "Team Lead, Ground Operations (2nd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Miami, FL",
    "remote": false,
    "engineeringOrAi": false,
@@ -2319,6 +3972,7 @@
    "ats": "ashby",
    "title": "Investigations Manager, Misalignment",
    "department": "Intelligence & Investigations",
+   "roleFamily": "Other",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -2330,6 +3984,7 @@
    "ats": "smartrecruiters",
    "title": "Senior Partner Operations Manager",
    "department": "Analyst",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -2341,6 +3996,7 @@
    "ats": "ashby",
    "title": "Internal Communications Lead, EPD",
    "department": "Storytelling",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": false,
@@ -2352,6 +4008,7 @@
    "ats": "greenhouse",
    "title": "Account Executive, Enterprise (Grower)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Chicago",
    "remote": false,
    "engineeringOrAi": false,
@@ -2363,6 +4020,7 @@
    "ats": "lever",
    "title": "Team Lead, Vehicle Operations (3rd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Diego, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2374,6 +4032,7 @@
    "ats": "lever",
    "title": "Team Lead, Vehicle Operations (2nd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Diego, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2385,6 +4044,7 @@
    "ats": "lever",
    "title": "Team Lead, Vehicle Operations (1st Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2396,6 +4056,7 @@
    "ats": "ashby",
    "title": "Payroll Analyst",
    "department": "Business Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "United States",
    "remote": true,
    "engineeringOrAi": false,
@@ -2407,6 +4068,7 @@
    "ats": "greenhouse",
    "title": "Manager, Sales - Figma Weave (New York, United States)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "New York, NY • United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -2418,6 +4080,7 @@
    "ats": "lever",
    "title": "Forward Deployed Software Engineer - Commercial",
    "department": "Delta",
+   "roleFamily": "Sales / GTM",
    "location": "Warsaw, Poland",
    "remote": false,
    "engineeringOrAi": true,
@@ -2429,6 +4092,7 @@
    "ats": "ashby",
    "title": "Account Executive - The Financial News Network",
    "department": "All Departments",
+   "roleFamily": "Sales / GTM",
    "location": "New York City Office",
    "remote": true,
    "engineeringOrAi": false,
@@ -2440,6 +4104,7 @@
    "ats": "greenhouse",
    "title": "Research Scientist, Life Sciences (Infectious Disease)",
    "department": null,
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": true,
@@ -2451,6 +4116,7 @@
    "ats": "greenhouse",
    "title": "Technical Insider Risk Investigator",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, California",
    "remote": false,
    "engineeringOrAi": false,
@@ -2462,6 +4128,7 @@
    "ats": "smartrecruiters",
    "title": "KYC Operations Team Lead - Platform",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": true,
@@ -2473,6 +4140,7 @@
    "ats": "greenhouse",
    "title": "Global Head of Design, Engineering, and Construction",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Remote-Friendly (Travel Required), United States",
    "remote": true,
    "engineeringOrAi": true,
@@ -2484,6 +4152,7 @@
    "ats": "greenhouse",
    "title": "Senior Revenue Accountant",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA • New York, NY • United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -2495,6 +4164,7 @@
    "ats": "greenhouse",
    "title": "Product Finance, Enterprise & Verticals",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City, NY; San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2506,6 +4176,7 @@
    "ats": "smartrecruiters",
    "title": "KYC Operations Analyst - Platform",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": true,
@@ -2517,6 +4188,7 @@
    "ats": "ashby",
    "title": "Strategic Finance, GTM & Revenue",
    "department": "All Departments",
+   "roleFamily": "Sales / GTM",
    "location": "New York City Office",
    "remote": true,
    "engineeringOrAi": false,
@@ -2528,6 +4200,7 @@
    "ats": "ashby",
    "title": "Senior Financial Analyst, Corporate Finance & Strategy",
    "department": "All Departments",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco HQ",
    "remote": true,
    "engineeringOrAi": false,
@@ -2539,6 +4212,7 @@
    "ats": "greenhouse",
    "title": "Finance & Strategy Compute, Non-Accelerator",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City, NY; San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2550,6 +4224,7 @@
    "ats": "greenhouse",
    "title": "Services Consultant - Professional Services",
    "department": null,
+   "roleFamily": "Other",
    "location": "Paris",
    "remote": false,
    "engineeringOrAi": false,
@@ -2561,6 +4236,7 @@
    "ats": "ashby",
    "title": "Product Design Lead",
    "department": "XYZ - Exec",
+   "roleFamily": "Product & Design",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": false,
@@ -2572,6 +4248,7 @@
    "ats": "ashby",
    "title": "Sales Development Representative | New Grad",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "New York, NY (HQ)",
    "remote": true,
    "engineeringOrAi": false,
@@ -2583,6 +4260,7 @@
    "ats": "greenhouse",
    "title": "Policy Development, Technical AI Governance",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "remote": false,
    "engineeringOrAi": true,
@@ -2594,6 +4272,7 @@
    "ats": "greenhouse",
    "title": "Corporate Finance & Strategy, Applied Research",
    "department": null,
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2605,6 +4284,7 @@
    "ats": "greenhouse",
    "title": "Fraud Strategist",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London",
    "remote": false,
    "engineeringOrAi": false,
@@ -2616,6 +4296,7 @@
    "ats": "ashby",
    "title": "Software Engineer, Integrity Foundations - London",
    "department": "Applied AI",
+   "roleFamily": "AI / ML / Research",
    "location": "London, UK",
    "remote": false,
    "engineeringOrAi": true,
@@ -2627,6 +4308,7 @@
    "ats": "greenhouse",
    "title": "Corporate Finance & Strategy, Equity FP&A",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2638,6 +4320,7 @@
    "ats": "greenhouse",
    "title": "Product Policy Manager, Customer Engagement",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
    "remote": false,
    "engineeringOrAi": false,
@@ -2649,6 +4332,7 @@
    "ats": "greenhouse",
    "title": "Business Development Representative",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Dublin, IE",
    "remote": false,
    "engineeringOrAi": false,
@@ -2660,6 +4344,7 @@
    "ats": "greenhouse",
    "title": "Account Executive, Enterprise Platforms, Grower",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "New York, NY; Chicago, IL",
    "remote": false,
    "engineeringOrAi": false,
@@ -2671,6 +4356,7 @@
    "ats": "greenhouse",
    "title": "SOX, Order-to-Cash",
    "department": null,
+   "roleFamily": "Other",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -2682,6 +4368,7 @@
    "ats": "ashby",
    "title": "Regional Sales Manager, Scaled Ads Solutions",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "Dublin, Ireland",
    "remote": false,
    "engineeringOrAi": false,
@@ -2693,6 +4380,7 @@
    "ats": "greenhouse",
    "title": "GTM Business Operations, Manager",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Chicago, Remote",
    "remote": true,
    "engineeringOrAi": false,
@@ -2704,6 +4392,7 @@
    "ats": "greenhouse",
    "title": "Account Executive, Hunter (Stripe Crypto)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "London",
    "remote": false,
    "engineeringOrAi": false,
@@ -2715,6 +4404,7 @@
    "ats": "ashby",
    "title": "Account Director, Enterprise - Italy",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "Italy - Remote",
    "remote": true,
    "engineeringOrAi": false,
@@ -2726,6 +4416,7 @@
    "ats": "greenhouse",
    "title": "International People Risk & Compliance Lead",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London",
    "remote": false,
    "engineeringOrAi": false,
@@ -2737,6 +4428,7 @@
    "ats": "ashby",
    "title": "Business Lead, Payer Partnerships",
    "department": "Partnerships",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -2748,6 +4440,7 @@
    "ats": "ashby",
    "title": "Client Partner, Ads Solutions - QSR",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "New York City",
    "remote": true,
    "engineeringOrAi": false,
@@ -2759,6 +4452,7 @@
    "ats": "greenhouse",
    "title": "Business Value Advisor",
    "department": null,
+   "roleFamily": "Other",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -2770,6 +4464,7 @@
    "ats": "greenhouse",
    "title": "Deal Strategist",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "US Remote",
    "remote": true,
    "engineeringOrAi": false,
@@ -2781,6 +4476,7 @@
    "ats": "ashby",
    "title": "Proposal Manager",
    "department": "OpenAI for Gov",
+   "roleFamily": "Other",
    "location": "Washington, DC",
    "remote": true,
    "engineeringOrAi": false,
@@ -2792,6 +4488,7 @@
    "ats": "ashby",
    "title": "Capture Manager, DoW",
    "department": "OpenAI for Gov",
+   "roleFamily": "Other",
    "location": "Washington, DC",
    "remote": true,
    "engineeringOrAi": false,
@@ -2803,6 +4500,7 @@
    "ats": "greenhouse",
    "title": "Account Executive - Digital Native",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Seoul, South Korea",
    "remote": false,
    "engineeringOrAi": false,
@@ -2814,6 +4512,7 @@
    "ats": "smartrecruiters",
    "title": "Design Director - Global KYC & Onboarding",
    "department": "Design",
+   "roleFamily": "Product & Design",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -2825,6 +4524,7 @@
    "ats": "ashby",
    "title": "Account Director, Large Enterprise (ASEAN)",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": false,
@@ -2836,6 +4536,7 @@
    "ats": "greenhouse",
    "title": "Solutions Architect, CustomerLake",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Berlin, Germany; Munich, Germany",
    "remote": false,
    "engineeringOrAi": true,
@@ -2847,6 +4548,7 @@
    "ats": "greenhouse",
    "title": "Solutions Architect, CustomerLake",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Paris, France",
    "remote": false,
    "engineeringOrAi": true,
@@ -2858,6 +4560,7 @@
    "ats": "smartrecruiters",
    "title": "Senior Software Engineer- Risk & Control Governance team",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "Tallinn, Estonia",
    "remote": false,
    "engineeringOrAi": true,
@@ -2869,6 +4572,7 @@
    "ats": "ashby",
    "title": "Data Scientist, Capacity Analysis & Tooling",
    "department": "Scaling",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -2880,6 +4584,7 @@
    "ats": "ashby",
    "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
    "department": "Scaling",
+   "roleFamily": "Engineering",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -2891,6 +4596,7 @@
    "ats": "greenhouse",
    "title": "Business Systems Engineer, ProServ Operations",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Dublin",
    "remote": false,
    "engineeringOrAi": true,
@@ -2902,6 +4608,7 @@
    "ats": "ashby",
    "title": "Regional Workplace Events Manager, APAC",
    "department": "Workplace",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": false,
@@ -2913,6 +4620,7 @@
    "ats": "ashby",
    "title": "Security Researcher",
    "department": "Modeling",
+   "roleFamily": "AI / ML / Research",
    "location": "Prague",
    "remote": false,
    "engineeringOrAi": true,
@@ -2924,6 +4632,7 @@
    "ats": "smartrecruiters",
    "title": "Global Head of Partnerships - B2B",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -2935,6 +4644,7 @@
    "ats": "greenhouse",
    "title": "Sales Manager, Tax",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "London",
    "remote": false,
    "engineeringOrAi": false,
@@ -2946,6 +4656,7 @@
    "ats": "ashby",
    "title": "Manager, Forward Deployed Engineering - UAE",
    "department": "Forward Deployed Engineering",
+   "roleFamily": "Sales / GTM",
    "location": "Abu Dhabi, UAE",
    "remote": true,
    "engineeringOrAi": true,
@@ -2957,6 +4668,7 @@
    "ats": "ashby",
    "title": "Head of Korea Policy, Global Affairs",
    "department": "Global Affairs",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Seoul, South Korea",
    "remote": true,
    "engineeringOrAi": false,
@@ -2968,6 +4680,7 @@
    "ats": "ashby",
    "title": "Child Safety Manager",
    "department": "Intelligence & Investigations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -2979,6 +4692,7 @@
    "ats": "smartrecruiters",
    "title": "Global People Operations Lead",
    "department": "Human Resources",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Budapest, Hungary",
    "remote": false,
    "engineeringOrAi": false,
@@ -2990,6 +4704,7 @@
    "ats": "greenhouse",
    "title": "Technical Account Manager",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Sydney",
    "remote": false,
    "engineeringOrAi": false,
@@ -3001,6 +4716,7 @@
    "ats": "smartrecruiters",
    "title": "Design Lead Content Creative Education",
    "department": "Design",
+   "roleFamily": "Product & Design",
    "location": "Sydney, NSW, Australia",
    "remote": true,
    "engineeringOrAi": false,
@@ -3012,6 +4728,7 @@
    "ats": "lever",
    "title": "Manufacturing Equipment Engineer - General Assembly",
    "department": "Manufacturing Operations",
+   "roleFamily": "Engineering",
    "location": "Hayward, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -3023,6 +4740,7 @@
    "ats": "lever",
    "title": "Senior/Staff Manufacturing Equipment Engineer - Body-in-White (BIW)",
    "department": "Manufacturing Operations",
+   "roleFamily": "Engineering",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -3034,6 +4752,7 @@
    "ats": "lever",
    "title": "Senior/Staff Manufacturing Equipment Engineer - High Voltage Battery",
    "department": "Manufacturing Operations",
+   "roleFamily": "Engineering",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -3045,6 +4764,7 @@
    "ats": "greenhouse",
    "title": "Forward Deployed Engineer",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington",
    "remote": true,
    "engineeringOrAi": true,
@@ -3056,6 +4776,7 @@
    "ats": "ashby",
    "title": "Senior Strategic Events Manager",
    "department": "Marketing",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York, NY (HQ)",
    "remote": true,
    "engineeringOrAi": false,
@@ -3067,6 +4788,7 @@
    "ats": "ashby",
    "title": "Senior Manager, Account Manager | Mid-Market",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "New York, NY (HQ)",
    "remote": true,
    "engineeringOrAi": false,
@@ -3078,6 +4800,7 @@
    "ats": "greenhouse",
    "title": "Monetization and Contract Success (MACS) Specialist",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "SEA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3089,6 +4812,7 @@
    "ats": "greenhouse",
    "title": "Sr. Forward Deployed Engineer (Industries)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "United States",
    "remote": false,
    "engineeringOrAi": true,
@@ -3100,6 +4824,7 @@
    "ats": "greenhouse",
    "title": "SOX and Internal Audit Lead, IT",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3111,6 +4836,7 @@
    "ats": "greenhouse",
    "title": "Director, State & Local Tax",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3122,6 +4848,7 @@
    "ats": "greenhouse",
    "title": "Legal Operations Engineer",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -3133,6 +4860,7 @@
    "ats": "ashby",
    "title": "Founding Data Scientist Lead, Forward Deployed Engineering",
    "department": "Data Science",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -3144,6 +4872,7 @@
    "ats": "lever",
    "title": "Team Lead, Ground Operations (2nd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Los Angeles, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3155,6 +4884,7 @@
    "ats": "lever",
    "title": "Team Lead, Vehicle Technicians (1st Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Los Angeles, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3166,6 +4896,7 @@
    "ats": "lever",
    "title": "Team Lead, Vehicle Operations (2nd Shift)",
    "department": "Fleet Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Los Angeles, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3177,6 +4908,7 @@
    "ats": "greenhouse",
    "title": "Sr. Partner Marketing Communications Manager",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -3188,6 +4920,7 @@
    "ats": "ashby",
    "title": "Research Program Manager, Research Security",
    "department": "Research",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -3199,6 +4932,7 @@
    "ats": "ashby",
    "title": "Solutions Engineer",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "North America",
    "remote": true,
    "engineeringOrAi": true,
@@ -3210,6 +4944,7 @@
    "ats": "ashby",
    "title": "Forward Deployed Engineer, Agentic Platform",
    "department": "Engineering & Infra",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": true,
@@ -3221,6 +4956,7 @@
    "ats": "ashby",
    "title": "Manager, Cyber - Applied AI Architect EMEA",
    "department": "Go To Market",
+   "roleFamily": "AI / ML / Research",
    "location": "London, UK",
    "remote": true,
    "engineeringOrAi": true,
@@ -3232,6 +4968,7 @@
    "ats": "ashby",
    "title": "Customer Security Assurance Analyst",
    "department": "Security",
+   "roleFamily": "Engineering",
    "location": "Dublin, Ireland",
    "remote": true,
    "engineeringOrAi": false,
@@ -3243,6 +4980,7 @@
    "ats": "ashby",
    "title": "RevOps Deal Desk Analyst",
    "department": "Business Operations",
+   "roleFamily": "Sales / GTM",
    "location": "New York",
    "remote": true,
    "engineeringOrAi": false,
@@ -3254,6 +4992,7 @@
    "ats": "smartrecruiters",
    "title": "Complaints & Ombudsman Officer",
    "department": "Customer Service",
+   "roleFamily": "Sales / GTM",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -3265,6 +5004,7 @@
    "ats": "greenhouse",
    "title": "Staff Product Designer",
    "department": null,
+   "roleFamily": "Product & Design",
    "location": "Canada",
    "remote": false,
    "engineeringOrAi": false,
@@ -3276,6 +5016,7 @@
    "ats": "ashby",
    "title": "Technical Sourcer, Research",
    "department": "Research",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -3287,6 +5028,7 @@
    "ats": "smartrecruiters",
    "title": "Payment Operations Regional Senior Specialist",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -3298,6 +5040,7 @@
    "ats": "greenhouse",
    "title": "Scaled Enablement Program Manager",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3309,6 +5052,7 @@
    "ats": "ashby",
    "title": "GTM Recruiter",
    "department": "All Departments",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Remote United States",
    "remote": true,
    "engineeringOrAi": false,
@@ -3320,6 +5064,7 @@
    "ats": "smartrecruiters",
    "title": "Reporting Operations Specialist",
    "department": "Other",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -3331,6 +5076,7 @@
    "ats": "lever",
    "title": "Senior Land Use & Entitlements Manager",
    "department": "Finance, Places and Build",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Foster City, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3342,6 +5088,7 @@
    "ats": "ashby",
    "title": "Events Marketing Specialist",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "Toronto",
    "remote": true,
    "engineeringOrAi": false,
@@ -3353,6 +5100,7 @@
    "ats": "ashby",
    "title": "GTM Pricing Lead",
    "department": "Finance",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -3364,6 +5112,7 @@
    "ats": "greenhouse",
    "title": "Program Manager, Equity Programs",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA; Seattle, WA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3375,6 +5124,7 @@
    "ats": "smartrecruiters",
    "title": "Global Complaints Senior Lead",
    "department": "Customer Service",
+   "roleFamily": "Sales / GTM",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -3386,6 +5136,7 @@
    "ats": "ashby",
    "title": "Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)",
    "department": "Data Quality (Contract)",
+   "roleFamily": "Engineering",
    "location": "Canada",
    "remote": true,
    "engineeringOrAi": true,
@@ -3397,6 +5148,7 @@
    "ats": "greenhouse",
    "title": "Policy Development, Safety Practices & Standards",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "remote": false,
    "engineeringOrAi": false,
@@ -3408,6 +5160,7 @@
    "ats": "greenhouse",
    "title": "Senior Full-Stack Software Engineer (Defense), GPS",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "Doha, Qatar",
    "remote": false,
    "engineeringOrAi": true,
@@ -3419,6 +5172,7 @@
    "ats": "greenhouse",
    "title": "Solutions Architect, Canada",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Toronto, Canada",
    "remote": false,
    "engineeringOrAi": true,
@@ -3430,6 +5184,7 @@
    "ats": "greenhouse",
    "title": "Employee Relations Partner",
    "department": null,
+   "roleFamily": "Other",
    "location": "Mexico City",
    "remote": false,
    "engineeringOrAi": false,
@@ -3441,6 +5196,7 @@
    "ats": "greenhouse",
    "title": "Enterprise Account Executive, Tech",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -3452,6 +5208,7 @@
    "ats": "greenhouse",
    "title": "Customer Program Manager, Campaigns",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -3463,6 +5220,7 @@
    "ats": "ashby",
    "title": "Software Engineer, Youth Well-Being",
    "department": "Applied AI",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco",
    "remote": false,
    "engineeringOrAi": true,
@@ -3474,6 +5232,7 @@
    "ats": "ashby",
    "title": "Business Operations",
    "department": "All Departments",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York City Office",
    "remote": true,
    "engineeringOrAi": false,
@@ -3485,6 +5244,7 @@
    "ats": "greenhouse",
    "title": "Account Executive - LATAM (Hunter)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Mexico City, MX",
    "remote": false,
    "engineeringOrAi": false,
@@ -3496,6 +5256,7 @@
    "ats": "ashby",
    "title": "Business Development Representative | Inbound - Canada",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "Toronto, ON",
    "remote": false,
    "engineeringOrAi": false,
@@ -3507,6 +5268,7 @@
    "ats": "ashby",
    "title": "Technical Sales Enablement Lead, Applied AI Architecture EMEA",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "London, UK",
    "remote": true,
    "engineeringOrAi": true,
@@ -3518,6 +5280,7 @@
    "ats": "ashby",
    "title": "Senior Account Executive - Public Sector, Nordics",
    "department": "Revenue",
+   "roleFamily": "Sales / GTM",
    "location": "Stockholm",
    "remote": true,
    "engineeringOrAi": false,
@@ -3529,6 +5292,7 @@
    "ats": "greenhouse",
    "title": "Finance Systems Analyst, Tax",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3540,6 +5304,7 @@
    "ats": "greenhouse",
    "title": "Strategy & Operations Business Partner, International Renewals",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Dublin",
    "remote": false,
    "engineeringOrAi": false,
@@ -3551,6 +5316,7 @@
    "ats": "ashby",
    "title": "Senior Account Executive - Benelux",
    "department": "Revenue",
+   "roleFamily": "Sales / GTM",
    "location": "Netherlands",
    "remote": true,
    "engineeringOrAi": false,
@@ -3562,6 +5328,7 @@
    "ats": "ashby",
    "title": "GTM Strategy & Operations, Technical Success (AAA)",
    "department": "Go To Market",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco",
    "remote": true,
    "engineeringOrAi": false,
@@ -3573,6 +5340,7 @@
    "ats": "greenhouse",
    "title": "Senior Technical Program Manager, Forward Deployed Engineering",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": true,
@@ -3584,6 +5352,7 @@
    "ats": "lever",
    "title": "Administrative Business Partner - UK Government",
    "department": "Administrative",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -3595,6 +5364,7 @@
    "ats": "greenhouse",
    "title": "Scaled Adoption Manager",
    "department": null,
+   "roleFamily": "Other",
    "location": "San Francisco, CA | New York City, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -3606,6 +5376,7 @@
    "ats": "greenhouse",
    "title": "HRIS Program Manager, Integrations",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA • New York, NY • United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -3617,6 +5388,7 @@
    "ats": "smartrecruiters",
    "title": "Mid-Market Account Executive (German Speaking)",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -3628,6 +5400,7 @@
    "ats": "greenhouse",
    "title": "Events Manager, Partnerships",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, CA • New York, NY • United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -3639,6 +5412,7 @@
    "ats": "greenhouse",
    "title": "Communications Manager (São Paulo, Brazil)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "São Paulo, Brazil",
    "remote": false,
    "engineeringOrAi": false,
@@ -3650,6 +5424,7 @@
    "ats": "smartrecruiters",
    "title": "Sales Manager, SMB",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "Austin, TX, United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -3661,6 +5436,7 @@
    "ats": "greenhouse",
    "title": "Senior Account Executive - Figma Weave (Singapore)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Singapore",
    "remote": false,
    "engineeringOrAi": false,
@@ -3672,6 +5448,7 @@
    "ats": "greenhouse",
    "title": "Strategic Finance Manager, Corporate",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3683,6 +5460,7 @@
    "ats": "smartrecruiters",
    "title": "EMEA People Lead (12 months FTC)",
    "department": "Human Resources",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "London, POST-LON, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -3694,6 +5472,7 @@
    "ats": "greenhouse",
    "title": "Senior Cost Accountant",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3705,6 +5484,7 @@
    "ats": "greenhouse",
    "title": "Senior Customer Success Manager (Seoul, South Korea)",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Seoul, South Korea",
    "remote": false,
    "engineeringOrAi": false,
@@ -3716,6 +5496,7 @@
    "ats": "lever",
    "title": "Full Stack Software Engineer - Sovereign AI Platform",
    "department": "Dev",
+   "roleFamily": "AI / ML / Research",
    "location": "London, United Kingdom",
    "remote": false,
    "engineeringOrAi": true,
@@ -3727,6 +5508,7 @@
    "ats": "lever",
    "title": "Full Stack Software Engineer - Sovereign AI Platform",
    "department": "Dev",
+   "roleFamily": "AI / ML / Research",
    "location": "New York, NY",
    "remote": false,
    "engineeringOrAi": true,
@@ -3738,6 +5520,7 @@
    "ats": "ashby",
    "title": "Named Enterprise Account Executive, Gaming",
    "department": "All Departments",
+   "roleFamily": "Sales / GTM",
    "location": "New York City Office",
    "remote": true,
    "engineeringOrAi": false,
@@ -3749,6 +5532,7 @@
    "ats": "greenhouse",
    "title": "Senior Engineering Manager, Security Foundations",
    "department": null,
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -3760,6 +5544,7 @@
    "ats": "lever",
    "title": "Sales Finance Strategist",
    "department": "Finance",
+   "roleFamily": "Sales / GTM",
    "location": "Palo Alto, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3771,6 +5556,7 @@
    "ats": "greenhouse",
    "title": "Senior Manager, Technical Revenue Accounting (Dublin, Ireland)",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Dublin, Ireland",
    "remote": false,
    "engineeringOrAi": false,
@@ -3782,6 +5568,7 @@
    "ats": "ashby",
    "title": "Communications",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "North America",
    "remote": true,
    "engineeringOrAi": false,
@@ -3793,6 +5580,7 @@
    "ats": "smartrecruiters",
    "title": "Senior Manager, Infrastructure Finance",
    "department": "Finance",
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA, United States",
    "remote": false,
    "engineeringOrAi": true,
@@ -3804,6 +5592,7 @@
    "ats": "smartrecruiters",
    "title": "Sales Lead - Public Sector",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "London, POST-LON, United Kingdom",
    "remote": false,
    "engineeringOrAi": false,
@@ -3815,6 +5604,7 @@
    "ats": "smartrecruiters",
    "title": "Mid Market Account Executive",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "Austin, TX, United States",
    "remote": false,
    "engineeringOrAi": false,
@@ -3826,6 +5616,7 @@
    "ats": "ashby",
    "title": "Staff Accountant",
    "department": "Finance",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": false,
@@ -3837,6 +5628,7 @@
    "ats": "ashby",
    "title": "Income Tax Manager",
    "department": "All Departments",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Remote United States",
    "remote": true,
    "engineeringOrAi": false,
@@ -3848,6 +5640,7 @@
    "ats": "ashby",
    "title": "Sales Engineer - Enterprise",
    "department": "All Departments",
+   "roleFamily": "Sales / GTM",
    "location": "New York City Office",
    "remote": true,
    "engineeringOrAi": true,
@@ -3859,6 +5652,7 @@
    "ats": "ashby",
    "title": "Engineering Manager - Experience",
    "department": "All Departments",
+   "roleFamily": "Engineering",
    "location": "San Francisco HQ",
    "remote": true,
    "engineeringOrAi": true,
@@ -3870,6 +5664,7 @@
    "ats": "ashby",
    "title": "Senior Site Reliability Engineer",
    "department": "All Departments",
+   "roleFamily": "Engineering",
    "location": "San Francisco HQ",
    "remote": true,
    "engineeringOrAi": true,
@@ -3881,6 +5676,7 @@
    "ats": "greenhouse",
    "title": "Product Operations Lead",
    "department": null,
+   "roleFamily": "Product & Design",
    "location": "San Francisco, CA; New York, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -3892,6 +5688,7 @@
    "ats": "ashby",
    "title": "Research Engineer, Notion Labs",
    "department": "Engineering",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": true,
@@ -3903,6 +5700,7 @@
    "ats": "greenhouse",
    "title": "Growth Strategy & Operations Manager",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, CA; New York, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -3914,6 +5712,7 @@
    "ats": "ashby",
    "title": "Data Scientist, Growth Marketing",
    "department": "Data Science",
+   "roleFamily": "AI / ML / Research",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": true,
@@ -3925,6 +5724,7 @@
    "ats": "lever",
    "title": "Workplace Operations Lead",
    "department": "Core Operations",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "New York, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -3936,6 +5736,7 @@
    "ats": "ashby",
    "title": "Business Development Representative",
    "department": "Sales",
+   "roleFamily": "Sales / GTM",
    "location": "Tokyo, Japan",
    "remote": true,
    "engineeringOrAi": false,
@@ -3947,6 +5748,7 @@
    "ats": "greenhouse",
    "title": "Account Executive, Federal Civilian",
    "department": null,
+   "roleFamily": "Sales / GTM",
    "location": "Washington, DC",
    "remote": false,
    "engineeringOrAi": false,
@@ -3958,6 +5760,7 @@
    "ats": "ashby",
    "title": "Deal Desk",
    "department": "Operations",
+   "roleFamily": "Sales / GTM",
    "location": "North America",
    "remote": true,
    "engineeringOrAi": false,
@@ -3969,6 +5772,7 @@
    "ats": "greenhouse",
    "title": "Program Manager, Ethics & Compliance",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -3980,6 +5784,7 @@
    "ats": "ashby",
    "title": "Central Sales Strategy & Operations Lead",
    "department": "Revenue Operations & Strategy",
+   "roleFamily": "Sales / GTM",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": false,
@@ -3991,6 +5796,7 @@
    "ats": "lever",
    "title": "Support Engineer",
    "department": "Technical Operations",
+   "roleFamily": "Engineering",
    "location": "Washington, D.C.",
    "remote": false,
    "engineeringOrAi": true,
@@ -4002,6 +5808,7 @@
    "ats": "lever",
    "title": "Support Engineer",
    "department": "Technical Operations",
+   "roleFamily": "Engineering",
    "location": "Miami, FL",
    "remote": false,
    "engineeringOrAi": true,
@@ -4013,6 +5820,7 @@
    "ats": "ashby",
    "title": "Software Engineer, Infrastructure Security",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "San Francisco, California",
    "remote": true,
    "engineeringOrAi": true,
@@ -4024,6 +5832,7 @@
    "ats": "ashby",
    "title": "Senior / Staff Product Designer",
    "department": "Product",
+   "roleFamily": "Product & Design",
    "location": "Europe",
    "remote": true,
    "engineeringOrAi": false,
@@ -4035,6 +5844,7 @@
    "ats": "greenhouse",
    "title": "NeurIPS 2026 - Job Application",
    "department": null,
+   "roleFamily": "Other",
    "location": "San Francisco, CA; Seattle, WA; New York, NY",
    "remote": false,
    "engineeringOrAi": false,
@@ -4046,6 +5856,7 @@
    "ats": "greenhouse",
    "title": "Executive Assistant, Enterprise",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -4057,6 +5868,7 @@
    "ats": "ashby",
    "title": "Sales Enablement",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "North America",
    "remote": true,
    "engineeringOrAi": false,
@@ -4068,6 +5880,7 @@
    "ats": "greenhouse",
    "title": "Vice President, Chief of Staff to the CEO",
    "department": null,
+   "roleFamily": "Operations / Finance / Legal",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -4079,6 +5892,7 @@
    "ats": "lever",
    "title": "International Accounting Senior Manager",
    "department": "Finance",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Palo Alto, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -4090,6 +5904,7 @@
    "ats": "lever",
    "title": "International Accounting Senior Manager",
    "department": "Finance",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Washington, D.C.",
    "remote": false,
    "engineeringOrAi": false,
@@ -4101,6 +5916,7 @@
    "ats": "ashby",
    "title": "Field Marketing Manager, Europe",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "Europe",
    "remote": true,
    "engineeringOrAi": false,
@@ -4112,6 +5928,7 @@
    "ats": "lever",
    "title": "Senior Content Designer, Wealthfront Home Lending",
    "department": "Design",
+   "roleFamily": "Product & Design",
    "location": "Palo Alto, CA",
    "remote": true,
    "engineeringOrAi": false,
@@ -4123,6 +5940,7 @@
    "ats": "lever",
    "title": "Principal Product Designer, Investing",
    "department": "Design",
+   "roleFamily": "Product & Design",
    "location": "Palo Alto, CA",
    "remote": true,
    "engineeringOrAi": false,
@@ -4134,6 +5952,7 @@
    "ats": "ashby",
    "title": "Product Support Specialist, APAC",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": false,
@@ -4145,6 +5964,7 @@
    "ats": "ashby",
    "title": "Product Support Specialist, APAC",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "Australia",
    "remote": true,
    "engineeringOrAi": false,
@@ -4156,6 +5976,7 @@
    "ats": "ashby",
    "title": "Creative Producer",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "Europe",
    "remote": true,
    "engineeringOrAi": false,
@@ -4167,6 +5988,7 @@
    "ats": "ashby",
    "title": "Creative Producer",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "North America",
    "remote": true,
    "engineeringOrAi": false,
@@ -4178,6 +6000,7 @@
    "ats": "ashby",
    "title": "Field Marketing Manager",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "North America",
    "remote": true,
    "engineeringOrAi": false,
@@ -4189,6 +6012,7 @@
    "ats": "ashby",
    "title": "Customer Success Manager, APAC",
    "department": "GTM",
+   "roleFamily": "Sales / GTM",
    "location": "Singapore",
    "remote": true,
    "engineeringOrAi": false,
@@ -4200,6 +6024,7 @@
    "ats": "lever",
    "title": "Director of Product Management, Growth",
    "department": "Product",
+   "roleFamily": "Product & Design",
    "location": "Palo Alto, CA",
    "remote": false,
    "engineeringOrAi": false,
@@ -4211,6 +6036,7 @@
    "ats": "lever",
    "title": "Mortgage Operations - Senior Loan Closer/Funder",
    "department": "Home Lending",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Palo Alto, CA (Open to US-based Remote)",
    "remote": true,
    "engineeringOrAi": false,
@@ -4222,6 +6048,7 @@
    "ats": "lever",
    "title": "Senior Marketing Manager - Affiliate & Strategic Partnerships",
    "department": "Marketing",
+   "roleFamily": "Sales / GTM",
    "location": "Palo Alto, CA",
    "remote": true,
    "engineeringOrAi": false,
@@ -4233,6 +6060,7 @@
    "ats": "lever",
    "title": "Client Services Representative",
    "department": "Product Support",
+   "roleFamily": "Sales / GTM",
    "location": "Palo Alto, CA (Open to US-based Remote)",
    "remote": true,
    "engineeringOrAi": false,
@@ -4244,6 +6072,7 @@
    "ats": "lever",
    "title": "Mortgage Operations - Licensed Loan Partner",
    "department": "Home Lending",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Palo Alto, CA (Open to US-based Remote)",
    "remote": true,
    "engineeringOrAi": false,
@@ -4255,6 +6084,7 @@
    "ats": "lever",
    "title": "iOS Engineer",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "Palo Alto, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -4266,6 +6096,7 @@
    "ats": "lever",
    "title": "Mortgage Operations - Licensed Loan Officer Assistant",
    "department": "Home Lending",
+   "roleFamily": "Operations / Finance / Legal",
    "location": "Palo Alto, CA (Open to US-based Remote)",
    "remote": true,
    "engineeringOrAi": false,
@@ -4277,6 +6108,7 @@
    "ats": "lever",
    "title": "Software Engineer – DevOps Platform",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "Palo Alto, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -4288,6 +6120,7 @@
    "ats": "lever",
    "title": "Engineering Manager",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "San Francisco, CA",
    "remote": false,
    "engineeringOrAi": true,
@@ -4299,6 +6132,7 @@
    "ats": "lever",
    "title": "Backend Engineer",
    "department": "Engineering",
+   "roleFamily": "Engineering",
    "location": "Palo Alto, CA",
    "remote": false,
    "engineeringOrAi": true,
