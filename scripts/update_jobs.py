@@ -16,6 +16,12 @@ excluded from delta calculations so an outage never looks like layoffs. Every jo
 carries a stable deterministic id: <companySlug>:<ats>:<nativeId or sha1(url)[:12]>.
 Jobs are de-duplicated per board by canonical ATS job ID and by URL.
 
+v1.3: each boardStatus entry records fetchedAtUtc (exact UTC time that board's fetch finished).
+Failure policy: if ALL boards fail, or more than 50% of boards are not ok (error / suspect_drop),
+the script exits non-zero before writing anything, so docs/data.json, docs/data.csv, docs/meta.json
+and docs/history.json keep the previous snapshot. If only a few boards fail (up to 50%), the run is
+published and those boards show openRoles = null ("No data"), as in v1.2.
+
 Usage: python3 scripts/update_jobs.py
 """
 import csv
@@ -250,8 +256,9 @@ def fetch_company(c):
         j["id"] = job_id(slug, ats, j)
         j["slug"] = str(slug).lower()
         rows.append(j)
+    fetched_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
     return {"company": name, "ats": ats, "slug": slug, "status": st, "jobs": rows,
-            "seconds": round(time.time() - t0, 2)}
+            "seconds": round(time.time() - t0, 2), "fetchedAtUtc": fetched_at}
 
 
 
@@ -510,7 +517,8 @@ def main():
         print("%-12s %-16s %-16s status=%s jobs=%d board=%s (%.1fs)" % (
             r["company"], r["ats"], r["slug"], r["status"], n, status, r["seconds"]))
         bs = {"company": r["company"], "ats": r["ats"], "slug": r["slug"], "status": status,
-              "httpStatus": str(r["status"]), "openRoles": n if status == "ok" else None}
+              "httpStatus": str(r["status"]), "openRoles": n if status == "ok" else None,
+              "fetchedAtUtc": r.get("fetchedAtUtc")}
         if reason:
             bs["reason"] = reason
         board_status.append(bs)
@@ -534,6 +542,11 @@ def main():
         })
 
     ok_companies = [c for c in companies if c["status"] == "ok"]
+    not_ok = len(COMPANIES) - len(ok_companies)
+    if not_ok >= len(COMPANIES) or not_ok * 2 > len(COMPANIES):
+        print("ERROR: %d of %d boards failed (all or >50%%); exit 1, keeping previous docs/ data unchanged." % (not_ok, len(COMPANIES)),
+              file=sys.stderr)
+        return 1
     if len(ok_companies) < 8 or len(all_jobs) < 100:
         print("ERROR: too few live boards (%d) or jobs (%d); keeping previous data." % (len(ok_companies), len(all_jobs)),
               file=sys.stderr)
@@ -623,7 +636,8 @@ def main():
     data = {
         "updatedAt": updated_at,
         "snapshotUtc": updated_at,
-        "schemaVersion": "1.2",
+        "schemaVersion": "1.3",
+        "boardsNotOk": len(failed),
         "boardStatus": board_status,
         "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
         "summary": summary,
