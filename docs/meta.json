@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-19T22:51:41Z",
- "generatedInSeconds": 1.5,
+ "updatedAt": "2026-12-20T00:24:21Z",
+ "generatedInSeconds": 1.8,
  "refreshEveryHours": 6,
  "companiesTracked": 16,
  "companiesFailed": [],
- "totalOpenRoles": 5032,
+ "totalOpenRoles": 5031,
  "displayedRoles": 360,
  "byAts": [
   {
    "ats": "ashby",
    "companies": 6,
-   "openRoles": 1558
+   "openRoles": 1557
   },
   {
    "ats": "greenhouse",
@@ -69,7 +69,7 @@
    "company": "Notion",
    "ats": "ashby",
    "slug": "notion",
-   "openRoles": 173
+   "openRoles": 172
   },
   {
    "company": "Ramp",

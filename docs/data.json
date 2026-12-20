@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-19T22:51:41Z",
+ "updatedAt": "2026-12-20T00:24:21Z",
  "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
  "summary": {
-  "totalOpenRoles": 5032,
+  "totalOpenRoles": 5031,
   "companiesTracked": 16,
-  "remoteRoles": 1468,
+  "remoteRoles": 1467,
   "engineeringOrAiRoles": 2465,
   "postedLast7Days": 420,
   "displayedRoles": 360,
@@ -12,7 +12,7 @@
    {
     "ats": "ashby",
     "companies": 6,
-    "openRoles": 1558
+    "openRoles": 1557
    },
    {
     "ats": "greenhouse",
@@ -107,8 +107,8 @@
     "company": "Notion",
     "ats": "ashby",
     "slug": "notion",
-    "openRoles": 173,
-    "remoteRoles": 107,
+    "openRoles": 172,
+    "remoteRoles": 106,
     "engineeringOrAiRoles": 64,
     "newestPostedAt": "2026-12-18T18:10:36Z"
    },
