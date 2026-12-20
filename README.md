@@ -38,6 +38,16 @@ The table lists the newest roles (at least 12 per company, up to 360 total) so e
 - delta7d compares with the snapshot closest to 7 days earlier (6.5 to 8 days old). Until such a snapshot exists it is null with status "Baseline (tracking)"; it is never estimated. Totals across companies are only compared when the same set of company boards was fetched in both snapshots.
 - The page shows both tables, a company × role family matrix, and a role-family filter for the roles list.
 
+## v1.2 additions (2026-12-19)
+
+- **Board status / "No data" guard:** `boardStatus` (in `data.json` and `meta.json`) lists each board as `ok`, `error` (fetch failed) or `suspect_drop` (a previously populated board suddenly returned 0 roles). Boards that are not `ok` are kept in `summary.byCompany` and `companyDeltas` with `openRoles: null`, are shown as "No data" on the page, are not written to that run's `history.json` snapshot, and are excluded from deltas, so an outage never looks like layoffs. If fewer than 8 boards are OK, the run exits with an error and keeps the previous data.
+- **Stable IDs:** every job row in `jobs`, `newestRoles` and `data.csv` has `id` = `<companySlug>:<ats>:<nativeId>`, falling back to the first 12 hex characters of the SHA-1 of the posting URL when the board gives no native ID.
+- **Deduplication:** within each company board, postings are de-duplicated by the ATS's canonical job ID and by posting URL (first occurrence kept). `summary.duplicatesRemoved` reports how many were removed.
+- **New since last visit:** the page stores listed job IDs and the last visit time in the browser's localStorage. The first visit saves a baseline; later visits can filter to postings not listed before.
+- **Freshness:** the header shows "Last successful refresh" with its age. An amber banner appears if `updatedAt` is more than 8 hours old or any board status is not `ok`.
+- **Flat timestamped CSV:** `docs/data.csv` has `snapshot_utc`, `id` and `role_family` on every row.
+- **Methodology & Changelog:** the page has a visible Methodology & Changelog section (v1.0, v1.1, v1.2).
+
 ## Data sources
 
 Only public, logged-out endpoints are used. No API keys, no accounts, no personal data (recruiter or contact fields are never read).
