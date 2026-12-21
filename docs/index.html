@@ -81,6 +81,9 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 .worked h3{margin-top:0}
 .copymsg{font-size:13px;color:var(--accent)}
 .pulled{font-size:11px;color:var(--muted);display:block}
+.tag.remote{margin-left:8px;padding:1px 7px;font-weight:600;white-space:nowrap;vertical-align:middle}
+.nextref{color:#cfd8e3;font-weight:600;white-space:nowrap}
+.count{font-weight:600}
 </style>
 </head>
 <body>
@@ -137,6 +140,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 
 <div class="controls">
   <input type="search" id="q" placeholder="Search title, company, department or location…" aria-label="Search roles">
+  <select id="loc" aria-label="Filter by location"><option value="">All locations</option></select>
   <select id="company" aria-label="Filter by company"><option value="">All companies</option></select>
   <select id="family" aria-label="Filter by role family"><option value="">All role families</option></select>
   <select id="ats" aria-label="Filter by ATS">
@@ -179,20 +183,31 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 <h3>How the data is built</h3>
 <ul>
   <li><strong>Sources:</strong> public, logged-out career-board JSON endpoints of Greenhouse, Lever, Ashby and SmartRecruiters for 16 companies. No accounts, no API keys, no personal data. Refreshed every 6 hours by GitHub Actions.</li>
-  <li><strong>Open roles:</strong> every listed posting on each company's board. Summary counts cover every open role; the roles table lists the newest roles (at least 12 per company, up to 360 total).</li>
+  <li><strong>Open roles:</strong> every listed posting on each company's board. Summary counts cover every open role; the roles table lists the newest roles (at least 12 per company, up to 360 total). The counter above the table states the cap, e.g. "Showing 360 of 5,023 open roles", and when filters are active it reads "Showing X of 360 displayed (5,023 total)".</li>
+  <li><strong>Search and location filter (v1.4):</strong> the search box matches every word you type against job title, company, department, role family, location and ATS. The location dropdown groups the displayed roles into Remote, United States, Canada, Europe / UK, APAC, Latin America and Other / unspecified, based on the location text and the remote flag; a role listed in several regions appears under each of them. The choice is kept in the page URL as <code>?loc=</code> (e.g. <code>?q=engineer&amp;loc=canada</code>) and included by <em>Copy filtered link</em>.</li>
+  <li><strong>Remote badge (v1.4):</strong> remote roles show a "Remote" badge after the location with clear spacing, unless the location text already contains the word "Remote" (e.g. "Remote (Canada)" or "Poland - Remote"), in which case the extra badge is left out.</li>
   <li><strong>Deduplication:</strong> within each company board, postings are de-duplicated by the ATS's canonical job ID (Greenhouse job id, Lever posting id, Ashby job id, SmartRecruiters posting id) and by posting URL (trimmed, trailing slash and letter case ignored). The first occurrence is kept. The same role posted on two different companies' boards is not merged, because those are separate employers.</li>
   <li><strong>Stable IDs:</strong> every job row has <code>id</code> = <code>&lt;companySlug&gt;:&lt;ats&gt;:&lt;nativeId&gt;</code>, or <code>&lt;companySlug&gt;:&lt;ats&gt;:&lt;sha1 of URL, first 12 hex chars&gt;</code> if the board provides no native ID. IDs stay the same across snapshots.</li>
   <li><strong>Role families:</strong> deterministic keyword rules on the job title first, then the department: Engineering, AI / ML / Research, Product &amp; Design, Sales / GTM, Operations / Finance / Legal, Other.</li>
   <li><strong>Board status:</strong> each board is <code>ok</code>, <code>error</code> (fetch failed) or <code>suspect_drop</code> (a previously populated board suddenly returned 0 roles). Boards that are not <code>ok</code> show <em>No data</em> instead of 0, are not written to that run's snapshot history, and are excluded from change calculations, so an outage never looks like layoffs.</li>
-  <li><strong>Changes:</strong> "vs previous run" compares with the prior ~6h snapshot; "7-day change" compares with the snapshot closest to 7 days earlier and shows <em>Baseline (tracking)</em> until 7 days of history exist. Totals across companies are compared only when the same set of boards was OK in both snapshots.</li>
+  <li><strong>Changes:</strong> "vs previous run" compares with the prior ~6h snapshot; "7-day change" compares with a snapshot from about 7 days earlier and shows <em>Baseline (tracking)</em> until 7 days of history exist. Since v1.4 it prefers the snapshot closest to 00:00 UTC on the day 7 days before the run (within &plusmn;3.5 hours of that 00:00 UTC), so day-to-day comparisons use the same time of day; if no snapshot falls in that slot, it falls back to the snapshot closest to exactly 7 days earlier that is between 6.5 and 8 days old. Totals across companies are compared only when the same set of boards was OK in both snapshots.</li>
   <li><strong>Per-board pull times:</strong> each entry in <code>boardStatus</code> records <code>fetchedAtUtc</code>, the exact UTC time that company's board fetch finished. Hover a company in the “By company” table (or a company chip) to see it.</li>
   <li><strong>Failure policy:</strong> if <em>all</em> boards fail, or <em>more than 50%</em> of boards are not <code>ok</code> (error or suspect drop) mid-refresh, the update exits with an error before writing anything, so <code>data.json</code>, <code>data.csv</code>, <code>meta.json</code> and <code>history.json</code> keep the previous snapshot instead of empty or zeroed data. If only a few boards fail (up to half), the run is published and those boards show <code>openRoles: null</code> (“No data”), are left out of that run’s history and are excluded from deltas, as in v1.2.</li>
-  <li><strong>Shareable filters:</strong> search text, company, role family, ATS, Remote only, Engineering / AI only, “New since last visit” and sorting are kept in the page URL. Use <em>Copy filtered link</em> to share exactly the view you see.</li>
+  <li><strong>Shareable filters:</strong> search text, location, company, role family, ATS, Remote only, Engineering / AI only, “New since last visit” and sorting are kept in the page URL. Use <em>Copy filtered link</em> to share exactly the view you see.</li>
   <li><strong>New since last visit:</strong> your browser stores the job IDs listed on this page and your last visit time in localStorage (only on your device). On your first visit a baseline is saved; on later visits you can filter to postings that were not listed before.</li>
-  <li><strong>Freshness:</strong> the header shows the last successful refresh and its age. An amber warning appears if the data is older than 8 hours or any board is not <code>ok</code>.</li>
+  <li><strong>Freshness:</strong> the header shows the last successful refresh and its age. An amber warning appears if the data is older than 12 hours (two missed 6-hour refreshes) or any board is not <code>ok</code>. The expected next refresh (the next scheduled GitHub Actions run at 00:00, 06:00, 12:00 or 18:00 UTC, which can start a little late) is shown beside "Last successful refresh".</li>
   <li><strong>Downloads:</strong> <a href="data.csv">data.csv</a> (listed roles, with <code>snapshot_utc</code>, <code>id</code> and <code>role_family</code> on every row), <a href="data.json">data.json</a>, <a href="history.json">history.json</a>, <a href="meta.json">meta.json</a>.</li>
 </ul>
 <h3>Changelog</h3>
+<div class="cl"><b>2026-12-21 · v1.4</b>
+  <ul>
+    <li>Location filter dropdown (All locations, Remote, United States, Canada, Europe / UK, APAC, Latin America, Other / unspecified) next to the live search box; both are kept in the shareable URL (<code>?q=</code>, <code>?loc=</code>).</li>
+    <li>Display cap shown explicitly: "Showing 360 of N open roles", or "Showing X of 360 displayed (N total)" when filtered.</li>
+    <li>Remote badge spacing and capitalization fixed; no duplicate "Remote" badge when the location already starts with "Remote".</li>
+    <li>Stale-data banner now triggers after 12 hours instead of 8; expected next refresh time shown beside "Last successful refresh".</li>
+    <li>7-day change pinned to the snapshot closest to 00:00 UTC seven days earlier (within &plusmn;3.5h), falling back to the 6.5&ndash;8 day window.</li>
+  </ul>
+</div>
 <div class="cl"><b>2026-12-20 · v1.3</b>
   <ul>
     <li>Per-board pull timestamps (<code>fetchedAtUtc</code>) in <code>boardStatus</code>, shown in company tooltips.</li>
@@ -241,6 +256,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     if(!hydrated||!window.history||!history.replaceState)return;
     var u=new URLSearchParams();
     var q=$('q').value.trim(); if(q)u.set('q',q);
+    if($('loc').value)u.set('loc',$('loc').value);
     if($('company').value)u.set('company',$('company').value);
     if($('family').value)u.set('family',$('family').value);
     if($('ats').value)u.set('ats',$('ats').value);
@@ -268,6 +284,10 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
       var hit=opts.filter(function(o){return o===v;})[0]||opts.filter(function(o){return o&&o.toLowerCase()===v.toLowerCase();})[0];
       if(hit)sel.value=hit;
     });
+    var lv=u.get('loc');
+    if(lv){var ls=$('loc'), lo=Array.prototype.map.call(ls.options,function(o){return o.value;});
+      var lh=lo.filter(function(o){return o===lv;})[0]||lo.filter(function(o){return o&&o.toLowerCase()===lv.toLowerCase();})[0];
+      if(lh)ls.value=lh;}
     if(pendingNew&&!$('newonly').disabled){$('newonly').checked=true;}
     pendingNew=false;
     hydrated=true;
@@ -286,6 +306,13 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   var NODATA='<span class="nodata" title="Board unavailable or suspect this run; excluded from changes">No data</span>';
   function cnt(n){return (n==null)?NODATA:fmt(n);}
   function relAge(ms){var m=Math.max(0,Math.round(ms/60000));if(m<60)return m+' min ago';var h=Math.floor(m/60),r=m%60;if(h<48)return h+'h '+r+'m ago';return Math.floor(h/24)+' days ago';}
+  // v1.4: next scheduled refresh slot (cron 0 */6 * * *), strictly after the later of now and the last refresh.
+  function nextRefresh(lastMs){
+    var base=Math.max(Date.now(),lastMs||0), slot=6*3600*1000;
+    var nx=new Date((Math.floor(base/slot)+1)*slot);
+    var sameDay=lastMs&&nx.toISOString().slice(0,10)===new Date(lastMs).toISOString().slice(0,10);
+    return nx.toISOString().slice(11,16)+' UTC'+(sameDay?'':' ('+nx.toISOString().slice(0,10)+')');
+  }
   function freshness(d,loadErr){
     var banner=$('stalebanner'), reasons=[];
     var u=d&&d.updatedAt?new Date(d.updatedAt):null;
@@ -296,8 +323,8 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     }else{
       var age=Date.now()-u.getTime();
       var rel=relAge(age);
-      $('freshness').textContent='Last successful refresh: '+d.updatedAt.replace('T',' ').replace('Z',' UTC')+' ('+rel+')';
-      if(age>8*3600*1000) reasons.push('The data is '+rel.replace(' ago','')+' old (expected refresh every 6 hours).');
+      $('freshness').innerHTML='Last successful refresh: '+esc(d.updatedAt.replace('T',' ').replace('Z',' UTC')+' ('+rel+')')+' &middot; <span class="nextref" id="nextrefresh" title="Scheduled GitHub Actions refresh every 6 hours (00:00, 06:00, 12:00, 18:00 UTC); runs can start a little late">Next refresh ~'+esc(nextRefresh(u.getTime()))+'</span>';
+      if(age>12*3600*1000) reasons.push('The data is '+rel.replace(' ago','')+' old (expected refresh every 6 hours).');
       var bad=bs.filter(function(b){return b.status!=='ok';});
       if(bad.length) reasons.push(bad.length+' board'+(bad.length>1?'s':'')+' did not return usable data: '+bad.map(function(b){return b.company+' ('+(b.status==='suspect_drop'?'suspect drop to 0':b.status)+')';}).join(', ')+'. Those boards show "No data" and are excluded from changes.');
     }
@@ -394,11 +421,46 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     }catch(err){}
   }
 
+  // ---------- location regions (v1.4) ----------
+  var LOC_REGIONS=[
+    ['remote','Remote', null],
+    ['us','United States', /\b(united states|usa|u\.s\.a?\.?|us|north america)\b|\b(alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming|san francisco|foster city|palo alto|mountain view|seattle|austin|boston|chicago|denver|los angeles|san diego|san jose|atlanta|miami|dallas|nyc)\b/i],
+    ['canada','Canada', /\b(canada|toronto|vancouver|montreal|montr\u00e9al|ottawa|waterloo|calgary|ontario|quebec|qu\u00e9bec|british columbia)\b/i],
+    ['europe','Europe / UK', /\b(europe|emea|united kingdom|uk|england|scotland|wales|london|ireland|dublin|germany|berlin|munich|m\u00fcnchen|france|paris|idf|spain|madrid|barcelona|netherlands|amsterdam|poland|warsaw|krak\u00f3w|krakow|estonia|tallinn|portugal|lisbon|sweden|stockholm|denmark|copenhagen|norway|oslo|finland|helsinki|switzerland|zurich|z\u00fcrich|italy|milan|belgium|brussels|austria|vienna|czech|prague|romania|bucharest|lithuania|vilnius|serbia|belgrade|greece|athens|hungary|budapest)\b/i],
+    ['apac','APAC', /\b(apac|asia|singapore|india|hyderabad|bangalore|bengaluru|mumbai|delhi|pune|japan|tokyo|south korea|korea|seoul|china|beijing|shanghai|hong kong|taiwan|taipei|australia|sydney|melbourne|new zealand|philippines|manila|vietnam|indonesia|jakarta|malaysia|kuala lumpur|thailand|bangkok)\b/i],
+    ['latam','Latin America', /\b(latam|latin america|brazil|brasil|s\u00e3o paulo|sao paulo|mexico|m\u00e9xico|argentina|buenos aires|colombia|bogot\u00e1|bogota|chile|santiago|costa rica|uruguay|peru)\b/i],
+    ['other','Other / unspecified', null]
+  ];
+  // US state / DC codes are matched case-sensitively so e.g. "Sydney Or Melbourne" is not read as Oregon.
+  var US_CODES=/\b(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b|\bD\.C\./;
+  function locRegions(j){
+    var loc=String(j.location||''), out=[];
+    if(j.remote||/\bremote\b/i.test(loc)) out.push('remote');
+    var known=false;
+    LOC_REGIONS.forEach(function(r){ if(r[2]&&(r[2].test(loc)||(r[0]==='us'&&US_CODES.test(loc)))){ out.push(r[0]); known=true; } });
+    // No recognised region (e.g. "N/A", "Dubai, UAE", or just "Remote") -> Other / unspecified.
+    if(!known) out.push('other');
+    return out;
+  }
+  function buildLocOptions(){
+    var counts={};
+    state.jobs.forEach(function(j){ locRegions(j).forEach(function(r){ counts[r]=(counts[r]||0)+1; }); });
+    var sel=$('loc');
+    sel.innerHTML='<option value="">All locations</option>';
+    LOC_REGIONS.forEach(function(r){ if(!counts[r[0]]) return; var o=document.createElement('option'); o.value=r[0]; o.textContent=r[1]+' ('+counts[r[0]]+')'; sel.appendChild(o); });
+  }
+  function locCell(j){
+    var loc=j.location||'\u2013';
+    var startsRemote=/^\s*remote\b/i.test(String(j.location||''));
+    return esc(loc)+(j.remote&&!/\bremote\b/i.test(String(j.location||''))?' <span class="tag remote" title="Remote role">Remote</span>':'');
+  }
+
   function filtered(){
-    var q=$('q').value.trim().toLowerCase(), c=$('company').value, a=$('ats').value, r=$('remote').checked, e=$('eng').checked, fm=$('family').value, nw=$('newonly').checked;
+    var q=$('q').value.trim().toLowerCase(), lf=$('loc').value, c=$('company').value, a=$('ats').value, r=$('remote').checked, e=$('eng').checked, fm=$('family').value, nw=$('newonly').checked;
     var terms=q?q.split(/\s+/):[];
     var out=state.jobs.filter(function(j){
       if(c&&j.company!==c)return false;
+      if(lf&&locRegions(j).indexOf(lf)<0)return false;
       if(a&&j.ats!==a)return false;
       if(fm&&j.roleFamily!==fm)return false;
       if(r&&!j.remote)return false;
@@ -420,7 +482,12 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     var rows=filtered();
     syncUrl();
     Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){b.classList.toggle('on',b.dataset.c===$('company').value);});
-    $('count').textContent=rows.length+' of '+state.jobs.length+' listed roles shown';
+    var total=(state.summary&&state.summary.totalOpenRoles!=null)?state.summary.totalOpenRoles:null;
+    var disp=state.jobs.length;
+    var anyFilter=!!($('q').value.trim()||$('loc').value||$('company').value||$('ats').value||$('remote').checked||$('eng').checked||$('newonly').checked||$('family').value);
+    if(!anyFilter) $('count').textContent='Showing '+fmt(disp)+' of '+fmt(total!=null?total:disp)+' open roles';
+    else $('count').textContent='Showing '+fmt(rows.length)+' of '+fmt(disp)+' displayed'+(total!=null?' ('+fmt(total)+' total)':'');
+    $('count').title='The table lists the newest roles (at least 12 per company, up to '+fmt(disp)+' total). Company and role-family counts above cover every open role.';
     if(!rows.length){$('rows').innerHTML='<tr><td colspan="7" class="empty">No roles match these filters.</td></tr>';return;}
     $('rows').innerHTML=rows.map(function(j){
       return '<tr>'+
@@ -429,13 +496,13 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
         '<td class="t"><a href="'+esc(j.url)+'" target="_blank" rel="noopener nofollow">'+esc(j.title)+'</a>'+(j._new?'<span class="newtag" title="Not listed on your previous visit">new</span>':'')+(j.engineeringOrAi?'<span class="tag">eng/AI</span>':'')+'</td>'+
         '<td class="nowrap"><span class="fam">'+esc(j.roleFamily||'–')+'</span></td>'+
         '<td>'+esc(j.department||'–')+'</td>'+
-        '<td>'+esc(j.location||'–')+(j.remote?'<span class="tag remote">remote</span>':'')+'</td>'+
+        '<td>'+locCell(j)+'</td>'+
         '<td><span class="pill '+esc(j.ats)+'">'+esc(atsName(j.ats))+'</span></td>'+
       '</tr>';
     }).join('');
   }
 
-  ['q','company','family','ats','remote','eng','newonly','sort'].forEach(function(id){var el=$(id);el.addEventListener(id==='q'?'input':'change',render);});
+  ['q','loc','company','family','ats','remote','eng','newonly','sort'].forEach(function(id){var el=$(id);el.addEventListener(id==='q'?'input':'change',render);});
 
   hydrateUrl();
   $('copylink').addEventListener('click',copyLink);
@@ -448,6 +515,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     freshness(d,false);
     setupNewSince();
     renderStats();renderDeltas();
+    buildLocOptions();
     hydrateSelects();
     render();
     window.__trackerReady=true;
