@@ -256,6 +256,7 @@ def fetch_company(c):
         j.update({"company": name, "ats": ats})
         j["engineeringOrAi"] = bool(ENG_AI_RE.search(" ".join(filter(None, [j["title"], j.get("department")]))))
         j["roleFamily"] = role_family(j["title"], j.get("department"))
+        j["departmentBucket"] = department_bucket(j["title"], j.get("department"), j["roleFamily"])
         j["id"] = job_id(slug, ats, j)
         j["slug"] = str(slug).lower()
         rows.append(j)
@@ -335,6 +336,27 @@ def role_family(title, department):
         return "Sales / GTM"
     if OPS_RE.search(d):
         return "Operations / Finance / Legal"
+    return "Other"
+
+
+DEPARTMENT_BUCKETS = ["Engineering", "AI/Research", "Product", "Design", "Sales/GTM", "Operations", "Other"]
+DESIGN_RE = re.compile(r"\b(design\w*|ux|ui|user research\w*|creative director|brand design\w*|visual design\w*)\b", re.I)
+
+
+def department_bucket(title, department, fam=None):
+    """Normalized department bucket (v2.0): Engineering, AI/Research, Product, Design, Sales/GTM, Operations, Other."""
+    f = fam or role_family(title, department)
+    if f == "Engineering":
+        return "Engineering"
+    if f == "AI / ML / Research":
+        return "AI/Research"
+    if f == "Product & Design":
+        both = (title or "") + " " + (department or "")
+        return "Design" if DESIGN_RE.search(both) else "Product"
+    if f == "Sales / GTM":
+        return "Sales/GTM"
+    if f == "Operations / Finance / Legal":
+        return "Operations"
     return "Other"
 
 
@@ -478,7 +500,11 @@ def build_history_and_deltas(updated_at, now, companies, all_jobs):
         "totalOpenRoles": len(all_jobs),
         "totalDeltaSincePrevRun": (len(all_jobs) - total_prev) if total_prev is not None else None,
         "totalDelta7d": (len(all_jobs) - total_week) if total_week is not None else None,
+        "daysCollected": min(7, max(1, int(((now - (_parse(snaps[0]["updatedAt"]) or now)).total_seconds()) // 86400) + 1)) if snaps else 1,
+        "sevenDayReady": total_week is not None,
+        "sevenDayUnlockApprox": ((_parse(snaps[0]["updatedAt"]) or now) + dt.timedelta(days=6, hours=12)).strftime("%Y-%m-%d") if snaps else None,
         "roleFamilies": ROLE_FAMILIES,
+        "departmentBuckets": DEPARTMENT_BUCKETS,
         "companyDeltas": company_deltas,
         "roleFamilyBreakdown": fam_rows,
         "notes": {
@@ -608,7 +634,7 @@ def main():
             picked_keys.add(k)
     picked = sorted(picked[:MAX_ROWS], key=lambda j: (j["postedAt"] or "", j["company"]), reverse=True)
 
-    fields = ["company", "ats", "title", "department", "roleFamily", "location", "remote", "engineeringOrAi", "postedAt", "url"]
+    fields = ["company", "ats", "title", "department", "departmentBucket", "roleFamily", "location", "remote", "engineeringOrAi", "postedAt", "url"]
     rows = [dict({"id": j["id"]}, **{f: j.get(f) for f in fields}) for j in picked]
 
     by_ats = {}
@@ -651,10 +677,16 @@ def main():
     summary["roleFamilyBreakdown"] = deltas["roleFamilyBreakdown"]
 
     os.makedirs(DOCS, exist_ok=True)
+    next_expected = (now + dt.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
     data = {
         "updatedAt": updated_at,
         "snapshotUtc": updated_at,
-        "schemaVersion": "1.4",
+        "lastSuccessUtc": updated_at,
+        "nextExpectedRunUtc": next_expected,
+        "refreshEveryHours": 6,
+        "boardsOk": len(ok_companies),
+        "boardsFailed": len(failed),
+        "schemaVersion": "2.0",
         "boardsNotOk": len(failed),
         "boardStatus": board_status,
         "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
@@ -665,8 +697,27 @@ def main():
         "newestRoles": newest,
         "jobs": rows,
     }
+    status_obj = {
+        "schemaVersion": "2.0",
+        "status": "ok" if len(failed) == 0 else "degraded",
+        "lastSuccessUtc": updated_at,
+        "nextExpectedRunUtc": next_expected,
+        "refreshEveryHours": 6,
+        "boardsOk": len(ok_companies),
+        "boardsFailed": len(failed),
+        "companiesTracked": len(COMPANIES),
+        "totalOpenRoles": len(all_jobs),
+        "historySnapshots": deltas.get("snapshotCount", 0),
+        "daysCollected": deltas.get("daysCollected", 1),
+        "sevenDayReady": bool(deltas.get("sevenDayReady")),
+    }
     meta = {
+        "schemaVersion": "2.0",
         "updatedAt": updated_at,
+        "lastSuccessUtc": updated_at,
+        "nextExpectedRunUtc": next_expected,
+        "boardsOk": len(ok_companies),
+        "boardsFailed": len(failed),
         "generatedInSeconds": round(time.time() - t0, 1),
         "refreshEveryHours": 6,
         "companiesTracked": len(COMPANIES),
@@ -691,6 +742,7 @@ def main():
         os.replace(tmp, path)
 
     dump(os.path.join(DOCS, "data.json"), data)
+    dump(os.path.join(DOCS, "status.json"), status_obj)
     dump(os.path.join(DOCS, "meta.json"), meta)
     tmp = os.path.join(DOCS, "data.csv.tmp")
     with open(tmp, "w", newline="", encoding="utf-8") as f:
