@@ -22,6 +22,9 @@ the script exits non-zero before writing anything, so docs/data.json, docs/data.
 and docs/history.json keep the previous snapshot. If only a few boards fail (up to 50%), the run is
 published and those boards show openRoles = null ("No data"), as in v1.2.
 
+v1.4: the 7-day delta prefers the snapshot closest to 00:00 UTC on the day 7 days earlier
+(within +/- 3.5h of that 00:00 UTC), falling back to the closest snapshot 6.5-8 days old.
+
 Usage: python3 scripts/update_jobs.py
 """
 import csv
@@ -339,6 +342,7 @@ HISTORY_DAYS = 30
 SAME_RUN_HOURS = 3.0
 WEEK_MIN_HOURS = 6.5 * 24
 WEEK_MAX_HOURS = 8.0 * 24
+WEEK_SLOT_TOLERANCE_HOURS = 3.5   # v1.4: +/- 3.5h around 00:00 UTC on T-7d
 
 
 def _parse(ts):
@@ -388,17 +392,29 @@ def build_history_and_deltas(updated_at, now, companies, all_jobs):
 
     prev = snaps[-2] if len(snaps) >= 2 else None
     target = now - dt.timedelta(days=7)
+    # v1.4: fixed comparison slot = 00:00 UTC on the day 7 days before this run.
+    slot = (now - dt.timedelta(days=7)).replace(hour=0, minute=0, second=0, microsecond=0)
     week = None
     best = None
+    slot_best = None
+    slot_week = None
     for s in snaps[:-1]:
         t = _parse(s["updatedAt"])
         if not t:
             continue
+        slot_gap_h = abs((t - slot).total_seconds()) / 3600
+        if slot_gap_h <= WEEK_SLOT_TOLERANCE_HOURS and (slot_best is None or slot_gap_h < slot_best):
+            slot_best, slot_week = slot_gap_h, s
         age_h = (now - t).total_seconds() / 3600
         if WEEK_MIN_HOURS <= age_h <= WEEK_MAX_HOURS:
             gap = abs((t - target).total_seconds())
             if best is None or gap < best:
                 best, week = gap, s
+    week_method = None
+    if slot_week is not None:
+        week, week_method = slot_week, "fixed_00utc_slot"
+    elif week is not None:
+        week_method = "closest_6.5_to_8_days"
     first_at = snaps[0]["updatedAt"]
     span_days = round((now - (_parse(first_at) or now)).total_seconds() / 86400, 2)
 
@@ -456,6 +472,8 @@ def build_history_and_deltas(updated_at, now, companies, all_jobs):
         "historySpanDays": span_days,
         "previousRunAt": prev["updatedAt"] if prev else None,
         "weekAgoSnapshotAt": week["updatedAt"] if week else None,
+        "weekAgoSelection": week_method,
+        "weekAgoTargetSlotUtc": slot.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "delta7dStatus": "ok" if week else "Baseline (tracking)",
         "totalOpenRoles": len(all_jobs),
         "totalDeltaSincePrevRun": (len(all_jobs) - total_prev) if total_prev is not None else None,
@@ -466,7 +484,7 @@ def build_history_and_deltas(updated_at, now, companies, all_jobs):
         "notes": {
             "roleFamily": "Deterministic keyword rules on job title first, then department. Families: " + ", ".join(ROLE_FAMILIES) + ".",
             "deltaSincePrevRun": "Change in open roles since the previous ~6h snapshot. null until a previous snapshot exists.",
-            "delta7d": "Change versus the snapshot closest to 7 days earlier (between 6.5 and 8 days old). null with status 'Baseline (tracking)' until such a snapshot exists; never estimated.",
+            "delta7d": "Change versus a snapshot from about 7 days earlier. v1.4: prefers the snapshot closest to 00:00 UTC on the day 7 days before this run (within +/- 3.5 hours of that 00:00 UTC); if none exists, falls back to the snapshot closest to exactly 7 days earlier that is between 6.5 and 8 days old. weekAgoSelection says which rule was used. null with status 'Baseline (tracking)' until such a snapshot exists; never estimated.",
             "history": "docs/history.json keeps up to 30 days of per-company and per-role-family open-role counts.",
         },
     }
@@ -636,7 +654,7 @@ def main():
     data = {
         "updatedAt": updated_at,
         "snapshotUtc": updated_at,
-        "schemaVersion": "1.3",
+        "schemaVersion": "1.4",
         "boardsNotOk": len(failed),
         "boardStatus": board_status,
         "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
