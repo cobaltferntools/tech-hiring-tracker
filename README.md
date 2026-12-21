@@ -55,6 +55,14 @@ The table lists the newest roles (at least 12 per company, up to 360 total) so e
 - **Shareable filter URLs:** search text, company, role family, ATS, Remote only, Engineering / AI only, "New since last visit" and sort are synced to the URL query string (`history.replaceState`) and restored on load, e.g. `?company=OpenAI&family=Engineering&q=research`. A **Copy filtered link** button copies the current URL.
 - **Worked example:** the Methodology section shows how a company × role-family count and its 7-day delta are computed, and why failed boards show "No data" instead of 0.
 
+## v1.4 additions (2026-12-21)
+
+- **Search + location filter:** the live search box matches title, company, department, role family, location and ATS. A new location dropdown groups the displayed roles into Remote, United States, Canada, Europe / UK, APAC, Latin America and Other / unspecified. Both are kept in the URL (`?q=...&loc=...`) and in **Copy filtered link**.
+- **Display cap shown:** the counter reads "Showing 360 of N open roles", or "Showing X of 360 displayed (N total)" when filters are active.
+- **Remote badge:** spaced and capitalized ("Remote"); not repeated when the location text already contains "Remote".
+- **Freshness:** the amber stale-data banner now appears when the data is more than 12 hours old instead of 8, and the expected next refresh time is shown beside "Last successful refresh".
+- **7-day change pinned to 00:00 UTC:** the comparison prefers the snapshot closest to 00:00 UTC on the day 7 days earlier (within +/- 3.5 hours), falling back to the closest snapshot 6.5-8 days old. `deltas.weekAgoSelection` reports which rule was used.
+
 ## Data sources
 
 Only public, logged-out endpoints are used. No API keys, no accounts, no personal data (recruiter or contact fields are never read).
