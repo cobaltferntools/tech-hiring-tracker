@@ -84,12 +84,35 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 .tag.remote{margin-left:8px;padding:1px 7px;font-weight:600;white-space:nowrap;vertical-align:middle}
 .nextref{color:#cfd8e3;font-weight:600;white-space:nowrap}
 .count{font-weight:600}
+.ver{display:inline-block;padding:1px 7px;border-radius:999px;background:rgba(63,185,138,.16);color:var(--accent);font-weight:700;font-size:11px;margin-left:6px;letter-spacing:.03em;vertical-align:middle}
+.surgebar{margin:10px 0 14px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.surgebar .stxt{font-size:13.5px;color:var(--text)}
+.surgebar .stxt b{color:#fff}
+.surgebar .pbar{flex:0 1 220px;min-width:140px;height:8px;border-radius:999px;background:var(--panel2);overflow:hidden;border:1px solid var(--line)}
+.surgebar .pfill{height:100%;background:var(--accent);border-radius:999px;transition:width .3s ease}
+.surgebar.ready{border-color:#2b4a3d;background:linear-gradient(135deg,#10241c,#121821)}
+th.sortable{cursor:pointer;user-select:none}
+th.sortable:hover{color:#fff}
+th.sortable .arr{color:var(--accent)}
+.builder{margin:22px 0;padding:18px;border:1px solid #2b4a3d;border-radius:12px;background:linear-gradient(135deg,#10201a,#121821)}
+.builder h2{margin:0 0 6px;font-size:19px}
+.builder p.bsub{margin:0 0 14px;color:var(--muted);font-size:14px}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+@media (max-width:860px){.bgrid{grid-template-columns:1fr}}
+.bfield{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+.bfield label{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.bfield textarea,.bfield input,.bfield select{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13.5px;width:100%;font-family:inherit}
+.bfield textarea{min-height:112px;resize:vertical;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+.bopts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bcode{margin:0;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;font:12.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#cfe7dc;overflow-x:auto;max-height:260px}
+.bactions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.bnote{font-size:12.5px;color:var(--muted);margin:10px 0 0}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="brand">Cobaltfern Tools · Free live data</div>
+  <div class="brand">Cobaltfern Tools · Free live data <span class="ver">v2.0</span></div>
   <h1>Tech &amp; AI Hiring Tracker</h1>
   <p class="sub">Live open roles at well-known tech &amp; AI companies, read straight from their public Greenhouse, Lever, Ashby and SmartRecruiters career boards. Refreshed every 6 hours. <span id="updated" class="muted"></span></p>
   <p class="fresh" id="freshness">Last successful refresh: …</p>
@@ -98,11 +121,12 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 <div class="stale" id="stalebanner" role="alert"></div>
 
 <section class="cta" aria-label="Track your own company list">
-  <div class="txt"><strong>Track your own list of Greenhouse, Lever, Ashby &amp; SmartRecruiters companies on a schedule</strong> — run <a href="https://apify.com/cobaltfern/ats-job-feed" rel="noopener">cobaltfern/ats-job-feed</a> on Apify (pay per job, no API keys needed) or connect via <a href="https://mcp.apify.com/?tools=cobaltfern/ats-job-feed" rel="noopener">MCP</a>.</div>
+  <div class="txt"><strong>Want to track your own company list or run hourly? Try it free on Apify.</strong><br>
+  Apify's <strong>$5/month free tier</strong> covers ~2,700 jobs/month on <a href="https://apify.com/cobaltfern/ats-job-feed" rel="noopener">cobaltfern/ats-job-feed</a> ($0.0018/job, no API keys needed). <a href="#apify-builder">Build your company list JSON below</a> or connect via <a href="https://mcp.apify.com/?tools=cobaltfern/ats-job-feed" rel="noopener">MCP</a>.</div>
   <div class="btns">
-    <a class="btn primary" href="https://apify.com/cobaltfern/ats-job-feed" rel="noopener">Run on Apify</a>
+    <a class="btn primary" href="https://apify.com/cobaltfern/ats-job-feed" rel="noopener">Try free on Apify</a>
     <a class="btn" href="https://mcp.apify.com/?tools=cobaltfern/ats-job-feed" rel="noopener">MCP endpoint</a>
-    <a class="btn" href="https://github.com/cobaltferntools/ats-job-feed-starter" rel="noopener">Starter repo</a>
+    <a class="btn" href="https://github.com/cobaltferntools/tech-hiring-tracker/issues/new" rel="noopener">Request a company or report a bug</a>
   </div>
 </section>
 
@@ -113,11 +137,20 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 <section id="deltas" aria-label="Hiring deltas by company and role family">
 <h2>Hiring changes by company and role family</h2>
 <p class="note" id="deltanote">Changes are computed from saved snapshots in <a href="history.json">history.json</a> (every ~6 hours). "vs previous run" compares with the prior snapshot; "7-day change" compares with the snapshot closest to 7 days earlier and shows <em>Baseline (tracking)</em> until 7 days of history exist. Role families come from deterministic title/department keyword rules.</p>
+<div class="surgebar" id="surgebar" role="status">
+  <div class="stxt" id="surgetxt">Loading 7-day history progress…</div>
+  <div class="pbar" aria-hidden="true"><div class="pfill" id="surgefill" style="width:14%"></div></div>
+</div>
 <div class="grid2">
   <div>
-    <h3>By company</h3>
+    <h3>By company <span class="muted" style="font-weight:400;font-size:12px">· click column header to sort</span></h3>
     <div class="tblwrap"><table id="cdtbl">
-      <thead><tr><th>Company</th><th class="num">Open roles</th><th class="num">vs previous run</th><th class="num">7-day change</th></tr></thead>
+      <thead><tr>
+        <th class="sortable" data-cdsort="company">Company</th>
+        <th class="num sortable" data-cdsort="openRoles">Open roles</th>
+        <th class="num sortable" data-cdsort="deltaPrev">vs previous run</th>
+        <th class="num sortable" data-cdsort="delta7d">7-day change</th>
+      </tr></thead>
       <tbody id="cdrows"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody>
     </table></div>
   </div>
@@ -142,6 +175,16 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   <input type="search" id="q" placeholder="Search title, company, department or location…" aria-label="Search roles">
   <select id="loc" aria-label="Filter by location"><option value="">All locations</option></select>
   <select id="company" aria-label="Filter by company"><option value="">All companies</option></select>
+  <select id="dept" aria-label="Filter by department">
+    <option value="">All departments</option>
+    <option value="Engineering">Engineering</option>
+    <option value="AI/Research">AI/Research</option>
+    <option value="Product">Product</option>
+    <option value="Design">Design</option>
+    <option value="Sales/GTM">Sales/GTM</option>
+    <option value="Operations">Operations</option>
+    <option value="Other">Other</option>
+  </select>
   <select id="family" aria-label="Filter by role family"><option value="">All role families</option></select>
   <select id="ats" aria-label="Filter by ATS">
     <option value="">All ATS platforms</option>
@@ -173,6 +216,46 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 </table>
 </div>
 
+<section class="builder" id="apify-builder" aria-label="Build Apify input JSON for ats-job-feed">
+  <h2>Want to track your own company list or run hourly? Try it free on Apify</h2>
+  <p class="bsub">Paste company slugs or Greenhouse / Lever / Ashby / SmartRecruiters board URLs (one per line) to generate a ready-to-paste input JSON for <code>cobaltfern/ats-job-feed</code>. Apify's <strong>$5/month free tier</strong> covers ~2,700 jobs/month at $0.0018/job — great for testing and early feedback.</p>
+  <div class="bgrid">
+    <div>
+      <div class="bfield">
+        <label for="b-companies">Companies or career board URLs (one per line)</label>
+        <textarea id="b-companies">https://boards.greenhouse.io/anthropic
+https://jobs.ashbyhq.com/openai
+https://boards.greenhouse.io/stripe
+https://jobs.lever.co/palantir</textarea>
+      </div>
+      <div class="bopts">
+        <div class="bfield" style="flex:1 1 180px;margin-bottom:0">
+          <label for="b-kw">Include keywords (optional)</label>
+          <input type="text" id="b-kw" placeholder="e.g. staff, machine learning, AI">
+        </div>
+        <div class="bfield" style="flex:0 0 150px;margin-bottom:0">
+          <label for="b-emit">Emit mode</label>
+          <select id="b-emit">
+            <option value="all">All matching jobs</option>
+            <option value="new">New roles only</option>
+          </select>
+        </div>
+        <label class="chk" style="margin-top:16px"><input type="checkbox" id="b-remote"> Remote only</label>
+      </div>
+    </div>
+    <div>
+      <pre class="bcode" id="apify-json">{}</pre>
+      <div class="bactions">
+        <button type="button" class="btn primary" id="copy-apify-json">Copy JSON</button>
+        <a class="btn" href="https://apify.com/cobaltfern/ats-job-feed" target="_blank" rel="noopener">Open ats-job-feed on Apify &rarr;</a>
+        <a class="btn" href="https://github.com/cobaltferntools/tech-hiring-tracker/issues/new" target="_blank" rel="noopener">Request a company or report a bug</a>
+        <span class="copymsg" id="copyjsonmsg" role="status" aria-live="polite"></span>
+      </div>
+      <p class="bnote">Early testers welcome! If a company board is missing, a role family looks off, or you hit a bug in the tracker or actor, <a href="https://github.com/cobaltferntools/tech-hiring-tracker/issues/new" target="_blank" rel="noopener">open a GitHub issue</a>.</p>
+    </div>
+  </div>
+</section>
+
 <section class="method" id="methodology" aria-label="Methodology and changelog">
 <h2>Methodology &amp; Changelog</h2>
 <div class="worked" id="worked-example">
@@ -199,6 +282,14 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   <li><strong>Downloads:</strong> <a href="data.csv">data.csv</a> (listed roles, with <code>snapshot_utc</code>, <code>id</code> and <code>role_family</code> on every row), <a href="data.json">data.json</a>, <a href="history.json">history.json</a>, <a href="meta.json">meta.json</a>.</li>
 </ul>
 <h3>Changelog</h3>
+<div class="cl"><b>2026-12-21 · v2.0</b>
+  <ul>
+    <li>Added normalized <code>Department</code> filter (Engineering, AI/Research, Product, Design, Sales/GTM, Operations, Other) alongside Search, Location, Company, and ATS — all synced to shareable URL params (<code>?q=&amp;loc=&amp;company=&amp;ats=&amp;dept=</code>).</li>
+    <li>Added interactive <em>Track your own companies</em> Apify input JSON builder for <code>cobaltfern/ats-job-feed</code> (highlighting Apify's $5/month free tier) and direct company-request / bug-report links.</li>
+    <li>Added machine-readable <a href="status.json">status.json</a> and V2 freshness fields (<code>lastSuccessUtc</code>, <code>nextExpectedRunUtc</code>, <code>refreshEveryHours</code>, <code>boardsOk</code>, <code>boardsFailed</code>, <code>schemaVersion: "2.0"</code>).</li>
+    <li>Polished 7-day surge view with a crisp Day X of 7 collection progress bar and clickable column sorting on the By Company delta table.</li>
+  </ul>
+</div>
 <div class="cl"><b>2026-12-21 · v1.4</b>
   <ul>
     <li>Location filter dropdown (All locations, Remote, United States, Canada, Europe / UK, APAC, Latin America, Other / unspecified) next to the live search box; both are kept in the shareable URL (<code>?q=</code>, <code>?loc=</code>).</li>
@@ -239,7 +330,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
 </section>
 
 <footer>
-  <p>Data: public, logged-out career-board JSON endpoints of Greenhouse, Lever, Ashby and SmartRecruiters. The table shows the newest roles (at least 12 per company, up to 360 total); company counts above cover every open role. Raw data: <a href="data.json">data.json</a> · <a href="data.csv">data.csv</a> · <a href="meta.json">meta.json</a> · Source on <a href="https://github.com/cobaltferntools/tech-hiring-tracker" rel="noopener">GitHub</a>.</p>
+  <p>Data: public, logged-out career-board JSON endpoints of Greenhouse, Lever, Ashby and SmartRecruiters. The table shows the newest roles (at least 12 per company, up to 360 total); company counts above cover every open role. Raw data: <a href="data.json">data.json</a> · <a href="data.csv">data.csv</a> · <a href="status.json">status.json</a> · <a href="meta.json">meta.json</a> · <a href="https://github.com/cobaltferntools/tech-hiring-tracker/issues/new" rel="noopener">Request a company or report a bug</a> · Source on <a href="https://github.com/cobaltferntools/tech-hiring-tracker" rel="noopener">GitHub</a> (v2.0).</p>
   <p>Job listings belong to the respective companies and link to their official postings. Not affiliated with or endorsed by any listed company or applicant tracking system.</p>
   <p>Built by <strong>Cobaltfern Tools</strong> with AI assistance.</p>
 </footer>
@@ -258,8 +349,9 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     var q=$('q').value.trim(); if(q)u.set('q',q);
     if($('loc').value)u.set('loc',$('loc').value);
     if($('company').value)u.set('company',$('company').value);
-    if($('family').value)u.set('family',$('family').value);
     if($('ats').value)u.set('ats',$('ats').value);
+    if($('dept').value)u.set('dept',$('dept').value);
+    if($('family').value)u.set('family',$('family').value);
     if($('remote').checked)u.set('remote','1');
     if($('eng').checked)u.set('eng','1');
     if($('newonly').checked)u.set('new','1');
@@ -271,6 +363,12 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     var u=new URLSearchParams(location.search);
     $('q').value=u.get('q')||'';
     var a=u.get('ats')||''; if(['greenhouse','lever','ashby','smartrecruiters'].indexOf(a)>=0)$('ats').value=a;
+    var dp=u.get('dept')||'';
+    if(dp){
+      var dopts=Array.prototype.map.call($('dept').options,function(o){return o.value;});
+      var dhit=dopts.filter(function(o){return o===dp;})[0]||dopts.filter(function(o){return o&&o.toLowerCase()===dp.toLowerCase();})[0];
+      if(dhit)$('dept').value=dhit;
+    }
     $('remote').checked=u.get('remote')==='1';
     $('eng').checked=u.get('eng')==='1';
     var so=u.get('sort')||''; if(['newest','company','title'].indexOf(so)>=0)$('sort').value=so;
@@ -347,7 +445,17 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   }
 
 
-  var dl={};
+  var dl={}, cdSort={key:'openRoles',dir:-1};
+  function deptOf(j){
+    if(j.departmentBucket)return j.departmentBucket;
+    var f=j.roleFamily||'';
+    if(f==='Engineering')return 'Engineering';
+    if(f==='AI / ML / Research')return 'AI/Research';
+    if(f==='Product & Design')return /\b(design\w*|ux|ui|user research\w*|creative director|brand)\b/i.test((j.title||'')+' '+(j.department||''))?'Design':'Product';
+    if(f==='Sales / GTM')return 'Sales/GTM';
+    if(f==='Operations / Finance / Legal')return 'Operations';
+    return 'Other';
+  }
   function dcell(v,status){
     if(v==null) return '<span class="muted" title="Not enough snapshot history yet">'+(status==='Baseline (tracking)'?'Baseline (tracking)':'–')+'</span>';
     var cls=v>0?'dpos':v<0?'dneg':'muted';
@@ -362,11 +470,26 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
       note+=dl.weekAgoSnapshotAt?' 7-day comparison snapshot: '+dl.weekAgoSnapshotAt.replace('T',' ').replace('Z',' UTC')+'.':' 7-day change: Baseline (tracking).';
     }
     $('deltanote').innerHTML=$('deltanote').innerHTML+esc(note);
+    // v2.0: 7-day surge progress bar
+    var sb=$('surgebar'), st=$('surgetxt'), sf=$('surgefill');
+    var days=dl.daysCollected!=null?dl.daysCollected:1;
+    var ready=!!(dl.sevenDayReady||dl.weekAgoSnapshotAt);
+    if(ready){
+      sb.classList.add('ready');
+      st.innerHTML='<b>7-day surge deltas active</b> &mdash; comparing against '+esc(String(dl.weekAgoSnapshotAt||'').replace('T',' ').replace('Z',' UTC'))+'. Click <em>7-day change</em> below to sort by biggest movers.';
+      sf.style.width='100%';
+    }else{
+      sb.classList.remove('ready');
+      var approx='Dec 26';
+      if(dl.sevenDayUnlockApprox){
+        var dt2=new Date(dl.sevenDayUnlockApprox+'T00:00:00Z');
+        if(!isNaN(dt2)) approx=dt2.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+      }
+      st.innerHTML='<b>Day '+days+' of 7 collected</b> &mdash; full 7-day deltas unlock ~'+esc(approx)+' ('+(dl.snapshotCount||0)+' snapshots saved so far).';
+      sf.style.width=Math.max(14,Math.min(95,Math.round((days/7)*100)))+'%';
+    }
     var cds=dl.companyDeltas||[];
-    $('cdrows').innerHTML=cds.length?cds.map(function(c){
-      return '<tr><td class="nowrap" title="'+esc(boardPull[c.company]?'Board pulled '+utcShort(boardPull[c.company]):'')+'"><a href="#" data-co="'+esc(c.company)+'">'+esc(c.company)+'</a>'+(boardPull[c.company]?'<span class="pulled">pulled '+esc(utcShort(boardPull[c.company]).slice(11))+'</span>':'')+'</td><td class="num">'+cnt(c.openRoles)+(c.status&&c.status!=='ok'?' <span class="muted" style="font-size:11px">('+esc(c.status==='suspect_drop'?'suspect drop':c.status)+')</span>':'')+'</td><td class="num">'+dcell(c.deltaSincePrevRun)+'</td><td class="num">'+dcell(c.delta7d,c.delta7dStatus)+'</td></tr>';
-    }).join('')+(dl.totalOpenRoles!=null?'<tr><td><b>All companies</b></td><td class="num"><b>'+fmt(dl.totalOpenRoles)+'</b></td><td class="num">'+dcell(dl.totalDeltaSincePrevRun)+'</td><td class="num">'+dcell(dl.totalDelta7d,dl.delta7dStatus)+'</td></tr>':''):'<tr><td colspan="4" class="empty">No delta data.</td></tr>';
-    Array.prototype.forEach.call(document.querySelectorAll('#cdrows a[data-co]'),function(a){a.addEventListener('click',function(e){e.preventDefault();$('company').value=a.dataset.co;render();$('rows').scrollIntoView({behavior:'smooth'});});});
+    renderCompanyDeltas();
     var rfs=(state.summary&&state.summary.roleFamilyBreakdown)||dl.roleFamilyBreakdown||[];
     $('rfrows').innerHTML=rfs.length?rfs.map(function(f){
       return '<tr data-f="'+esc(f.roleFamily)+'" style="cursor:pointer"><td>'+esc(f.roleFamily)+'</td><td class="num">'+fmt(f.openRoles)+'</td><td class="num muted">'+(f.sharePct==null?'–':f.sharePct.toFixed(1)+'%')+'</td><td class="num">'+dcell(f.deltaSincePrevRun)+'</td><td class="num">'+dcell(f.delta7d,f.delta7dStatus)+'</td></tr>';
@@ -387,6 +510,60 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
       Array.prototype.forEach.call(document.querySelectorAll('#cfrows a[data-f]'),function(a){a.addEventListener('click',function(e){e.preventDefault();$('company').value=a.dataset.co;$('family').value=a.dataset.f;render();$('rows').scrollIntoView({behavior:'smooth'});});});
     }
   }
+
+  function renderCompanyDeltas(){
+    var cds=(dl.companyDeltas||[]).slice();
+    cds.sort(function(a,b){
+      if(cdSort.key==='company') return a.company.localeCompare(b.company)*cdSort.dir;
+      var va=cdSort.key==='openRoles'?a.openRoles:cdSort.key==='deltaPrev'?a.deltaSincePrevRun:a.delta7d;
+      var vb=cdSort.key==='openRoles'?b.openRoles:cdSort.key==='deltaPrev'?b.deltaSincePrevRun:b.delta7d;
+      if(va==null&&vb==null) return a.company.localeCompare(b.company);
+      if(va==null) return 1;
+      if(vb==null) return -1;
+      return (va-vb)*cdSort.dir||a.company.localeCompare(b.company);
+    });
+    $('cdrows').innerHTML=cds.length?cds.map(function(c){
+      return '<tr><td class="nowrap" title="'+esc(boardPull[c.company]?'Board pulled '+utcShort(boardPull[c.company]):'')+'"><a href="#" data-co="'+esc(c.company)+'">'+esc(c.company)+'</a>'+(boardPull[c.company]?'<span class="pulled">pulled '+esc(utcShort(boardPull[c.company]).slice(11))+'</span>':'')+'</td><td class="num">'+cnt(c.openRoles)+(c.status&&c.status!=='ok'?' <span class="muted" style="font-size:11px">('+esc(c.status==='suspect_drop'?'suspect drop':c.status)+')</span>':'')+'</td><td class="num">'+dcell(c.deltaSincePrevRun)+'</td><td class="num">'+dcell(c.delta7d,c.delta7dStatus)+'</td></tr>';
+    }).join('')+(dl.totalOpenRoles!=null?'<tr><td><b>All companies</b></td><td class="num"><b>'+fmt(dl.totalOpenRoles)+'</b></td><td class="num">'+dcell(dl.totalDeltaSincePrevRun)+'</td><td class="num">'+dcell(dl.totalDelta7d,dl.delta7dStatus)+'</td></tr>':''):'<tr><td colspan="4" class="empty">No delta data.</td></tr>';
+    Array.prototype.forEach.call(document.querySelectorAll('#cdrows a[data-co]'),function(a){a.addEventListener('click',function(e){e.preventDefault();$('company').value=a.dataset.co;render();$('rows').scrollIntoView({behavior:'smooth'});});});
+    Array.prototype.forEach.call(document.querySelectorAll('th[data-cdsort]'),function(th){
+      var base=th.getAttribute('data-label')||th.textContent.replace(/[▲▼]\s*$/,'').trim();
+      th.setAttribute('data-label',base);
+      th.innerHTML=esc(base)+(th.getAttribute('data-cdsort')===cdSort.key?' <span class="arr">'+(cdSort.dir>0?'▲':'▼')+'</span>':'');
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('th[data-cdsort]'),function(th){
+    th.addEventListener('click',function(){
+      var k=th.getAttribute('data-cdsort');
+      if(cdSort.key===k) cdSort.dir=-cdSort.dir; else { cdSort.key=k; cdSort.dir=k==='company'?1:-1; }
+      renderCompanyDeltas();
+    });
+  });
+
+  function updateApifyBuilder(){
+    var raw=($('b-companies').value||'').split(/[\r\n,]+/).map(function(s){return s.trim();}).filter(Boolean);
+    var kwRaw=($('b-kw').value||'').split(',').map(function(s){return s.trim();}).filter(Boolean);
+    var cfg={
+      companies: raw.length?raw:['https://boards.greenhouse.io/anthropic'],
+      trackChanges: true,
+      emit: $('b-emit').value||'all',
+      dedupe: 'id'
+    };
+    if($('b-remote').checked) cfg.remoteOnly=true;
+    if(kwRaw.length) cfg.includeKeywords=kwRaw;
+    $('apify-json').textContent=JSON.stringify(cfg,null,2);
+  }
+  ['b-companies','b-kw','b-emit','b-remote'].forEach(function(id){
+    var el=$(id);
+    if(el) el.addEventListener(id==='b-companies'||id==='b-kw'?'input':'change',updateApifyBuilder);
+  });
+  $('copy-apify-json').addEventListener('click',function(){
+    var txt=$('apify-json').textContent, msg=$('copyjsonmsg');
+    function done(ok){msg.textContent=ok?'JSON copied!':'Copy failed; select text manually';setTimeout(function(){msg.textContent='';},2500);}
+    function fb(){try{var ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=document.execCommand('copy');document.body.removeChild(ta);done(ok);}catch(e){done(false);}}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){done(true);},fb);else fb();
+  });
+  updateApifyBuilder();
 
   var newState={first:true, prevIds:null, prevVisit:null, newCount:0};
   function jobKey(j){return j.id||(j.company+'|'+j.url);}
@@ -456,12 +633,13 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
   }
 
   function filtered(){
-    var q=$('q').value.trim().toLowerCase(), lf=$('loc').value, c=$('company').value, a=$('ats').value, r=$('remote').checked, e=$('eng').checked, fm=$('family').value, nw=$('newonly').checked;
+    var q=$('q').value.trim().toLowerCase(), lf=$('loc').value, c=$('company').value, a=$('ats').value, dp=$('dept').value, r=$('remote').checked, e=$('eng').checked, fm=$('family').value, nw=$('newonly').checked;
     var terms=q?q.split(/\s+/):[];
     var out=state.jobs.filter(function(j){
       if(c&&j.company!==c)return false;
       if(lf&&locRegions(j).indexOf(lf)<0)return false;
       if(a&&j.ats!==a)return false;
+      if(dp&&deptOf(j)!==dp)return false;
       if(fm&&j.roleFamily!==fm)return false;
       if(r&&!j.remote)return false;
       if(e&&!j.engineeringOrAi)return false;
@@ -484,7 +662,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){b.classList.toggle('on',b.dataset.c===$('company').value);});
     var total=(state.summary&&state.summary.totalOpenRoles!=null)?state.summary.totalOpenRoles:null;
     var disp=state.jobs.length;
-    var anyFilter=!!($('q').value.trim()||$('loc').value||$('company').value||$('ats').value||$('remote').checked||$('eng').checked||$('newonly').checked||$('family').value);
+    var anyFilter=!!($('q').value.trim()||$('loc').value||$('company').value||$('ats').value||$('dept').value||$('remote').checked||$('eng').checked||$('newonly').checked||$('family').value);
     if(!anyFilter) $('count').textContent='Showing '+fmt(disp)+' of '+fmt(total!=null?total:disp)+' open roles';
     else $('count').textContent='Showing '+fmt(rows.length)+' of '+fmt(disp)+' displayed'+(total!=null?' ('+fmt(total)+' total)':'');
     $('count').title='The table lists the newest roles (at least 12 per company, up to '+fmt(disp)+' total). Company and role-family counts above cover every open role.';
@@ -502,7 +680,7 @@ h3{font-size:15px;margin:0 0 6px;color:var(--muted);font-weight:600}
     }).join('');
   }
 
-  ['q','loc','company','family','ats','remote','eng','newonly','sort'].forEach(function(id){var el=$(id);el.addEventListener(id==='q'?'input':'change',render);});
+  ['q','loc','company','dept','family','ats','remote','eng','newonly','sort'].forEach(function(id){var el=$(id);el.addEventListener(id==='q'?'input':'change',render);});
 
   hydrateUrl();
   $('copylink').addEventListener('click',copyLink);
