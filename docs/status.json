@@ -1,14 +1,14 @@
 {
  "schemaVersion": "2.0",
  "status": "ok",
- "lastSuccessUtc": "2026-12-22T12:40:04Z",
- "nextExpectedRunUtc": "2026-12-22T18:40:04Z",
+ "lastSuccessUtc": "2026-12-22T18:33:48Z",
+ "nextExpectedRunUtc": "2026-12-23T00:33:48Z",
  "refreshEveryHours": 6,
  "boardsOk": 16,
  "boardsFailed": 0,
  "companiesTracked": 16,
- "totalOpenRoles": 4980,
- "historySnapshots": 10,
+ "totalOpenRoles": 4975,
+ "historySnapshots": 11,
  "daysCollected": 3,
  "sevenDayReady": false
 }
