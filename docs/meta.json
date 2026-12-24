@@ -1,11 +1,11 @@
 {
  "schemaVersion": "2.0",
- "updatedAt": "2026-12-24T12:40:34Z",
- "lastSuccessUtc": "2026-12-24T12:40:34Z",
- "nextExpectedRunUtc": "2026-12-24T18:40:34Z",
+ "updatedAt": "2026-12-24T18:29:42Z",
+ "lastSuccessUtc": "2026-12-24T18:29:42Z",
+ "nextExpectedRunUtc": "2026-12-25T00:29:42Z",
  "boardsOk": 16,
  "boardsFailed": 0,
- "generatedInSeconds": 2.2,
+ "generatedInSeconds": 16.2,
  "refreshEveryHours": 6,
  "companiesTracked": 16,
  "companiesOk": 16,
@@ -18,7 +18,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 736,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Stripe",
@@ -26,8 +26,8 @@
    "slug": "stripe",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 725,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "openRoles": 724,
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Databricks",
@@ -35,8 +35,8 @@
    "slug": "databricks",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 725,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "openRoles": 720,
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Figma",
@@ -45,7 +45,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Scale AI",
@@ -54,7 +54,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 145,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "OpenAI",
@@ -62,8 +62,8 @@
    "slug": "openai",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 885,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "openRoles": 884,
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Notion",
@@ -72,7 +72,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 174,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Ramp",
@@ -81,7 +81,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 178,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Plaid",
@@ -90,7 +90,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 126,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Cohere",
@@ -99,7 +99,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 139,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Linear",
@@ -108,7 +108,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Palantir",
@@ -117,7 +117,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 315,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:44Z"
   },
   {
    "company": "Zoox",
@@ -126,7 +126,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 286,
-   "fetchedAtUtc": "2026-12-24T12:40:37Z"
+   "fetchedAtUtc": "2026-12-24T18:29:44Z"
   },
   {
    "company": "Wealthfront",
@@ -135,7 +135,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 12,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:59Z"
   },
   {
    "company": "Canva",
@@ -144,7 +144,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-24T12:40:35Z"
+   "fetchedAtUtc": "2026-12-24T18:29:43Z"
   },
   {
    "company": "Wise",
@@ -152,22 +152,22 @@
    "slug": "wise",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 270,
-   "fetchedAtUtc": "2026-12-24T12:40:36Z"
+   "openRoles": 269,
+   "fetchedAtUtc": "2026-12-24T18:29:44Z"
   }
  ],
- "totalOpenRoles": 4928,
+ "totalOpenRoles": 4920,
  "displayedRoles": 360,
  "byAts": [
   {
    "ats": "ashby",
    "companies": 6,
-   "openRoles": 1532
+   "openRoles": 1531
   },
   {
    "ats": "greenhouse",
    "companies": 5,
-   "openRoles": 2483
+   "openRoles": 2477
   },
   {
    "ats": "lever",
@@ -177,7 +177,7 @@
   {
    "ats": "smartrecruiters",
    "companies": 2,
-   "openRoles": 300
+   "openRoles": 299
   }
  ],
  "boards": [
@@ -192,14 +192,14 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "slug": "stripe",
-   "openRoles": 725,
+   "openRoles": 724,
    "status": "ok"
   },
   {
    "company": "Databricks",
    "ats": "greenhouse",
    "slug": "databricks",
-   "openRoles": 725,
+   "openRoles": 720,
    "status": "ok"
   },
   {
@@ -220,7 +220,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "openRoles": 885,
+   "openRoles": 884,
    "status": "ok"
   },
   {
@@ -290,7 +290,7 @@
    "company": "Wise",
    "ats": "smartrecruiters",
    "slug": "wise",
-   "openRoles": 270,
+   "openRoles": 269,
    "status": "ok"
   }
  ],
