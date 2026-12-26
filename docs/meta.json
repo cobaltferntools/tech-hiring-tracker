@@ -1,11 +1,11 @@
 {
  "schemaVersion": "2.0",
- "updatedAt": "2026-12-26T12:30:23Z",
- "lastSuccessUtc": "2026-12-26T12:30:23Z",
- "nextExpectedRunUtc": "2026-12-26T18:30:23Z",
+ "updatedAt": "2026-12-26T18:26:14Z",
+ "lastSuccessUtc": "2026-12-26T18:26:14Z",
+ "nextExpectedRunUtc": "2026-12-27T00:26:14Z",
  "boardsOk": 16,
  "boardsFailed": 0,
- "generatedInSeconds": 12.1,
+ "generatedInSeconds": 6.0,
  "refreshEveryHours": 6,
  "companiesTracked": 16,
  "companiesOk": 16,
@@ -17,8 +17,8 @@
    "slug": "anthropic",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 736,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "openRoles": 738,
+   "fetchedAtUtc": "2026-12-26T18:26:14Z"
   },
   {
    "company": "Stripe",
@@ -27,7 +27,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 721,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Databricks",
@@ -36,7 +36,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 719,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Figma",
@@ -45,7 +45,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:14Z"
   },
   {
    "company": "Scale AI",
@@ -54,7 +54,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 145,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:14Z"
   },
   {
    "company": "OpenAI",
@@ -63,7 +63,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 878,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:14Z"
   },
   {
    "company": "Notion",
@@ -72,7 +72,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 174,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Ramp",
@@ -81,7 +81,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 178,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Plaid",
@@ -90,7 +90,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 126,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Cohere",
@@ -99,7 +99,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 141,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Linear",
@@ -108,7 +108,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Palantir",
@@ -117,7 +117,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 315,
-   "fetchedAtUtc": "2026-12-26T12:30:35Z"
+   "fetchedAtUtc": "2026-12-26T18:26:19Z"
   },
   {
    "company": "Zoox",
@@ -126,7 +126,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 286,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:20Z"
   },
   {
    "company": "Wealthfront",
@@ -135,7 +135,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 12,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Canva",
@@ -144,7 +144,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-26T12:30:23Z"
+   "fetchedAtUtc": "2026-12-26T18:26:15Z"
   },
   {
    "company": "Wise",
@@ -153,10 +153,10 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 265,
-   "fetchedAtUtc": "2026-12-26T12:30:24Z"
+   "fetchedAtUtc": "2026-12-26T18:26:16Z"
   }
  ],
- "totalOpenRoles": 4908,
+ "totalOpenRoles": 4910,
  "displayedRoles": 360,
  "byAts": [
   {
@@ -167,7 +167,7 @@
   {
    "ats": "greenhouse",
    "companies": 5,
-   "openRoles": 2473
+   "openRoles": 2475
   },
   {
    "ats": "lever",
@@ -185,7 +185,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "openRoles": 736,
+   "openRoles": 738,
    "status": "ok"
   },
   {
