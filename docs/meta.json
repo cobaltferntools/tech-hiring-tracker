@@ -1,11 +1,11 @@
 {
  "schemaVersion": "2.0",
- "updatedAt": "2026-12-26T18:26:14Z",
- "lastSuccessUtc": "2026-12-26T18:26:14Z",
- "nextExpectedRunUtc": "2026-12-27T00:26:14Z",
+ "updatedAt": "2026-12-27T00:31:24Z",
+ "lastSuccessUtc": "2026-12-27T00:31:24Z",
+ "nextExpectedRunUtc": "2026-12-27T06:31:24Z",
  "boardsOk": 16,
  "boardsFailed": 0,
- "generatedInSeconds": 6.0,
+ "generatedInSeconds": 8.2,
  "refreshEveryHours": 6,
  "companiesTracked": 16,
  "companiesOk": 16,
@@ -18,7 +18,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 738,
-   "fetchedAtUtc": "2026-12-26T18:26:14Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Stripe",
@@ -27,7 +27,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 721,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Databricks",
@@ -36,7 +36,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 719,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Figma",
@@ -45,7 +45,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2026-12-26T18:26:14Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Scale AI",
@@ -54,7 +54,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 145,
-   "fetchedAtUtc": "2026-12-26T18:26:14Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "OpenAI",
@@ -63,7 +63,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 878,
-   "fetchedAtUtc": "2026-12-26T18:26:14Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Notion",
@@ -72,7 +72,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 174,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Ramp",
@@ -81,7 +81,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 178,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Plaid",
@@ -90,7 +90,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 126,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Cohere",
@@ -99,7 +99,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 141,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Linear",
@@ -108,7 +108,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:24Z"
   },
   {
    "company": "Palantir",
@@ -117,7 +117,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 315,
-   "fetchedAtUtc": "2026-12-26T18:26:19Z"
+   "fetchedAtUtc": "2026-12-27T00:31:25Z"
   },
   {
    "company": "Zoox",
@@ -125,8 +125,8 @@
    "slug": "zoox",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 286,
-   "fetchedAtUtc": "2026-12-26T18:26:20Z"
+   "openRoles": 284,
+   "fetchedAtUtc": "2026-12-27T00:31:32Z"
   },
   {
    "company": "Wealthfront",
@@ -135,7 +135,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 12,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:25Z"
   },
   {
    "company": "Canva",
@@ -144,7 +144,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-26T18:26:15Z"
+   "fetchedAtUtc": "2026-12-27T00:31:25Z"
   },
   {
    "company": "Wise",
@@ -153,10 +153,10 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 265,
-   "fetchedAtUtc": "2026-12-26T18:26:16Z"
+   "fetchedAtUtc": "2026-12-27T00:31:25Z"
   }
  ],
- "totalOpenRoles": 4910,
+ "totalOpenRoles": 4908,
  "displayedRoles": 360,
  "byAts": [
   {
@@ -172,7 +172,7 @@
   {
    "ats": "lever",
    "companies": 3,
-   "openRoles": 613
+   "openRoles": 611
   },
   {
    "ats": "smartrecruiters",
@@ -269,7 +269,7 @@
    "company": "Zoox",
    "ats": "lever",
    "slug": "zoox",
-   "openRoles": 286,
+   "openRoles": 284,
    "status": "ok"
   },
   {
