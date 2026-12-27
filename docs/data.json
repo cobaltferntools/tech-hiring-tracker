@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-27T00:31:24Z",
- "snapshotUtc": "2026-12-27T00:31:24Z",
- "lastSuccessUtc": "2026-12-27T00:31:24Z",
- "nextExpectedRunUtc": "2026-12-27T06:31:24Z",
+ "updatedAt": "2026-12-27T06:33:56Z",
+ "snapshotUtc": "2026-12-27T06:33:56Z",
+ "lastSuccessUtc": "2026-12-27T06:33:56Z",
+ "nextExpectedRunUtc": "2026-12-27T12:33:56Z",
  "refreshEveryHours": 6,
  "boardsOk": 16,
  "boardsFailed": 0,
@@ -16,7 +16,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 738,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Stripe",
@@ -25,7 +25,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 721,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Databricks",
@@ -33,8 +33,8 @@
    "slug": "databricks",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 719,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "openRoles": 717,
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Figma",
@@ -43,7 +43,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Scale AI",
@@ -51,8 +51,8 @@
    "slug": "scaleai",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 145,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "openRoles": 150,
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "OpenAI",
@@ -61,7 +61,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 878,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Notion",
@@ -70,7 +70,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 174,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Ramp",
@@ -79,7 +79,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 178,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Plaid",
@@ -88,7 +88,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 126,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Cohere",
@@ -97,7 +97,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 141,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Linear",
@@ -106,7 +106,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-27T00:31:24Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Palantir",
@@ -115,7 +115,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 315,
-   "fetchedAtUtc": "2026-12-27T00:31:25Z"
+   "fetchedAtUtc": "2026-12-27T06:33:57Z"
   },
   {
    "company": "Zoox",
@@ -124,7 +124,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 284,
-   "fetchedAtUtc": "2026-12-27T00:31:32Z"
+   "fetchedAtUtc": "2026-12-27T06:33:57Z"
   },
   {
    "company": "Wealthfront",
@@ -133,7 +133,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 12,
-   "fetchedAtUtc": "2026-12-27T00:31:25Z"
+   "fetchedAtUtc": "2026-12-27T06:33:57Z"
   },
   {
    "company": "Canva",
@@ -142,7 +142,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-27T00:31:25Z"
+   "fetchedAtUtc": "2026-12-27T06:33:56Z"
   },
   {
    "company": "Wise",
@@ -151,18 +151,18 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 265,
-   "fetchedAtUtc": "2026-12-27T00:31:25Z"
+   "fetchedAtUtc": "2026-12-27T06:33:57Z"
   }
  ],
  "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
  "summary": {
-  "totalOpenRoles": 4908,
+  "totalOpenRoles": 4911,
   "companiesTracked": 16,
   "companiesOk": 16,
   "companiesNoData": 0,
   "remoteRoles": 1435,
-  "engineeringOrAiRoles": 2432,
-  "postedLast7Days": 162,
+  "engineeringOrAiRoles": 2431,
+  "postedLast7Days": 167,
   "displayedRoles": 360,
   "byAts": [
    {
@@ -173,7 +173,7 @@
    {
     "ats": "greenhouse",
     "companies": 5,
-    "openRoles": 2475
+    "openRoles": 2478
    },
    {
     "ats": "lever",
@@ -221,9 +221,9 @@
     "company": "Databricks",
     "ats": "greenhouse",
     "slug": "databricks",
-    "openRoles": 719,
+    "openRoles": 717,
     "remoteRoles": 70,
-    "engineeringOrAiRoles": 459,
+    "engineeringOrAiRoles": 457,
     "newestPostedAt": "2026-12-24T14:15:21Z",
     "status": "ok"
    },
@@ -291,10 +291,10 @@
     "company": "Scale AI",
     "ats": "greenhouse",
     "slug": "scaleai",
-    "openRoles": 145,
+    "openRoles": 150,
     "remoteRoles": 0,
-    "engineeringOrAiRoles": 78,
-    "newestPostedAt": "2026-12-22T18:38:42Z",
+    "engineeringOrAiRoles": 79,
+    "newestPostedAt": "2026-12-27T03:50:52Z",
     "status": "ok"
    },
    {
@@ -356,7 +356,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 738,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Stripe",
@@ -365,7 +365,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 721,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Databricks",
@@ -373,8 +373,8 @@
     "slug": "databricks",
     "status": "ok",
     "httpStatus": "200",
-    "openRoles": 719,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "openRoles": 717,
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Figma",
@@ -383,7 +383,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 152,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Scale AI",
@@ -391,8 +391,8 @@
     "slug": "scaleai",
     "status": "ok",
     "httpStatus": "200",
-    "openRoles": 145,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "openRoles": 150,
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "OpenAI",
@@ -401,7 +401,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 878,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Notion",
@@ -410,7 +410,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 174,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Ramp",
@@ -419,7 +419,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 178,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Plaid",
@@ -428,7 +428,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 126,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Cohere",
@@ -437,7 +437,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 141,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Linear",
@@ -446,7 +446,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 30,
-    "fetchedAtUtc": "2026-12-27T00:31:24Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Palantir",
@@ -455,7 +455,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 315,
-    "fetchedAtUtc": "2026-12-27T00:31:25Z"
+    "fetchedAtUtc": "2026-12-27T06:33:57Z"
    },
    {
     "company": "Zoox",
@@ -464,7 +464,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 284,
-    "fetchedAtUtc": "2026-12-27T00:31:32Z"
+    "fetchedAtUtc": "2026-12-27T06:33:57Z"
    },
    {
     "company": "Wealthfront",
@@ -473,7 +473,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 12,
-    "fetchedAtUtc": "2026-12-27T00:31:25Z"
+    "fetchedAtUtc": "2026-12-27T06:33:57Z"
    },
    {
     "company": "Canva",
@@ -482,7 +482,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 30,
-    "fetchedAtUtc": "2026-12-27T00:31:25Z"
+    "fetchedAtUtc": "2026-12-27T06:33:56Z"
    },
    {
     "company": "Wise",
@@ -491,25 +491,25 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 265,
-    "fetchedAtUtc": "2026-12-27T00:31:25Z"
+    "fetchedAtUtc": "2026-12-27T06:33:57Z"
    }
   ],
   "duplicatesRemoved": 0,
   "roleFamilyBreakdown": [
    {
     "roleFamily": "Engineering",
-    "openRoles": 1298,
-    "sharePct": 26.4,
+    "openRoles": 1299,
+    "sharePct": 26.5,
     "deltaSincePrevRun": 1,
-    "delta7d": -16,
+    "delta7d": -15,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "AI / ML / Research",
-    "openRoles": 652,
-    "sharePct": 13.3,
-    "deltaSincePrevRun": 0,
-    "delta7d": -2,
+    "openRoles": 650,
+    "sharePct": 13.2,
+    "deltaSincePrevRun": -2,
+    "delta7d": -4,
     "delta7dStatus": "ok"
    },
    {
@@ -530,10 +530,10 @@
    },
    {
     "roleFamily": "Operations / Finance / Legal",
-    "openRoles": 856,
-    "sharePct": 17.4,
-    "deltaSincePrevRun": -3,
-    "delta7d": -21,
+    "openRoles": 860,
+    "sharePct": 17.5,
+    "deltaSincePrevRun": 4,
+    "delta7d": -17,
     "delta7dStatus": "ok"
    },
    {
@@ -547,17 +547,17 @@
   ]
  },
  "deltas": {
-  "snapshotCount": 28,
+  "snapshotCount": 29,
   "historyStartAt": "2026-12-20T06:33:15Z",
-  "historySpanDays": 6.75,
-  "previousRunAt": "2026-12-26T18:26:14Z",
+  "historySpanDays": 7.0,
+  "previousRunAt": "2026-12-27T00:31:24Z",
   "weekAgoSnapshotAt": "2026-12-20T06:33:15Z",
   "weekAgoSelection": "closest_6.5_to_8_days",
   "weekAgoTargetSlotUtc": "2026-12-20T00:00:00Z",
   "delta7dStatus": "ok",
-  "totalOpenRoles": 4908,
-  "totalDeltaSincePrevRun": -2,
-  "totalDelta7d": -124,
+  "totalOpenRoles": 4911,
+  "totalDeltaSincePrevRun": 3,
+  "totalDelta7d": -121,
   "daysCollected": 7,
   "sevenDayReady": true,
   "sevenDayUnlockApprox": "2026-12-26",
@@ -630,7 +630,7 @@
     "roleFamilies": {
      "Engineering": {
       "openRoles": 211,
-      "deltaSincePrevRun": 1,
+      "deltaSincePrevRun": 0,
       "delta7d": 3
      },
      "AI / ML / Research": {
@@ -650,7 +650,7 @@
      },
      "Operations / Finance / Legal": {
       "openRoles": 143,
-      "deltaSincePrevRun": -1,
+      "deltaSincePrevRun": 0,
       "delta7d": 14
      },
      "Other": {
@@ -705,9 +705,9 @@
    {
     "company": "Databricks",
     "ats": "greenhouse",
-    "openRoles": 719,
-    "deltaSincePrevRun": 0,
-    "delta7d": -26,
+    "openRoles": 717,
+    "deltaSincePrevRun": -2,
+    "delta7d": -28,
     "delta7dStatus": "ok",
     "roleFamilies": {
      "Engineering": {
@@ -716,9 +716,9 @@
       "delta7d": -2
      },
      "AI / ML / Research": {
-      "openRoles": 23,
-      "deltaSincePrevRun": 0,
-      "delta7d": 1
+      "openRoles": 21,
+      "deltaSincePrevRun": -2,
+      "delta7d": -1
      },
      "Product & Design": {
       "openRoles": 31,
@@ -788,7 +788,7 @@
     "company": "Zoox",
     "ats": "lever",
     "openRoles": 284,
-    "deltaSincePrevRun": -2,
+    "deltaSincePrevRun": 0,
     "delta7d": 11,
     "delta7dStatus": "ok",
     "roleFamilies": {
@@ -814,7 +814,7 @@
      },
      "Operations / Finance / Legal": {
       "openRoles": 78,
-      "deltaSincePrevRun": -2,
+      "deltaSincePrevRun": 0,
       "delta7d": 4
      },
      "Other": {
@@ -992,15 +992,15 @@
    {
     "company": "Scale AI",
     "ats": "greenhouse",
-    "openRoles": 145,
-    "deltaSincePrevRun": 0,
-    "delta7d": -7,
+    "openRoles": 150,
+    "deltaSincePrevRun": 5,
+    "delta7d": -2,
     "delta7dStatus": "ok",
     "roleFamilies": {
      "Engineering": {
-      "openRoles": 33,
-      "deltaSincePrevRun": 0,
-      "delta7d": -3
+      "openRoles": 34,
+      "deltaSincePrevRun": 1,
+      "delta7d": -2
      },
      "AI / ML / Research": {
       "openRoles": 27,
@@ -1018,9 +1018,9 @@
       "delta7d": -4
      },
      "Operations / Finance / Legal": {
-      "openRoles": 29,
-      "deltaSincePrevRun": 0,
-      "delta7d": 0
+      "openRoles": 33,
+      "deltaSincePrevRun": 4,
+      "delta7d": 4
      },
      "Other": {
       "openRoles": 9,
@@ -1239,18 +1239,18 @@
   "roleFamilyBreakdown": [
    {
     "roleFamily": "Engineering",
-    "openRoles": 1298,
-    "sharePct": 26.4,
+    "openRoles": 1299,
+    "sharePct": 26.5,
     "deltaSincePrevRun": 1,
-    "delta7d": -16,
+    "delta7d": -15,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "AI / ML / Research",
-    "openRoles": 652,
-    "sharePct": 13.3,
-    "deltaSincePrevRun": 0,
-    "delta7d": -2,
+    "openRoles": 650,
+    "sharePct": 13.2,
+    "deltaSincePrevRun": -2,
+    "delta7d": -4,
     "delta7dStatus": "ok"
    },
    {
@@ -1271,10 +1271,10 @@
    },
    {
     "roleFamily": "Operations / Finance / Legal",
-    "openRoles": 856,
-    "sharePct": 17.4,
-    "deltaSincePrevRun": -3,
-    "delta7d": -21,
+    "openRoles": 860,
+    "sharePct": 17.5,
+    "deltaSincePrevRun": 4,
+    "delta7d": -17,
     "delta7dStatus": "ok"
    },
    {
@@ -1346,7 +1346,7 @@
    "roleFamilies": {
     "Engineering": {
      "openRoles": 211,
-     "deltaSincePrevRun": 1,
+     "deltaSincePrevRun": 0,
      "delta7d": 3
     },
     "AI / ML / Research": {
@@ -1366,7 +1366,7 @@
     },
     "Operations / Finance / Legal": {
      "openRoles": 143,
-     "deltaSincePrevRun": -1,
+     "deltaSincePrevRun": 0,
      "delta7d": 14
     },
     "Other": {
@@ -1421,9 +1421,9 @@
   {
    "company": "Databricks",
    "ats": "greenhouse",
-   "openRoles": 719,
-   "deltaSincePrevRun": 0,
-   "delta7d": -26,
+   "openRoles": 717,
+   "deltaSincePrevRun": -2,
+   "delta7d": -28,
    "delta7dStatus": "ok",
    "roleFamilies": {
     "Engineering": {
@@ -1432,9 +1432,9 @@
      "delta7d": -2
     },
     "AI / ML / Research": {
-     "openRoles": 23,
-     "deltaSincePrevRun": 0,
-     "delta7d": 1
+     "openRoles": 21,
+     "deltaSincePrevRun": -2,
+     "delta7d": -1
     },
     "Product & Design": {
      "openRoles": 31,
@@ -1504,7 +1504,7 @@
    "company": "Zoox",
    "ats": "lever",
    "openRoles": 284,
-   "deltaSincePrevRun": -2,
+   "deltaSincePrevRun": 0,
    "delta7d": 11,
    "delta7dStatus": "ok",
    "roleFamilies": {
@@ -1530,7 +1530,7 @@
     },
     "Operations / Finance / Legal": {
      "openRoles": 78,
-     "deltaSincePrevRun": -2,
+     "deltaSincePrevRun": 0,
      "delta7d": 4
     },
     "Other": {
@@ -1708,15 +1708,15 @@
   {
    "company": "Scale AI",
    "ats": "greenhouse",
-   "openRoles": 145,
-   "deltaSincePrevRun": 0,
-   "delta7d": -7,
+   "openRoles": 150,
+   "deltaSincePrevRun": 5,
+   "delta7d": -2,
    "delta7dStatus": "ok",
    "roleFamilies": {
     "Engineering": {
-     "openRoles": 33,
-     "deltaSincePrevRun": 0,
-     "delta7d": -3
+     "openRoles": 34,
+     "deltaSincePrevRun": 1,
+     "delta7d": -2
     },
     "AI / ML / Research": {
      "openRoles": 27,
@@ -1734,9 +1734,9 @@
      "delta7d": -4
     },
     "Operations / Finance / Legal": {
-     "openRoles": 29,
-     "deltaSincePrevRun": 0,
-     "delta7d": 0
+     "openRoles": 33,
+     "deltaSincePrevRun": 4,
+     "delta7d": 4
     },
     "Other": {
      "openRoles": 9,
@@ -1955,18 +1955,18 @@
  "roleFamilyBreakdown": [
   {
    "roleFamily": "Engineering",
-   "openRoles": 1298,
-   "sharePct": 26.4,
+   "openRoles": 1299,
+   "sharePct": 26.5,
    "deltaSincePrevRun": 1,
-   "delta7d": -16,
+   "delta7d": -15,
    "delta7dStatus": "ok"
   },
   {
    "roleFamily": "AI / ML / Research",
-   "openRoles": 652,
-   "sharePct": 13.3,
-   "deltaSincePrevRun": 0,
-   "delta7d": -2,
+   "openRoles": 650,
+   "sharePct": 13.2,
+   "deltaSincePrevRun": -2,
+   "delta7d": -4,
    "delta7dStatus": "ok"
   },
   {
@@ -1987,10 +1987,10 @@
   },
   {
    "roleFamily": "Operations / Finance / Legal",
-   "openRoles": 856,
-   "sharePct": 17.4,
-   "deltaSincePrevRun": -3,
-   "delta7d": -21,
+   "openRoles": 860,
+   "sharePct": 17.5,
+   "deltaSincePrevRun": 4,
+   "delta7d": -17,
    "delta7dStatus": "ok"
   },
   {
@@ -2003,6 +2003,76 @@
   }
  ],
  "newestRoles": [
+  {
+   "id": "scaleai:greenhouse:4767068005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:50:52Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767074005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Scientific Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:50:17Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767070005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Legal Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:49:38Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767070005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767072005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Finance Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:48:58Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767072005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767076005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+   "department": null,
+   "departmentBucket": "Engineering",
+   "roleFamily": "Engineering",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": true,
+   "postedAt": "2026-12-27T03:48:05Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005"
+  },
   {
    "id": "anthropic:greenhouse:5519901008",
    "company": "Anthropic",
@@ -2142,79 +2212,79 @@
    "engineeringOrAi": true,
    "postedAt": "2026-12-24T10:39:35Z",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
-  },
-  {
-   "id": "wise:smartrecruiters:744000168876195",
-   "company": "Wise",
-   "ats": "smartrecruiters",
-   "title": "Channel Sales Manager - APAC",
-   "department": "Analyst",
-   "departmentBucket": "Sales/GTM",
-   "roleFamily": "Sales / GTM",
-   "location": "Singapore, Singapore",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-24T10:03:24Z",
-   "url": "https://jobs.smartrecruiters.com/Wise/744000168876195"
-  },
-  {
-   "id": "databricks:greenhouse:8928999002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Strategic Core Account Executive - Retail",
-   "department": null,
-   "departmentBucket": "Sales/GTM",
-   "roleFamily": "Sales / GTM",
-   "location": "North Rhine-Westphalia, Germany",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-24T09:22:47Z",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002"
-  },
-  {
-   "id": "wise:smartrecruiters:744000168861749",
-   "company": "Wise",
-   "ats": "smartrecruiters",
-   "title": "Head of Analytics - APAC AML & Risk",
-   "department": "Analyst",
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "Hyderabad, India",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-24T08:16:14Z",
-   "url": "https://jobs.smartrecruiters.com/Wise/744000168861749"
-  },
-  {
-   "id": "databricks:greenhouse:8963292002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Sr. Forward Deployed Engineer",
-   "department": null,
-   "departmentBucket": "Sales/GTM",
-   "roleFamily": "Sales / GTM",
-   "location": "Seoul, South Korea",
-   "remote": false,
-   "engineeringOrAi": true,
-   "postedAt": "2026-12-24T06:16:50Z",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963292002"
-  },
-  {
-   "id": "databricks:greenhouse:8407883002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Sr. Technical Solutions Engineer",
-   "department": null,
-   "departmentBucket": "Sales/GTM",
-   "roleFamily": "Sales / GTM",
-   "location": "Tokyo, Japan",
-   "remote": false,
-   "engineeringOrAi": true,
-   "postedAt": "2026-12-24T05:48:44Z",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002"
   }
  ],
  "jobs": [
+  {
+   "id": "scaleai:greenhouse:4767068005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:50:52Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767074005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Scientific Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:50:17Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767070005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Legal Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:49:38Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767070005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767072005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Finance Superintelligence",
+   "department": null,
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-27T03:48:58Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767072005"
+  },
+  {
+   "id": "scaleai:greenhouse:4767076005",
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+   "department": null,
+   "departmentBucket": "Engineering",
+   "roleFamily": "Engineering",
+   "location": "San Francisco, CA; New York, NY",
+   "remote": false,
+   "engineeringOrAi": true,
+   "postedAt": "2026-12-27T03:48:05Z",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005"
+  },
   {
    "id": "anthropic:greenhouse:5519901008",
    "company": "Anthropic",
@@ -6780,20 +6850,6 @@
    "url": "https://jobs.smartrecruiters.com/Canva/6000000001639019"
   },
   {
-   "id": "scaleai:greenhouse:4761519005",
-   "company": "Scale AI",
-   "ats": "greenhouse",
-   "title": "Account Executive, Federal Civilian",
-   "department": null,
-   "departmentBucket": "Sales/GTM",
-   "roleFamily": "Sales / GTM",
-   "location": "Washington, DC",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-08T21:21:40Z",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761519005"
-  },
-  {
    "id": "linear:ashby:1aa6f672-5917-49aa-b015-70ebff901923",
    "company": "Linear",
    "ats": "ashby",
@@ -6806,20 +6862,6 @@
    "engineeringOrAi": false,
    "postedAt": "2026-12-08T20:58:03Z",
    "url": "https://jobs.ashbyhq.com/linear/1aa6f672-5917-49aa-b015-70ebff901923"
-  },
-  {
-   "id": "scaleai:greenhouse:4761121005",
-   "company": "Scale AI",
-   "ats": "greenhouse",
-   "title": "Program Manager, Ethics & Compliance",
-   "department": null,
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "San Francisco, CA",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-08T17:49:28Z",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761121005"
   },
   {
    "id": "palantir:lever:b02b34a8-5453-441e-8236-d47c2799a634",
@@ -6906,20 +6948,6 @@
    "url": "https://jobs.smartrecruiters.com/Canva/6000000001628439"
   },
   {
-   "id": "scaleai:greenhouse:4760481005",
-   "company": "Scale AI",
-   "ats": "greenhouse",
-   "title": "NeurIPS 2026 - Job Application",
-   "department": null,
-   "departmentBucket": "Other",
-   "roleFamily": "Other",
-   "location": "San Francisco, CA; Seattle, WA; New York, NY",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-03T19:09:12Z",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4760481005"
-  },
-  {
    "id": "linear:ashby:c3457e89-9ac2-4017-93d5-d1a7935782a0",
    "company": "Linear",
    "ats": "ashby",
@@ -6934,20 +6962,6 @@
    "url": "https://jobs.ashbyhq.com/linear/c3457e89-9ac2-4017-93d5-d1a7935782a0"
   },
   {
-   "id": "scaleai:greenhouse:4760224005",
-   "company": "Scale AI",
-   "ats": "greenhouse",
-   "title": "Executive Assistant, Enterprise",
-   "department": null,
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "San Francisco, CA",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-02T21:14:43Z",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4760224005"
-  },
-  {
    "id": "linear:ashby:fd11f7df-e689-466b-ba02-4634075b3db8",
    "company": "Linear",
    "ats": "ashby",
@@ -6960,20 +6974,6 @@
    "engineeringOrAi": false,
    "postedAt": "2026-12-01T21:46:26Z",
    "url": "https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8"
-  },
-  {
-   "id": "scaleai:greenhouse:4759798005",
-   "company": "Scale AI",
-   "ats": "greenhouse",
-   "title": "Vice President, Chief of Staff to the CEO",
-   "department": null,
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "San Francisco, CA",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-01T21:40:36Z",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4759798005"
   },
   {
    "id": "palantir:lever:58d70cd6-362a-42e8-bf89-3feb9025c0d3",
