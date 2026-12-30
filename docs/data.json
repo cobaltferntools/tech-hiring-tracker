@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-30T06:48:12Z",
- "snapshotUtc": "2026-12-30T06:48:12Z",
- "lastSuccessUtc": "2026-12-30T06:48:12Z",
- "nextExpectedRunUtc": "2026-12-30T12:48:12Z",
+ "updatedAt": "2026-12-30T12:36:48Z",
+ "snapshotUtc": "2026-12-30T12:36:48Z",
+ "lastSuccessUtc": "2026-12-30T12:36:48Z",
+ "nextExpectedRunUtc": "2026-12-30T18:36:48Z",
  "refreshEveryHours": 6,
  "boardsOk": 16,
  "boardsFailed": 0,
@@ -16,7 +16,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 735,
-   "fetchedAtUtc": "2026-12-30T06:48:12Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Stripe",
@@ -25,7 +25,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 720,
-   "fetchedAtUtc": "2026-12-30T06:48:12Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Databricks",
@@ -33,8 +33,8 @@
    "slug": "databricks",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 686,
-   "fetchedAtUtc": "2026-12-30T06:48:12Z"
+   "openRoles": 685,
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Figma",
@@ -43,7 +43,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2026-12-30T06:48:12Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Scale AI",
@@ -52,7 +52,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 151,
-   "fetchedAtUtc": "2026-12-30T06:48:12Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "OpenAI",
@@ -61,7 +61,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 875,
-   "fetchedAtUtc": "2026-12-30T06:48:12Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Notion",
@@ -70,7 +70,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 174,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Ramp",
@@ -79,7 +79,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 176,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Plaid",
@@ -88,7 +88,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 123,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Cohere",
@@ -97,7 +97,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 140,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Linear",
@@ -106,7 +106,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 31,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Palantir",
@@ -115,7 +115,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 315,
-   "fetchedAtUtc": "2026-12-30T06:48:14Z"
+   "fetchedAtUtc": "2026-12-30T12:37:23Z"
   },
   {
    "company": "Zoox",
@@ -124,7 +124,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 284,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:50Z"
   },
   {
    "company": "Wealthfront",
@@ -133,7 +133,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 13,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Canva",
@@ -142,7 +142,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "fetchedAtUtc": "2026-12-30T12:36:49Z"
   },
   {
    "company": "Wise",
@@ -150,19 +150,19 @@
    "slug": "wise",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 261,
-   "fetchedAtUtc": "2026-12-30T06:48:13Z"
+   "openRoles": 258,
+   "fetchedAtUtc": "2026-12-30T12:36:50Z"
   }
  ],
  "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
  "summary": {
-  "totalOpenRoles": 4866,
+  "totalOpenRoles": 4862,
   "companiesTracked": 16,
   "companiesOk": 16,
   "companiesNoData": 0,
   "remoteRoles": 1421,
-  "engineeringOrAiRoles": 2411,
-  "postedLast7Days": 72,
+  "engineeringOrAiRoles": 2409,
+  "postedLast7Days": 74,
   "displayedRoles": 360,
   "byAts": [
    {
@@ -173,7 +173,7 @@
    {
     "ats": "greenhouse",
     "companies": 5,
-    "openRoles": 2444
+    "openRoles": 2443
    },
    {
     "ats": "lever",
@@ -183,7 +183,7 @@
    {
     "ats": "smartrecruiters",
     "companies": 2,
-    "openRoles": 291
+    "openRoles": 288
    }
   ],
   "byCompany": [
@@ -221,7 +221,7 @@
     "company": "Databricks",
     "ats": "greenhouse",
     "slug": "databricks",
-    "openRoles": 686,
+    "openRoles": 685,
     "remoteRoles": 66,
     "engineeringOrAiRoles": 441,
     "newestPostedAt": "2026-12-30T05:02:25Z",
@@ -251,10 +251,10 @@
     "company": "Wise",
     "ats": "smartrecruiters",
     "slug": "wise",
-    "openRoles": 261,
+    "openRoles": 258,
     "remoteRoles": 2,
-    "engineeringOrAiRoles": 86,
-    "newestPostedAt": "2026-12-30T04:22:52Z",
+    "engineeringOrAiRoles": 84,
+    "newestPostedAt": "2026-12-30T12:32:44Z",
     "status": "ok"
    },
    {
@@ -356,7 +356,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 735,
-    "fetchedAtUtc": "2026-12-30T06:48:12Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Stripe",
@@ -365,7 +365,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 720,
-    "fetchedAtUtc": "2026-12-30T06:48:12Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Databricks",
@@ -373,8 +373,8 @@
     "slug": "databricks",
     "status": "ok",
     "httpStatus": "200",
-    "openRoles": 686,
-    "fetchedAtUtc": "2026-12-30T06:48:12Z"
+    "openRoles": 685,
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Figma",
@@ -383,7 +383,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 152,
-    "fetchedAtUtc": "2026-12-30T06:48:12Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Scale AI",
@@ -392,7 +392,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 151,
-    "fetchedAtUtc": "2026-12-30T06:48:12Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "OpenAI",
@@ -401,7 +401,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 875,
-    "fetchedAtUtc": "2026-12-30T06:48:12Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Notion",
@@ -410,7 +410,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 174,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Ramp",
@@ -419,7 +419,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 176,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Plaid",
@@ -428,7 +428,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 123,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Cohere",
@@ -437,7 +437,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 140,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Linear",
@@ -446,7 +446,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 31,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Palantir",
@@ -455,7 +455,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 315,
-    "fetchedAtUtc": "2026-12-30T06:48:14Z"
+    "fetchedAtUtc": "2026-12-30T12:37:23Z"
    },
    {
     "company": "Zoox",
@@ -464,7 +464,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 284,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:50Z"
    },
    {
     "company": "Wealthfront",
@@ -473,7 +473,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 13,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Canva",
@@ -482,7 +482,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 30,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "fetchedAtUtc": "2026-12-30T12:36:49Z"
    },
    {
     "company": "Wise",
@@ -490,8 +490,8 @@
     "slug": "wise",
     "status": "ok",
     "httpStatus": "200",
-    "openRoles": 261,
-    "fetchedAtUtc": "2026-12-30T06:48:13Z"
+    "openRoles": 258,
+    "fetchedAtUtc": "2026-12-30T12:36:50Z"
    }
   ],
   "duplicatesRemoved": 0,
@@ -514,50 +514,50 @@
    },
    {
     "roleFamily": "Product & Design",
-    "openRoles": 223,
+    "openRoles": 222,
     "sharePct": 4.6,
-    "deltaSincePrevRun": 0,
-    "delta7d": 0,
+    "deltaSincePrevRun": -1,
+    "delta7d": -1,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Sales / GTM",
-    "openRoles": 1674,
+    "openRoles": 1672,
     "sharePct": 34.4,
-    "deltaSincePrevRun": 1,
-    "delta7d": -70,
+    "deltaSincePrevRun": -2,
+    "delta7d": -72,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Operations / Finance / Legal",
     "openRoles": 856,
     "sharePct": 17.6,
-    "deltaSincePrevRun": -4,
+    "deltaSincePrevRun": 0,
     "delta7d": -23,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Other",
-    "openRoles": 169,
+    "openRoles": 168,
     "sharePct": 3.5,
-    "deltaSincePrevRun": 0,
-    "delta7d": -4,
+    "deltaSincePrevRun": -1,
+    "delta7d": -5,
     "delta7dStatus": "ok"
    }
   ]
  },
  "deltas": {
-  "snapshotCount": 41,
+  "snapshotCount": 42,
   "historyStartAt": "2026-12-20T06:33:15Z",
-  "historySpanDays": 10.01,
-  "previousRunAt": "2026-12-30T00:33:25Z",
+  "historySpanDays": 10.25,
+  "previousRunAt": "2026-12-30T06:48:12Z",
   "weekAgoSnapshotAt": "2026-12-23T00:31:52Z",
   "weekAgoSelection": "fixed_00utc_slot",
   "weekAgoTargetSlotUtc": "2026-12-23T00:00:00Z",
   "delta7dStatus": "ok",
-  "totalOpenRoles": 4866,
-  "totalDeltaSincePrevRun": -3,
-  "totalDelta7d": -106,
+  "totalOpenRoles": 4862,
+  "totalDeltaSincePrevRun": -4,
+  "totalDelta7d": -110,
   "daysCollected": 7,
   "sevenDayReady": true,
   "sevenDayUnlockApprox": "2026-12-26",
@@ -624,7 +624,7 @@
     "company": "Anthropic",
     "ats": "greenhouse",
     "openRoles": 735,
-    "deltaSincePrevRun": -1,
+    "deltaSincePrevRun": 0,
     "delta7d": -1,
     "delta7dStatus": "ok",
     "roleFamilies": {
@@ -650,7 +650,7 @@
      },
      "Operations / Finance / Legal": {
       "openRoles": 140,
-      "deltaSincePrevRun": -1,
+      "deltaSincePrevRun": 0,
       "delta7d": -1
      },
      "Other": {
@@ -705,9 +705,9 @@
    {
     "company": "Databricks",
     "ats": "greenhouse",
-    "openRoles": 686,
-    "deltaSincePrevRun": 1,
-    "delta7d": -43,
+    "openRoles": 685,
+    "deltaSincePrevRun": -1,
+    "delta7d": -44,
     "delta7dStatus": "ok",
     "roleFamilies": {
      "Engineering": {
@@ -726,9 +726,9 @@
       "delta7d": 0
      },
      "Sales / GTM": {
-      "openRoles": 380,
-      "deltaSincePrevRun": 1,
-      "delta7d": -37
+      "openRoles": 379,
+      "deltaSincePrevRun": -1,
+      "delta7d": -38
      },
      "Operations / Finance / Legal": {
       "openRoles": 40,
@@ -828,9 +828,9 @@
    {
     "company": "Wise",
     "ats": "smartrecruiters",
-    "openRoles": 261,
-    "deltaSincePrevRun": -1,
-    "delta7d": -26,
+    "openRoles": 258,
+    "deltaSincePrevRun": -3,
+    "delta7d": -29,
     "delta7dStatus": "ok",
     "roleFamilies": {
      "Engineering": {
@@ -844,24 +844,24 @@
       "delta7d": 1
      },
      "Product & Design": {
-      "openRoles": 13,
-      "deltaSincePrevRun": 0,
-      "delta7d": 0
+      "openRoles": 12,
+      "deltaSincePrevRun": -1,
+      "delta7d": -1
      },
      "Sales / GTM": {
-      "openRoles": 37,
-      "deltaSincePrevRun": 0,
-      "delta7d": -6
+      "openRoles": 36,
+      "deltaSincePrevRun": -1,
+      "delta7d": -7
      },
      "Operations / Finance / Legal": {
       "openRoles": 131,
-      "deltaSincePrevRun": -1,
+      "deltaSincePrevRun": 0,
       "delta7d": -18
      },
      "Other": {
-      "openRoles": 13,
-      "deltaSincePrevRun": 0,
-      "delta7d": -2
+      "openRoles": 12,
+      "deltaSincePrevRun": -1,
+      "delta7d": -3
      }
     },
     "status": "ok"
@@ -870,7 +870,7 @@
     "company": "Ramp",
     "ats": "ashby",
     "openRoles": 176,
-    "deltaSincePrevRun": -2,
+    "deltaSincePrevRun": 0,
     "delta7d": -4,
     "delta7dStatus": "ok",
     "roleFamilies": {
@@ -896,7 +896,7 @@
      },
      "Operations / Finance / Legal": {
       "openRoles": 32,
-      "deltaSincePrevRun": -2,
+      "deltaSincePrevRun": 0,
       "delta7d": -2
      },
      "Other": {
@@ -1255,34 +1255,34 @@
    },
    {
     "roleFamily": "Product & Design",
-    "openRoles": 223,
+    "openRoles": 222,
     "sharePct": 4.6,
-    "deltaSincePrevRun": 0,
-    "delta7d": 0,
+    "deltaSincePrevRun": -1,
+    "delta7d": -1,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Sales / GTM",
-    "openRoles": 1674,
+    "openRoles": 1672,
     "sharePct": 34.4,
-    "deltaSincePrevRun": 1,
-    "delta7d": -70,
+    "deltaSincePrevRun": -2,
+    "delta7d": -72,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Operations / Finance / Legal",
     "openRoles": 856,
     "sharePct": 17.6,
-    "deltaSincePrevRun": -4,
+    "deltaSincePrevRun": 0,
     "delta7d": -23,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Other",
-    "openRoles": 169,
+    "openRoles": 168,
     "sharePct": 3.5,
-    "deltaSincePrevRun": 0,
-    "delta7d": -4,
+    "deltaSincePrevRun": -1,
+    "delta7d": -5,
     "delta7dStatus": "ok"
    }
   ],
@@ -1340,7 +1340,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "openRoles": 735,
-   "deltaSincePrevRun": -1,
+   "deltaSincePrevRun": 0,
    "delta7d": -1,
    "delta7dStatus": "ok",
    "roleFamilies": {
@@ -1366,7 +1366,7 @@
     },
     "Operations / Finance / Legal": {
      "openRoles": 140,
-     "deltaSincePrevRun": -1,
+     "deltaSincePrevRun": 0,
      "delta7d": -1
     },
     "Other": {
@@ -1421,9 +1421,9 @@
   {
    "company": "Databricks",
    "ats": "greenhouse",
-   "openRoles": 686,
-   "deltaSincePrevRun": 1,
-   "delta7d": -43,
+   "openRoles": 685,
+   "deltaSincePrevRun": -1,
+   "delta7d": -44,
    "delta7dStatus": "ok",
    "roleFamilies": {
     "Engineering": {
@@ -1442,9 +1442,9 @@
      "delta7d": 0
     },
     "Sales / GTM": {
-     "openRoles": 380,
-     "deltaSincePrevRun": 1,
-     "delta7d": -37
+     "openRoles": 379,
+     "deltaSincePrevRun": -1,
+     "delta7d": -38
     },
     "Operations / Finance / Legal": {
      "openRoles": 40,
@@ -1544,9 +1544,9 @@
   {
    "company": "Wise",
    "ats": "smartrecruiters",
-   "openRoles": 261,
-   "deltaSincePrevRun": -1,
-   "delta7d": -26,
+   "openRoles": 258,
+   "deltaSincePrevRun": -3,
+   "delta7d": -29,
    "delta7dStatus": "ok",
    "roleFamilies": {
     "Engineering": {
@@ -1560,24 +1560,24 @@
      "delta7d": 1
     },
     "Product & Design": {
-     "openRoles": 13,
-     "deltaSincePrevRun": 0,
-     "delta7d": 0
+     "openRoles": 12,
+     "deltaSincePrevRun": -1,
+     "delta7d": -1
     },
     "Sales / GTM": {
-     "openRoles": 37,
-     "deltaSincePrevRun": 0,
-     "delta7d": -6
+     "openRoles": 36,
+     "deltaSincePrevRun": -1,
+     "delta7d": -7
     },
     "Operations / Finance / Legal": {
      "openRoles": 131,
-     "deltaSincePrevRun": -1,
+     "deltaSincePrevRun": 0,
      "delta7d": -18
     },
     "Other": {
-     "openRoles": 13,
-     "deltaSincePrevRun": 0,
-     "delta7d": -2
+     "openRoles": 12,
+     "deltaSincePrevRun": -1,
+     "delta7d": -3
     }
    },
    "status": "ok"
@@ -1586,7 +1586,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "openRoles": 176,
-   "deltaSincePrevRun": -2,
+   "deltaSincePrevRun": 0,
    "delta7d": -4,
    "delta7dStatus": "ok",
    "roleFamilies": {
@@ -1612,7 +1612,7 @@
     },
     "Operations / Finance / Legal": {
      "openRoles": 32,
-     "deltaSincePrevRun": -2,
+     "deltaSincePrevRun": 0,
      "delta7d": -2
     },
     "Other": {
@@ -1971,38 +1971,94 @@
   },
   {
    "roleFamily": "Product & Design",
-   "openRoles": 223,
+   "openRoles": 222,
    "sharePct": 4.6,
-   "deltaSincePrevRun": 0,
-   "delta7d": 0,
+   "deltaSincePrevRun": -1,
+   "delta7d": -1,
    "delta7dStatus": "ok"
   },
   {
    "roleFamily": "Sales / GTM",
-   "openRoles": 1674,
+   "openRoles": 1672,
    "sharePct": 34.4,
-   "deltaSincePrevRun": 1,
-   "delta7d": -70,
+   "deltaSincePrevRun": -2,
+   "delta7d": -72,
    "delta7dStatus": "ok"
   },
   {
    "roleFamily": "Operations / Finance / Legal",
    "openRoles": 856,
    "sharePct": 17.6,
-   "deltaSincePrevRun": -4,
+   "deltaSincePrevRun": 0,
    "delta7d": -23,
    "delta7dStatus": "ok"
   },
   {
    "roleFamily": "Other",
-   "openRoles": 169,
+   "openRoles": 168,
    "sharePct": 3.5,
-   "deltaSincePrevRun": 0,
-   "delta7d": -4,
+   "deltaSincePrevRun": -1,
+   "delta7d": -5,
    "delta7dStatus": "ok"
   }
  ],
  "newestRoles": [
+  {
+   "id": "wise:smartrecruiters:744000169392229",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Payroll Specialist",
+   "department": "Human Resources",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Tallinn, Estonia",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T12:32:44Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169392229"
+  },
+  {
+   "id": "wise:smartrecruiters:744000169376528",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Compliance Manager - Policy & Governance - APAC",
+   "department": "Analyst",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Hyderabad, India",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T09:48:04Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169376528"
+  },
+  {
+   "id": "wise:smartrecruiters:744000169376398",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Compliance Manager - Issue Management & Oversight - APAC",
+   "department": "Analyst",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Hyderabad, India",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T09:46:43Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169376398"
+  },
+  {
+   "id": "wise:smartrecruiters:744000169374108",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Compliance Manager - Policy & Governance - APAC",
+   "department": "Analyst",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Hyderabad, India",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T09:26:03Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169374108"
+  },
   {
    "id": "databricks:greenhouse:8637779002",
    "company": "Databricks",
@@ -2156,65 +2212,65 @@
    "engineeringOrAi": false,
    "postedAt": "2026-12-29T10:15:20Z",
    "url": "https://jobs.smartrecruiters.com/Wise/744000169209680"
-  },
-  {
-   "id": "wise:smartrecruiters:744000169184718",
-   "company": "Wise",
-   "ats": "smartrecruiters",
-   "title": "Treasury Operations Specialist",
-   "department": "Finance",
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "Singapore, Singapore",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-29T01:53:53Z",
-   "url": "https://jobs.smartrecruiters.com/Wise/744000169184718"
-  },
-  {
-   "id": "wise:smartrecruiters:744000169184078",
-   "company": "Wise",
-   "ats": "smartrecruiters",
-   "title": "Business Operations Associate Manager",
-   "department": "Other",
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "Singapore, Singapore",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-29T01:33:23Z",
-   "url": "https://jobs.smartrecruiters.com/Wise/744000169184078"
-  },
-  {
-   "id": "wise:smartrecruiters:744000169183758",
-   "company": "Wise",
-   "ats": "smartrecruiters",
-   "title": "APAC Risk Assurance Associate Manager",
-   "department": "Other",
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "Singapore, Singapore",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-29T01:16:30Z",
-   "url": "https://jobs.smartrecruiters.com/Wise/744000169183758"
-  },
-  {
-   "id": "linear:ashby:ea0f12b2-5f8c-475f-9e26-c66014d5a714",
-   "company": "Linear",
-   "ats": "ashby",
-   "title": "Growth Marketing Manager, Programs",
-   "department": "GTM",
-   "departmentBucket": "Sales/GTM",
-   "roleFamily": "Sales / GTM",
-   "location": "North America",
-   "remote": true,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-28T20:26:34Z",
-   "url": "https://jobs.ashbyhq.com/linear/ea0f12b2-5f8c-475f-9e26-c66014d5a714"
   }
  ],
  "jobs": [
+  {
+   "id": "wise:smartrecruiters:744000169392229",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Payroll Specialist",
+   "department": "Human Resources",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Tallinn, Estonia",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T12:32:44Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169392229"
+  },
+  {
+   "id": "wise:smartrecruiters:744000169376528",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Compliance Manager - Policy & Governance - APAC",
+   "department": "Analyst",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Hyderabad, India",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T09:48:04Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169376528"
+  },
+  {
+   "id": "wise:smartrecruiters:744000169376398",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Compliance Manager - Issue Management & Oversight - APAC",
+   "department": "Analyst",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Hyderabad, India",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T09:46:43Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169376398"
+  },
+  {
+   "id": "wise:smartrecruiters:744000169374108",
+   "company": "Wise",
+   "ats": "smartrecruiters",
+   "title": "Compliance Manager - Policy & Governance - APAC",
+   "department": "Analyst",
+   "departmentBucket": "Operations",
+   "roleFamily": "Operations / Finance / Legal",
+   "location": "Hyderabad, India",
+   "remote": false,
+   "engineeringOrAi": false,
+   "postedAt": "2026-12-30T09:26:03Z",
+   "url": "https://jobs.smartrecruiters.com/Wise/744000169374108"
+  },
   {
    "id": "databricks:greenhouse:8637779002",
    "company": "Databricks",
@@ -3672,20 +3728,6 @@
    "url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3"
   },
   {
-   "id": "wise:smartrecruiters:744000168584778",
-   "company": "Wise",
-   "ats": "smartrecruiters",
-   "title": "Country Regulatory Compliance Manager",
-   "department": "Analyst",
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "Hyderabad, India",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-22T17:25:50Z",
-   "url": "https://jobs.smartrecruiters.com/Wise/744000168584778"
-  },
-  {
    "id": "databricks:greenhouse:8997347002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -3712,20 +3754,6 @@
    "engineeringOrAi": true,
    "postedAt": "2026-12-22T16:28:46Z",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002"
-  },
-  {
-   "id": "wise:smartrecruiters:744000168548708",
-   "company": "Wise",
-   "ats": "smartrecruiters",
-   "title": "Compliance Officer - IFSCA",
-   "department": "Analyst",
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "Hyderabad, India",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-22T14:56:20Z",
-   "url": "https://jobs.smartrecruiters.com/Wise/744000168548708"
   },
   {
    "id": "databricks:greenhouse:8995208002",
@@ -6204,34 +6232,6 @@
    "engineeringOrAi": true,
    "postedAt": "2026-12-17T21:41:08Z",
    "url": "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5"
-  },
-  {
-   "id": "zoox:lever:e7752a49-0a9f-42e0-a657-78e1c8c455f0",
-   "company": "Zoox",
-   "ats": "lever",
-   "title": "Senior Technical Program Manager, Manufacturing Operations",
-   "department": "Manufacturing Operations",
-   "departmentBucket": "Operations",
-   "roleFamily": "Operations / Finance / Legal",
-   "location": "Foster City, CA",
-   "remote": false,
-   "engineeringOrAi": false,
-   "postedAt": "2026-12-17T21:38:13Z",
-   "url": "https://jobs.lever.co/zoox/e7752a49-0a9f-42e0-a657-78e1c8c455f0"
-  },
-  {
-   "id": "stripe:greenhouse:8477560",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Solutions Architect, Canada",
-   "department": null,
-   "departmentBucket": "Sales/GTM",
-   "roleFamily": "Sales / GTM",
-   "location": "Toronto, Canada",
-   "remote": false,
-   "engineeringOrAi": true,
-   "postedAt": "2026-12-17T21:21:02Z",
-   "url": "https://stripe.com/jobs/search?gh_jid=8477560"
   },
   {
    "id": "ramp:ashby:ddceca80-3bf8-42c0-84ca-39d5ad09f736",
