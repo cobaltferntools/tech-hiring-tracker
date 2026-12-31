@@ -1,11 +1,11 @@
 {
  "schemaVersion": "2.0",
- "updatedAt": "2026-12-30T23:09:36Z",
- "lastSuccessUtc": "2026-12-30T23:09:36Z",
- "nextExpectedRunUtc": "2026-12-31T05:09:36Z",
+ "updatedAt": "2026-12-31T00:33:07Z",
+ "lastSuccessUtc": "2026-12-31T00:33:07Z",
+ "nextExpectedRunUtc": "2026-12-31T06:33:07Z",
  "boardsOk": 16,
  "boardsFailed": 0,
- "generatedInSeconds": 2.1,
+ "generatedInSeconds": 1.6,
  "refreshEveryHours": 6,
  "companiesTracked": 16,
  "companiesOk": 16,
@@ -18,7 +18,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 735,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Stripe",
@@ -27,7 +27,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 718,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Databricks",
@@ -36,7 +36,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 683,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Figma",
@@ -45,7 +45,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Scale AI",
@@ -54,7 +54,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "OpenAI",
@@ -63,7 +63,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 875,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Notion",
@@ -72,7 +72,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 174,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Ramp",
@@ -80,8 +80,8 @@
    "slug": "ramp",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 176,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "openRoles": 175,
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Plaid",
@@ -90,7 +90,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 123,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Cohere",
@@ -99,7 +99,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 139,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Linear",
@@ -108,7 +108,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 31,
-   "fetchedAtUtc": "2026-12-30T23:09:36Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Palantir",
@@ -117,7 +117,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 315,
-   "fetchedAtUtc": "2026-12-30T23:09:37Z"
+   "fetchedAtUtc": "2026-12-31T00:33:09Z"
   },
   {
    "company": "Zoox",
@@ -126,7 +126,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 284,
-   "fetchedAtUtc": "2026-12-30T23:09:37Z"
+   "fetchedAtUtc": "2026-12-31T00:33:09Z"
   },
   {
    "company": "Wealthfront",
@@ -135,7 +135,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 13,
-   "fetchedAtUtc": "2026-12-30T23:09:38Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Canva",
@@ -144,7 +144,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2026-12-30T23:09:37Z"
+   "fetchedAtUtc": "2026-12-31T00:33:08Z"
   },
   {
    "company": "Wise",
@@ -153,16 +153,16 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 261,
-   "fetchedAtUtc": "2026-12-30T23:09:37Z"
+   "fetchedAtUtc": "2026-12-31T00:33:09Z"
   }
  ],
- "totalOpenRoles": 4861,
+ "totalOpenRoles": 4860,
  "displayedRoles": 360,
  "byAts": [
   {
    "ats": "ashby",
    "companies": 6,
-   "openRoles": 1518
+   "openRoles": 1517
   },
   {
    "ats": "greenhouse",
@@ -234,7 +234,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "slug": "ramp",
-   "openRoles": 176,
+   "openRoles": 175,
    "status": "ok"
   },
   {
