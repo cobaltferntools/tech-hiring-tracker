@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T18:29:54Z",
- "snapshotUtc": "2027-01-01T18:29:54Z",
- "lastSuccessUtc": "2027-01-01T18:29:54Z",
- "nextExpectedRunUtc": "2027-01-02T00:29:54Z",
+ "updatedAt": "2027-01-02T00:32:50Z",
+ "snapshotUtc": "2027-01-02T00:32:50Z",
+ "lastSuccessUtc": "2027-01-02T00:32:50Z",
+ "nextExpectedRunUtc": "2027-01-02T06:32:50Z",
  "refreshEveryHours": 6,
  "boardsOk": 16,
  "boardsFailed": 0,
@@ -16,7 +16,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 736,
-   "fetchedAtUtc": "2027-01-01T18:29:54Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Stripe",
@@ -24,8 +24,8 @@
    "slug": "stripe",
    "status": "ok",
    "httpStatus": "200",
-   "openRoles": 717,
-   "fetchedAtUtc": "2027-01-01T18:29:54Z"
+   "openRoles": 716,
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Databricks",
@@ -34,7 +34,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 683,
-   "fetchedAtUtc": "2027-01-01T18:29:54Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Figma",
@@ -43,7 +43,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2027-01-01T18:29:54Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Scale AI",
@@ -52,7 +52,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 152,
-   "fetchedAtUtc": "2027-01-01T18:29:54Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "OpenAI",
@@ -61,7 +61,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 875,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Notion",
@@ -70,7 +70,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 174,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Ramp",
@@ -79,7 +79,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 175,
-   "fetchedAtUtc": "2027-01-01T18:29:54Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Plaid",
@@ -88,7 +88,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 123,
-   "fetchedAtUtc": "2027-01-01T18:29:54Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Cohere",
@@ -97,7 +97,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 139,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Linear",
@@ -106,7 +106,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 31,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Palantir",
@@ -115,7 +115,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 315,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Zoox",
@@ -124,7 +124,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 284,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:52Z"
   },
   {
    "company": "Wealthfront",
@@ -133,7 +133,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 13,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:52Z"
   },
   {
    "company": "Canva",
@@ -142,7 +142,7 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 30,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:51Z"
   },
   {
    "company": "Wise",
@@ -151,12 +151,12 @@
    "status": "ok",
    "httpStatus": "200",
    "openRoles": 253,
-   "fetchedAtUtc": "2027-01-01T18:29:55Z"
+   "fetchedAtUtc": "2027-01-02T00:32:52Z"
   }
  ],
  "source": "Public Greenhouse, Lever, Ashby and SmartRecruiters career-board JSON endpoints",
  "summary": {
-  "totalOpenRoles": 4852,
+  "totalOpenRoles": 4851,
   "companiesTracked": 16,
   "companiesOk": 16,
   "companiesNoData": 0,
@@ -173,7 +173,7 @@
    {
     "ats": "greenhouse",
     "companies": 5,
-    "openRoles": 2440
+    "openRoles": 2439
    },
    {
     "ats": "lever",
@@ -211,7 +211,7 @@
     "company": "Stripe",
     "ats": "greenhouse",
     "slug": "stripe",
-    "openRoles": 717,
+    "openRoles": 716,
     "remoteRoles": 107,
     "engineeringOrAiRoles": 222,
     "newestPostedAt": "2026-12-29T18:10:04Z",
@@ -356,7 +356,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 736,
-    "fetchedAtUtc": "2027-01-01T18:29:54Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Stripe",
@@ -364,8 +364,8 @@
     "slug": "stripe",
     "status": "ok",
     "httpStatus": "200",
-    "openRoles": 717,
-    "fetchedAtUtc": "2027-01-01T18:29:54Z"
+    "openRoles": 716,
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Databricks",
@@ -374,7 +374,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 683,
-    "fetchedAtUtc": "2027-01-01T18:29:54Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Figma",
@@ -383,7 +383,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 152,
-    "fetchedAtUtc": "2027-01-01T18:29:54Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Scale AI",
@@ -392,7 +392,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 152,
-    "fetchedAtUtc": "2027-01-01T18:29:54Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "OpenAI",
@@ -401,7 +401,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 875,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Notion",
@@ -410,7 +410,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 174,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Ramp",
@@ -419,7 +419,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 175,
-    "fetchedAtUtc": "2027-01-01T18:29:54Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Plaid",
@@ -428,7 +428,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 123,
-    "fetchedAtUtc": "2027-01-01T18:29:54Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Cohere",
@@ -437,7 +437,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 139,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Linear",
@@ -446,7 +446,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 31,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Palantir",
@@ -455,7 +455,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 315,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Zoox",
@@ -464,7 +464,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 284,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:52Z"
    },
    {
     "company": "Wealthfront",
@@ -473,7 +473,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 13,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:52Z"
    },
    {
     "company": "Canva",
@@ -482,7 +482,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 30,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:51Z"
    },
    {
     "company": "Wise",
@@ -491,7 +491,7 @@
     "status": "ok",
     "httpStatus": "200",
     "openRoles": 253,
-    "fetchedAtUtc": "2027-01-01T18:29:55Z"
+    "fetchedAtUtc": "2027-01-02T00:32:52Z"
    }
   ],
   "duplicatesRemoved": 0,
@@ -499,7 +499,7 @@
    {
     "roleFamily": "Engineering",
     "openRoles": 1293,
-    "sharePct": 26.6,
+    "sharePct": 26.7,
     "deltaSincePrevRun": 0,
     "delta7d": -4,
     "delta7dStatus": "ok"
@@ -522,18 +522,18 @@
    },
    {
     "roleFamily": "Sales / GTM",
-    "openRoles": 1665,
+    "openRoles": 1664,
     "sharePct": 34.3,
-    "deltaSincePrevRun": 0,
-    "delta7d": -45,
+    "deltaSincePrevRun": -1,
+    "delta7d": -44,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Operations / Finance / Legal",
     "openRoles": 856,
     "sharePct": 17.6,
-    "deltaSincePrevRun": -3,
-    "delta7d": -5,
+    "deltaSincePrevRun": 0,
+    "delta7d": 0,
     "delta7dStatus": "ok"
    },
    {
@@ -547,17 +547,17 @@
   ]
  },
  "deltas": {
-  "snapshotCount": 50,
+  "snapshotCount": 51,
   "historyStartAt": "2026-12-20T06:33:15Z",
-  "historySpanDays": 12.5,
-  "previousRunAt": "2027-01-01T12:39:12Z",
-  "weekAgoSnapshotAt": "2026-12-25T00:34:20Z",
+  "historySpanDays": 12.75,
+  "previousRunAt": "2027-01-01T18:29:54Z",
+  "weekAgoSnapshotAt": "2026-12-26T00:33:28Z",
   "weekAgoSelection": "fixed_00utc_slot",
-  "weekAgoTargetSlotUtc": "2026-12-25T00:00:00Z",
+  "weekAgoTargetSlotUtc": "2026-12-26T00:00:00Z",
   "delta7dStatus": "ok",
-  "totalOpenRoles": 4852,
-  "totalDeltaSincePrevRun": -3,
-  "totalDelta7d": -63,
+  "totalOpenRoles": 4851,
+  "totalDeltaSincePrevRun": -1,
+  "totalDelta7d": -57,
   "daysCollected": 7,
   "sevenDayReady": true,
   "sevenDayUnlockApprox": "2026-12-26",
@@ -664,9 +664,9 @@
    {
     "company": "Stripe",
     "ats": "greenhouse",
-    "openRoles": 717,
-    "deltaSincePrevRun": 0,
-    "delta7d": -7,
+    "openRoles": 716,
+    "deltaSincePrevRun": -1,
+    "delta7d": -5,
     "delta7dStatus": "ok",
     "roleFamilies": {
      "Engineering": {
@@ -685,14 +685,14 @@
       "delta7d": 0
      },
      "Sales / GTM": {
-      "openRoles": 327,
-      "deltaSincePrevRun": 0,
-      "delta7d": -2
+      "openRoles": 326,
+      "deltaSincePrevRun": -1,
+      "delta7d": -1
      },
      "Operations / Finance / Legal": {
       "openRoles": 127,
       "deltaSincePrevRun": 0,
-      "delta7d": 0
+      "delta7d": 1
      },
      "Other": {
       "openRoles": 42,
@@ -829,8 +829,8 @@
     "company": "Wise",
     "ats": "smartrecruiters",
     "openRoles": 253,
-    "deltaSincePrevRun": -3,
-    "delta7d": -16,
+    "deltaSincePrevRun": 0,
+    "delta7d": -12,
     "delta7dStatus": "ok",
     "roleFamilies": {
      "Engineering": {
@@ -855,8 +855,8 @@
      },
      "Operations / Finance / Legal": {
       "openRoles": 129,
-      "deltaSincePrevRun": -3,
-      "delta7d": -7
+      "deltaSincePrevRun": 0,
+      "delta7d": -3
      },
      "Other": {
       "openRoles": 11,
@@ -1240,7 +1240,7 @@
    {
     "roleFamily": "Engineering",
     "openRoles": 1293,
-    "sharePct": 26.6,
+    "sharePct": 26.7,
     "deltaSincePrevRun": 0,
     "delta7d": -4,
     "delta7dStatus": "ok"
@@ -1263,18 +1263,18 @@
    },
    {
     "roleFamily": "Sales / GTM",
-    "openRoles": 1665,
+    "openRoles": 1664,
     "sharePct": 34.3,
-    "deltaSincePrevRun": 0,
-    "delta7d": -45,
+    "deltaSincePrevRun": -1,
+    "delta7d": -44,
     "delta7dStatus": "ok"
    },
    {
     "roleFamily": "Operations / Finance / Legal",
     "openRoles": 856,
     "sharePct": 17.6,
-    "deltaSincePrevRun": -3,
-    "delta7d": -5,
+    "deltaSincePrevRun": 0,
+    "delta7d": 0,
     "delta7dStatus": "ok"
    },
    {
@@ -1380,9 +1380,9 @@
   {
    "company": "Stripe",
    "ats": "greenhouse",
-   "openRoles": 717,
-   "deltaSincePrevRun": 0,
-   "delta7d": -7,
+   "openRoles": 716,
+   "deltaSincePrevRun": -1,
+   "delta7d": -5,
    "delta7dStatus": "ok",
    "roleFamilies": {
     "Engineering": {
@@ -1401,14 +1401,14 @@
      "delta7d": 0
     },
     "Sales / GTM": {
-     "openRoles": 327,
-     "deltaSincePrevRun": 0,
-     "delta7d": -2
+     "openRoles": 326,
+     "deltaSincePrevRun": -1,
+     "delta7d": -1
     },
     "Operations / Finance / Legal": {
      "openRoles": 127,
      "deltaSincePrevRun": 0,
-     "delta7d": 0
+     "delta7d": 1
     },
     "Other": {
      "openRoles": 42,
@@ -1545,8 +1545,8 @@
    "company": "Wise",
    "ats": "smartrecruiters",
    "openRoles": 253,
-   "deltaSincePrevRun": -3,
-   "delta7d": -16,
+   "deltaSincePrevRun": 0,
+   "delta7d": -12,
    "delta7dStatus": "ok",
    "roleFamilies": {
     "Engineering": {
@@ -1571,8 +1571,8 @@
     },
     "Operations / Finance / Legal": {
      "openRoles": 129,
-     "deltaSincePrevRun": -3,
-     "delta7d": -7
+     "deltaSincePrevRun": 0,
+     "delta7d": -3
     },
     "Other": {
      "openRoles": 11,
@@ -1956,7 +1956,7 @@
   {
    "roleFamily": "Engineering",
    "openRoles": 1293,
-   "sharePct": 26.6,
+   "sharePct": 26.7,
    "deltaSincePrevRun": 0,
    "delta7d": -4,
    "delta7dStatus": "ok"
@@ -1979,18 +1979,18 @@
   },
   {
    "roleFamily": "Sales / GTM",
-   "openRoles": 1665,
+   "openRoles": 1664,
    "sharePct": 34.3,
-   "deltaSincePrevRun": 0,
-   "delta7d": -45,
+   "deltaSincePrevRun": -1,
+   "delta7d": -44,
    "delta7dStatus": "ok"
   },
   {
    "roleFamily": "Operations / Finance / Legal",
    "openRoles": 856,
    "sharePct": 17.6,
-   "deltaSincePrevRun": -3,
-   "delta7d": -5,
+   "deltaSincePrevRun": 0,
+   "delta7d": 0,
    "delta7dStatus": "ok"
   },
   {
